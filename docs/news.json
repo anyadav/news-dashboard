@@ -1,298 +1,156 @@
 {
-  "generated_at": "2026-11-29T11:09:38.160318+00:00",
+  "generated_at": "2026-11-29T19:38:26.320861+00:00",
   "categories": {
     "India": [
       {
-        "title": "The Hindu Huddle LIVE: Uttam Kumar Reddy alleges delimitation Bill threatens social justice, questions use of 2011 Census",
-        "summary": "Congress leader N. Uttam Kumar Reddy has raised concerns over the proposed delimitation Bill, alleging that using 2011 Census data instead of updated figures would deny adequate representation to SCs, STs, OBCs and minorities",
-        "link": "https://www.thehindu.com/news/national/telangana/telangana-debut-edition-the-hindu-huddle-live-updates-november-29/article71756883.ece",
-        "source": "The Hindu",
-        "timestamp": "2026-11-29T10:59:37+00:00"
-      },
-      {
-        "title": "When transgender welfare initiatives run into social barriers",
-        "summary": "The Kozhikode Corporation’s inability to find a building for a shelter home for transgender persons, reportedly because of the unwillingness of private owners to rent out their premises, highlights the challenges in translating official welfare initiatives for the community into…",
-        "link": "https://www.thehindu.com/news/national/kerala/when-transgender-welfare-initiatives-run-into-social-barriers/article71754425.ece",
-        "source": "The Hindu",
-        "timestamp": "2026-11-29T10:58:56+00:00"
-      },
-      {
-        "title": "Shop owned by father of student protester at Keralam’s Kalady university gutted",
-        "summary": "Roadside at Peringottukurissi, near Palakkad, set up with the help of a local body was the sole income source of the family, says the student’s father. The gutting of the shop is assumed to be an attack",
-        "link": "https://www.thehindu.com/news/national/kerala/shop-owned-by-father-of-student-protester-at-keralams-kalady-university-gutted/article71757298.ece",
-        "source": "The Hindu",
-        "timestamp": "2026-11-29T10:57:41+00:00"
-      },
-      {
-        "title": "Heavy vehicles banned on Kotagiri Road during peak hours from December 1",
-        "summary": "Restrictions do not apply to cars, sports utility vehicles, vans and mini buses while ambulances, fire and rescue service vehicles, police vehicles, relief and road restoration work vehicles, fuel and LPG transport vehicles and vehicles transporting essential goods.",
-        "link": "https://www.thehindu.com/news/cities/Coimbatore/heavy-vehicles-banned-on-kotagiri-road-during-peak-hours-from-december-1-2026/article71757301.ece",
-        "source": "The Hindu",
-        "timestamp": "2026-11-29T10:54:46+00:00"
-      },
-      {
-        "title": "Delimitation Bill Live: DMK firm on delimitation stand, as INDIA bloc leaders reach Chennai to meet Stalin",
-        "summary": "Stalin rejects Rahul’s overture; DMK’s Kanimozhi meets Kharge to convey that the party is committed to support the delimitation Bill",
+        "title": "Delimitation Bill updates: Fight is on, says Rahul Gandhi ahead of Parliament special session",
+        "summary": "Sharad Pawar gave no commitment after Opposition leaders met him; Supriya Sule, Mr. Pawar’s daughter, was not present and updated her WhatsApp status to ‘Delhi’ after the meet",
         "link": "https://www.thehindu.com/news/national/delimitation-bill-special-parliament-session-shiv-sena-mps-in-delhi-live-updates-november-29-2026/article71756744.ece",
         "source": "The Hindu",
-        "timestamp": "2026-11-29T10:51:35+00:00"
+        "timestamp": "2026-11-29T19:30:54+00:00"
       },
       {
-        "title": "Watch: Groom's family demands Thar as dowry, bride's side hands them a toy version",
-        "summary": "In a surprising twist during a wedding in Meerut, the groom's family cheekily requested a Mahindra Thar SUV as dowry. Unfazed, the bride's family chose to bide their time, keeping the groom's relatives entertained but without a response. When it was time for them to depart, they…",
-        "link": "https://timesofindia.indiatimes.com/city/meerut/watch-grooms-family-demands-thar-as-dowry-in-meerut-brides-side-hands-them-a-toy-suv/articleshow/136264543.cms",
-        "source": "Times of India",
-        "timestamp": "2026-11-29T10:45:10+00:00"
-      },
-      {
-        "title": "BJP holds rally in Chennai against ‘anti-national forces’",
+        "title": "Texas dad's child support rise from $550 to $945 reversed; legal fees reopened",
         "summary": "",
-        "link": "https://www.thehindu.com/news/national/tamil-nadu/bjp-holds-rally-in-chennai-against-anti-national-forces/article71757354.ece",
-        "source": "The Hindu",
-        "timestamp": "2026-11-29T10:43:41+00:00"
-      },
-      {
-        "title": "Telangana pursuing twin track strategy, poised for transformative phase of economic growth: Uttam",
-        "summary": "Minister delivers the inaugural address at Telangana edition of The Hindu Huddle",
-        "link": "https://www.thehindu.com/news/national/telangana/telangana-pursuing-twin-track-strategy-poised-for-transformative-phase-of-economic-growth-uttam/article71757216.ece",
-        "source": "The Hindu",
-        "timestamp": "2026-11-29T10:42:50+00:00"
-      },
-      {
-        "title": "KTR welcomes delimitation, asks reasons for Congress party opposition",
-        "summary": "Claims BRS campaign and southern States’ unity have yielded results",
-        "link": "https://www.thehindu.com/news/national/telangana/ktr-welcomes-delimitation-asks-reasons-for-congress-party-opposition/article71757193.ece",
-        "source": "The Hindu",
-        "timestamp": "2026-11-29T10:35:35+00:00"
-      },
-      {
-        "title": "Stock market outlook: RBI policy, GDP data &amp; oil to drive Dalal Street this week",
-        "summary": "Domestic equity markets are on high alert, watching closely for movements from foreign investors and crude oil prices. The Reserve Bank of India is set to hold an important Monetary Policy Committee meeting from December 2 to 4, which is expected to attract considerable…",
-        "link": "https://timesofindia.indiatimes.com/business/india-business/stock-market-outlook-rbi-policy-gdp-data-crude-oil-prices-to-drive-dalal-street-this-week/articleshow/136264103.cms",
+        "link": "https://timesofindia.indiatimes.com/world/us/a-texas-father-was-ordered-to-raise-child-support-for-two-children-from-550-to-945-13-a-month-and-cover-10505-in-legal-fees-on-november-25-appeals-judges-overturned-the-increase-and-reopened-the-fee-question/articleshow/136244228.cms",
         "source": "Times of India",
-        "timestamp": "2026-11-29T10:35:29+00:00"
+        "timestamp": "2026-11-29T19:28:00+00:00"
+      },
+      {
+        "title": "INDIA bloc’s outreach fails to convince Stalin, Pawar against delimitation Bills",
+        "summary": "Sharad Pawar makes no commitment; Rahul Gandhi, in a cryptic comment after the meeting, says “It’s all good”",
+        "link": "https://www.thehindu.com/news/national/stalin-pawar-delimitation-bills-india-bloc-outreach-dmk-ncp-sp/article71758439.ece",
+        "source": "The Hindu",
+        "timestamp": "2026-11-29T19:24:36+00:00"
+      },
+      {
+        "title": "PoK man held along Line of Control",
+        "summary": "",
+        "link": "https://timesofindia.indiatimes.com/india/pok-man-held-along-loc/articleshow/136275064.cms",
+        "source": "Times of India",
+        "timestamp": "2026-11-29T19:21:35+00:00"
+      },
+      {
+        "title": "430 kg of gutkha seized, one held in Villupuram",
+        "summary": "The team arrested the driver of the vehicle containing the contraband",
+        "link": "https://www.thehindu.com/news/national/tamil-nadu/430-kg-of-gutkha-seized-one-held-in-villupuram/article71757374.ece",
+        "source": "The Hindu",
+        "timestamp": "2026-11-29T19:13:33+00:00"
+      },
+      {
+        "title": "INDIA bid in vain; Stalin says DMK has no option but to support Delimitation Bill",
+        "summary": "The support of the DMK’s 22 Lok Sabha MPs and eight Rajya Sabha members, is crucial for the passage of the Bill",
+        "link": "https://www.thehindu.com/news/national/tamil-nadu/india-blocs-outreach-fails-stalin-says-dmk-has-no-option-but-to-support-delimitation-bill/article71757894.ece",
+        "source": "The Hindu",
+        "timestamp": "2026-11-29T19:08:25+00:00"
+      },
+      {
+        "title": "PM Modi takes swipe at ‘naraz fufa’ ahead of Parliament debate on delimitation, invokes Bhupen-da’s songs",
+        "summary": "Mr Modi’s remarks came amid a political tussle over the government’s proposed expansion of the Lok Sabha to up to 850 seats",
+        "link": "https://www.thehindu.com/news/national/pm-modi-takes-swipe-at-naraz-fufa-ahead-of-parliament-debate-on-delimitation-invokes-bhupen-das-songs/article71758629.ece",
+        "source": "The Hindu",
+        "timestamp": "2026-11-29T18:58:24+00:00"
+      },
+      {
+        "title": "Kancheepuram Subramaniyaswamy Temple kumbabhishekam held",
+        "summary": "",
+        "link": "https://www.thehindu.com/news/cities/chennai/kancheepuram-subramaniyaswamy-temple-kumbabhishekam-held/article71758344.ece",
+        "source": "The Hindu",
+        "timestamp": "2026-11-29T18:56:09+00:00"
+      },
+      {
+        "title": "DMK has betrayed T.N.’s interests on delimitation: Aadhav Arjuna",
+        "summary": "He says the number of Lok Sabha seats should remain at the existing 543 for the next 25 years, and the 33% reservation for women should be implemented within the existing strength of the House",
+        "link": "https://www.thehindu.com/news/national/tamil-nadu/dmk-has-betrayed-tns-interests-on-delimitation-aadhav-arjuna/article71758481.ece",
+        "source": "The Hindu",
+        "timestamp": "2026-11-29T18:47:17+00:00"
+      },
+      {
+        "title": "Govt. sanctions third set of infrastructure projects for local bodies under CM urban mission",
+        "summary": "",
+        "link": "https://www.thehindu.com/news/cities/chennai/govt-sanctions-third-set-of-infrastructure-projects-for-local-bodies-under-cm-urban-mission/article71754877.ece",
+        "source": "The Hindu",
+        "timestamp": "2026-11-29T18:45:56+00:00"
       }
     ],
     "Nepal": [
-      {
-        "title": "Record-shattering swimming events wrap up with Bagmati on top",
-        "summary": "Bagmati clinches 16 gold medals ahead of NRNA’s 12 as swimmers rewrite 15 national records over four days and 46 events in Nepalgunj.",
-        "link": "https://kathmandupost.com/sports/2026/11/28/record-shattering-swimming-events-wrap-up-with-bagmati-on-top",
-        "source": "The Kathmandu Post",
-        "timestamp": "2026-11-29T11:09:39.334104+00:00"
-      },
-      {
-        "title": "Third season of Everest Women’s Volleyball League next month",
-        "summary": "The 10-day tournament will be held at the Covered Hall of Dasharath Stadium from December 21 to 30, with fixtures to be announced soon.",
-        "link": "https://kathmandupost.com/sports/2026/11/28/third-season-of-everest-women-s-volleyball-league-next-month",
-        "source": "The Kathmandu Post",
-        "timestamp": "2026-11-29T11:09:39.334093+00:00"
-      },
-      {
-        "title": "Nepal Football League adds Dharan, Birgunj and Surkhet",
-        "summary": "Selected from 20 applicants, the three new franchises complete a 10-team lineup set to compete in a home-and-away format starting February next year.",
-        "link": "https://kathmandupost.com/sports/2026/11/28/nepal-football-league-adds-dharan-birgunj-and-surkhet",
-        "source": "The Kathmandu Post",
-        "timestamp": "2026-11-29T11:09:39.334082+00:00"
-      },
-      {
-        "title": "Book Review: Rethinking Nepal’s geopolitical choices in an uncertain world order",
-        "summary": "In his new book, political scientist Lok Raj Baral challenges conventional ideas of geopolitical balancing and examines how Nepal can safeguard its strategic autonomy.",
-        "link": "https://kathmandupost.com/art-culture/2026/11/28/book-review-rethinking-nepal-s-geopolitical-choices-in-an-uncertain-world-order",
-        "source": "The Kathmandu Post",
-        "timestamp": "2026-11-29T11:09:39.334072+00:00"
-      },
-      {
-        "title": "Sushank Mainali’s long road back to the big screen",
-        "summary": "Debt pulled him out of Nepali cinema just as his career was taking off. A decade in the United States later, he is trying to pick up where he left off.",
-        "link": "https://kathmandupost.com/art-culture/2026/11/28/sushank-mainali-s-long-road-back-to-the-big-screen",
-        "source": "The Kathmandu Post",
-        "timestamp": "2026-11-29T11:09:39.334060+00:00"
-      },
-      {
-        "title": "The search for Vietnam’s stolen pets at wet markets and slaughterhouses",
-        "summary": "As pet ownership rises and attitudes shift, thieves are stealing cats and dogs to supply Vietnam’s still-legal meat trade.",
-        "link": "https://kathmandupost.com/world/2026/11/28/the-search-for-vietnam-s-stolen-pets-at-wet-markets-and-slaughterhouses",
-        "source": "The Kathmandu Post",
-        "timestamp": "2026-11-29T11:09:39.334050+00:00"
-      },
-      {
-        "title": "Private firms issue quality certificates to community schools without government oversight",
-        "summary": "Schools have paid up to Rs500,000 for ISO certification, but education officials question the companies’ authority to assess them.",
-        "link": "https://kathmandupost.com/national/2026/11/28/private-firms-issue-quality-certificates-to-community-schools-without-government-oversight",
-        "source": "The Kathmandu Post",
-        "timestamp": "2026-11-29T11:09:39.334038+00:00"
-      },
       {
         "title": "Displaced families eat on roadside after authorities block food at holding centre",
         "summary": "Squatters in Bhaktapur refuse to leave until their housing and land ownership claims are settled, despite the administration cutting essential supplies.",
         "link": "https://kathmandupost.com/national/2026/11/28/displaced-families-eat-on-roadside-after-authorities-block-food-at-holding-centre",
         "source": "The Kathmandu Post",
-        "timestamp": "2026-11-29T11:09:39.334025+00:00"
+        "timestamp": "2026-11-29T19:38:27.856760+00:00"
       },
       {
         "title": "Hackers breach US Air Force flagship Cloud One computing platform",
         "summary": "The breach of the US Air Force’s flagship cloud platform has disrupted operations and raised concerns over the security of sensitive military, personnel and logistics data.",
         "link": "https://kathmandupost.com/world/2026/11/28/hackers-breach-us-air-force-flagship-cloud-one-computing-platform",
         "source": "The Kathmandu Post",
-        "timestamp": "2026-11-29T11:09:39.334013+00:00"
+        "timestamp": "2026-11-29T19:38:27.856741+00:00"
       },
       {
         "title": "Nepse turnover jumps 59 percent, but index makes modest gain",
         "summary": "Weekly trading rose to Rs25.59 billion as banking stocks attracted buying interest, but nine of the exchange’s 13 sub-indices ended lower.",
         "link": "https://kathmandupost.com/money/2026/11/28/nepse-turnover-jumps-59-percent-but-index-makes-modest-gain",
         "source": "The Kathmandu Post",
-        "timestamp": "2026-11-29T11:09:39.334002+00:00"
+        "timestamp": "2026-11-29T19:38:27.856722+00:00"
+      },
+      {
+        "title": "Four young entrepreneurs bet Rs42 million on Thori tourism",
+        "summary": "A resort launched four years ago after road access improved has become a draw for visitors, with Indians accounting for around 70 percent of its guests.",
+        "link": "https://kathmandupost.com/money/2026/11/28/four-young-entrepreneurs-bet-rs42-million-on-thori-tourism",
+        "source": "The Kathmandu Post",
+        "timestamp": "2026-11-29T19:38:27.856704+00:00"
+      },
+      {
+        "title": "Election Commission begins review of polling stations ahead of local elections",
+        "summary": "The review will assess voter numbers, accessibility, infrastructure and security, with alternative locations to be identified for polling stations damaged or rendered unusable by disasters.",
+        "link": "https://kathmandupost.com/national/2026/11/28/election-commission-begins-review-of-polling-stations-ahead-of-local-elections",
+        "source": "The Kathmandu Post",
+        "timestamp": "2026-11-29T19:38:27.856686+00:00"
+      },
+      {
+        "title": "Congress demands withdrawal of ordinances, calls for Parliament session",
+        "summary": "The party has warned individuals and groups against using its name, flag and election symbol without authorisation, following the Election Commission’s recognition of Gagan Thapa-led central committee.",
+        "link": "https://kathmandupost.com/politics/2026/11/28/congress-demands-withdrawal-of-ordinances-calls-for-parliament-session",
+        "source": "The Kathmandu Post",
+        "timestamp": "2026-11-29T19:38:27.856667+00:00"
+      },
+      {
+        "title": "PM Shah’s China visit in cards ahead of Chinese New Year",
+        "summary": "RSP leaders say Chinese officials have expressed interest in strengthening government-to-government and party-to-party ties with Nepal, alongside offering economic assistance.",
+        "link": "https://kathmandupost.com/politics/2026/11/28/breaking-pm-shah-s-china-visit-in-cards-ahead-of-chinese-new-year",
+        "source": "The Kathmandu Post",
+        "timestamp": "2026-11-29T19:38:27.856646+00:00"
+      },
+      {
+        "title": "Nepal grants one-year extension to MCC projects",
+        "summary": "The decision gives the US-funded infrastructure projects more time to overcome delays caused by funding suspension, procurement hurdles and natural disasters.",
+        "link": "https://kathmandupost.com/politics/2026/11/28/nepal-grants-one-year-extension-to-mcc-projects",
+        "source": "The Kathmandu Post",
+        "timestamp": "2026-11-29T19:38:27.856628+00:00"
+      },
+      {
+        "title": "In ‘Ka Kaa Ki Kii’, the basics are there, the fluency not quite",
+        "summary": "Vicky Agrawal and Shraddha Prasai’s bank-heist comedy is easy to sit through, but a weak screenplay keeps it from being more.",
+        "link": "https://kathmandupost.com/movie-review/2026/11/28/in-ka-kaa-ki-kii-the-basics-are-there-the-fluency-not-quite",
+        "source": "The Kathmandu Post",
+        "timestamp": "2026-11-29T19:38:27.856610+00:00"
+      },
+      {
+        "title": "Masks, metal and mantras: Kathmandu's 12-year dance of the deities",
+        "summary": "The Newari tradition of Naradevi Shwetakali dance, held once in 12 years, concluded at Hanumandhoka on Saturday.",
+        "link": "https://kathmandupost.com/visual-stories/2026/11/28/masks-metal-and-mantras-kathmandu-s-12-year-dance-of-the-deities",
+        "source": "The Kathmandu Post",
+        "timestamp": "2026-11-29T19:38:27.856570+00:00"
       }
     ],
-    "Sri Lanka": [
-      {
-        "title": "US contributes over $130 million to mine clearance efforts in Sri Lanka",
-        "summary": "US contributes over $130 million to mine clearance efforts in Sri Lanka",
-        "link": "https://adaderana.lk/news/252433",
-        "source": "Ada Derana",
-        "timestamp": "2026-11-29T11:00:26+00:00"
-      },
-      {
-        "title": "Administrative Service Association opts out of tomorrow’s trade union action",
-        "summary": "Administrative Service Association opts out of tomorrow’s trade union action",
-        "link": "https://adaderana.lk/news/252432",
-        "source": "Ada Derana",
-        "timestamp": "2026-11-29T10:55:54+00:00"
-      },
-      {
-        "title": "Puttalam Mayor arrested over alleged assault on trader",
-        "summary": "Puttalam Mayor arrested over alleged assault on trader",
-        "link": "https://adaderana.lk/news/252431",
-        "source": "Ada Derana",
-        "timestamp": "2026-11-29T10:38:40+00:00"
-      },
-      {
-        "title": "'No present quite like a book,' says Queen Camilla in open letter to nation",
-        "summary": "'No present quite like a book,' says Queen Camilla in open letter to nation",
-        "link": "https://adaderana.lk/news/252430",
-        "source": "Ada Derana",
-        "timestamp": "2026-11-29T10:17:59+00:00"
-      },
-      {
-        "title": "CAA to conduct island-wide raids ahead of festive season",
-        "summary": "CAA to conduct island-wide raids ahead of festive season",
-        "link": "https://adaderana.lk/news/252429",
-        "source": "Ada Derana",
-        "timestamp": "2026-11-29T09:55:44+00:00"
-      },
-      {
-        "title": "SLTB buses to operate as usual tomorrow despite trade union action",
-        "summary": "SLTB buses to operate as usual tomorrow despite trade union action",
-        "link": "https://adaderana.lk/news/252428",
-        "source": "Ada Derana",
-        "timestamp": "2026-11-29T09:35:21+00:00"
-      },
-      {
-        "title": "Mike Love, co-founder of Beach Boys and lead singer of ‘California Girls,’ has died at 85",
-        "summary": "Mike Love, co-founder of Beach Boys and lead singer of ‘California Girls,’ has died at 85",
-        "link": "https://adaderana.lk/news/252416",
-        "source": "Ada Derana",
-        "timestamp": "2026-11-29T06:26:43+00:00"
-      },
-      {
-        "title": "GTA 6 crashes into top end of UK's music chart after its record launch",
-        "summary": "GTA 6 crashes into top end of UK's music chart after its record launch",
-        "link": "https://adaderana.lk/news/252408",
-        "source": "Ada Derana",
-        "timestamp": "2026-11-29T03:52:31+00:00"
-      },
-      {
-        "title": "Iran used Elon Musk's Starlink in attacks on U.S. forces, Washington Post reports",
-        "summary": "Iran used Elon Musk's Starlink in attacks on U.S. forces, Washington Post reports",
-        "link": "https://adaderana.lk/news/252407",
-        "source": "Ada Derana",
-        "timestamp": "2026-11-29T03:27:26+00:00"
-      },
-      {
-        "title": "Binance gets preliminary approval to establish Asia hub in Bhutan",
-        "summary": "Binance gets preliminary approval to establish Asia hub in Bhutan",
-        "link": "https://adaderana.lk/news/252387",
-        "source": "Ada Derana",
-        "timestamp": "2026-11-28T08:40:31+00:00"
-      }
-    ],
-    "Bhutan": [
-      {
-        "title": "Bangladesh and Bhutan move from goodwill to results-driven cooperation",
-        "summary": "Bangladesh holds deep respect for Bhutan, the first country to recognise our independence on December 16, 1971. In the almost 10 months since I presented my credentials, I have experienced first-hand a relationship defined by warmth, friendship and mutual trust.",
-        "link": "https://kuenselonline.com/news/bangladesh-and-bhutan-move-from-goodwill-to-results-driven-cooperation",
-        "source": "Kuensel",
-        "timestamp": "2026-11-28T17:08:52+00:00"
-      },
-      {
-        "title": "Survival of small and micro enterprises in the era of middle east crisis: Lessons to learn",
-        "summary": "The prevailing and increasing tensions in the Middle East, specifically the on going war involving the United States, Israel and Iran, have once again exposed the vulnerability of the global economy and have proved that how world is interconnected. Wars are often seen from…",
-        "link": "https://kuenselonline.com/news/survival-of-small-and-micro-enterprises-in-the-era-of-middle-east-crisis-lessons-to-learn-2",
-        "source": "Kuensel",
-        "timestamp": "2026-11-28T09:07:51+00:00"
-      },
-      {
-        "title": "HIV: Understanding – the antidote to prejudice",
-        "summary": "Prejudice against people living with HIV inevitably arises from misinformation and misunderstanding. Whatever its origins, discrimination causes real and lasting harm.",
-        "link": "https://kuenselonline.com/news/hiv-understanding-the-antidote-to-prejudice",
-        "source": "Kuensel",
-        "timestamp": "2026-11-28T09:06:53+00:00"
-      },
-      {
-        "title": "Beyond pay increases: Building a fairer pay system for Bhutan",
-        "summary": "Bhutan’s Seventh Pay Commission has an opportunity to do more than revise civil-service salaries. It should help protect purchasing power, retain skilled professionals, support private-sector workers and strengthen the economy as a whole. The establishment of the Seventh Pay…",
-        "link": "https://kuenselonline.com/news/beyond-pay-increases-building-a-fairer-pay-system-for-bhutan",
-        "source": "Kuensel",
-        "timestamp": "2026-11-28T09:06:13+00:00"
-      },
-      {
-        "title": "Don't brush allegations aside",
-        "summary": "Last week, The Bhutanese reported an allegation by the wife of a man detained in the Kabesa murder case saying that her husband was beaten in custody, and she herself pressured, to force a confession she maintains is false.",
-        "link": "https://kuenselonline.com/news/dont-brush-allegations-aside",
-        "source": "Kuensel",
-        "timestamp": "2026-11-28T09:05:31+00:00"
-      },
-      {
-        "title": "Ballot vs. benchmark: The local government elections dilemma",
-        "summary": "As Bhutan prepares for its fourth local government elections in early 2027, tightened competency tests that have left dozens of aspirants disqualified have exposed a deeper standoff over who gets to determine who represents local communities: administrative regulators or voters?",
-        "link": "https://kuenselonline.com/news/ballot-vs-benchmark-the-local-government-elections-dilemma",
-        "source": "Kuensel",
-        "timestamp": "2026-11-28T08:50:49+00:00"
-      },
-      {
-        "title": "Moenlam: A journey of prayer, people and a changing himalaya",
-        "summary": "In Bhutan, a moenlam is a prayer, made for the wellbeing of others. This October, I wanted to turn that prayer into a journey.",
-        "link": "https://kuenselonline.com/news/moenlam-a-journey-of-prayer-people-and-a-changing-himalaya",
-        "source": "Kuensel",
-        "timestamp": "2026-11-28T08:41:24+00:00"
-      },
-      {
-        "title": "Hazelnut grower partners harvest 32 tonnes in 2026, nearly four times more than last year",
-        "summary": "Mongar Dzongkhag has recorded the largest increase in hazelnut production this year, according to Mountain Hazelnuts (MH).",
-        "link": "https://kuenselonline.com/news/hazelnut-grower-partners-harvest-32-tonnes-in-2026-nearly-four-times-more-than-last-year",
-        "source": "Kuensel",
-        "timestamp": "2026-11-28T08:40:05+00:00"
-      },
-      {
-        "title": "Asia and the pacific must face the future as one",
-        "summary": "Mongolia is nearly 5,000 kilometers from the Strait of Hormuz. Palau is even farther, around 8,500 kilometers away. Neither country has any part in the conflict there. Yet when I visited each this year, I saw communities paying for it at the fuel pump and at the dinner table.",
-        "link": "https://kuenselonline.com/news/asia-and-the-pacific-must-face-the-future-as-one",
-        "source": "Kuensel",
-        "timestamp": "2026-11-28T08:32:23+00:00"
-      },
-      {
-        "title": "Govt. must address rising living costs",
-        "summary": "The rising of cost of living is a new reality. Today, thousands of Bhutanese households struggle to make ends meet, pay rent and provide their children with a decent education. While the economy may be growing, the benefits of that growth are not necessarily reaching everyone.…",
-        "link": "https://kuenselonline.com/news/govt-must-address-rising-living-costs",
-        "source": "Kuensel",
-        "timestamp": "2026-11-28T07:59:18+00:00"
-      }
-    ],
+    "Sri Lanka": [],
+    "Bhutan": [],
     "Bangladesh": [
       {
         "title": "Ramisa rape and murder: Sohel Rana mentions new name as charges framed",
-        "summary": "Ramisa rape and murder: Sohel Rana mentions new name as charges framed prajukta@theda… Mon, 06/01/2026 - 16:43 Editor's Pick The Speaker’s words mustn’t be misinterpreted to distort 1971 6 HOUR(s) • Views Ganges Water Sharing Treaty / ‘A treaty with limitations is better than no…",
+        "summary": "Ramisa rape and murder: Sohel Rana mentions new name as charges framed prajukta@theda… Mon, 06/01/2026 - 16:43 Editor's Pick Rethinking economic strength: What Bangladesh can learn from China and the US 47 MIN(s) • Geopolitical Insights An apology to Turjo : What monsters our…",
         "link": "https://www.thedailystar.net/news/crime-justice/news/ramisa-rape-and-murder-sohel-rana-mentions-new-name-charges-framed-4187931",
         "source": "The Daily Star",
         "timestamp": "2026-06-01T10:43:08+00:00"
@@ -341,7 +199,7 @@
       },
       {
         "title": "Fizz takes three in Mumbai rout",
-        "summary": "Fizz takes three in Mumbai rout atique_anam@ya… Sun, 05/08/2016 - 20:23 Editor's Pick Is Bangladesh missing out on the AI boom? 2 HOUR(s) • Views Bangladesh’s problems are rooted in systemic inequalities 28 November 2026 • Views News Analysis / America’s threadbare case against…",
+        "summary": "Fizz takes three in Mumbai rout atique_anam@ya… Sun, 05/08/2016 - 20:23 Editor's Pick Ganges Water Sharing Treaty / ‘A treaty with limitations is better than no treaty’ 4 HOUR(s) • Views Loss-making listed firms hit five-year high 29 November 2026 • Economy Is Bangladesh missing…",
         "link": "https://www.thedailystar.net/sports/cricket/fizz-takes-three-mumbai-rout-1220587",
         "source": "The Daily Star",
         "timestamp": "2016-05-08T14:23:05+00:00"
@@ -421,224 +279,316 @@
     ],
     "Pakistan": [
       {
-        "title": "Punjab minister denies JUI-F’s claim of Fazl’s arrest",
-        "summary": "Punjab’s Education Minister Rana Sikandar Hayat on Sunday denied claims of Jamiat Ulema-i-Islam (JUI-F) chief Maulana Fazlur Rehman’s detention. The development comes amid growing tensions between the JUI-F and the federal government. Addressing a press briefing, the provincial…",
-        "link": "https://www.dawn.com/news/2047885/punjab-minister-denies-jui-fs-claim-of-fazls-arrest",
+        "title": "Few roads reopen, multiple remain closed in Karachi as nationalist party concludes rally",
+        "summary": "KARACHI: Multiple roads in the city’s Saddar area, particularly around the Fawara Chowk, remained closed on Sunday due to a nationalist party’s planned rally, with Karachi Traffic Police (KTP) issuing alternative routes for commuters. However, four of the earlier blocked routes…",
+        "link": "https://www.dawn.com/news/2047872/few-roads-reopen-multiple-remain-closed-in-karachi-as-nationalist-party-concludes-rally",
         "source": "Dawn",
-        "timestamp": "2026-11-29T10:55:24+00:00"
+        "timestamp": "2026-11-29T19:08:26+00:00"
       },
       {
-        "title": "Multiple roads in Karachi's Saddar closed due to nationalist party's planned rally",
-        "summary": "KARACHI: Multiple roads in the city’s Saddar area, particularly around the Fawara Chowk, were closed on Sunday due to a nationalist party’s planned rally, with Karachi Traffic Police (KTP) issuing alternative routes for commuters. Sindh Taraqqi-pasand Party (STP) had announced…",
-        "link": "https://www.dawn.com/news/2047872/multiple-roads-in-karachis-saddar-closed-due-to-nationalist-partys-planned-rally",
+        "title": "China's Shenzhou-23 spacecraft carrying Pakistani astronaut Zeeshan Ali begins journey back to Earth",
+        "summary": "China’s Shenzhou-23 spacecraft, carrying three astronauts including Pakistan’s Zeeshan Ali, undocked from the Tiangong space station on Sunday at 11:42pm (8:42pm PKT) and began its journey back to Earth, Chinese state news agency Xinhua reported. Ali, the first foreign astronaut…",
+        "link": "https://www.dawn.com/news/2047916/chinas-shenzhou-23-spacecraft-carrying-pakistani-astronaut-zeeshan-ali-begins-journey-back-to-earth",
         "source": "Dawn",
-        "timestamp": "2026-11-29T10:24:24+00:00"
-      },
-      {
-        "title": "Death toll in Baloch Colony building collapse reaches 16 as rescuers recover three more bodies",
-        "summary": "KARACHI: Rescue workers on Sunday recovered three more bodies from the rubble of a six-storey building that collapsed near Karachi’s Baloch Colony area, taking the death toll to 16. On Wednesday, three people were killed and 14 others injured when the under-construction building…",
-        "link": "https://www.dawn.com/news/2047868/death-toll-in-baloch-colony-building-collapse-reaches-16-as-rescuers-recover-three-more-bodies",
-        "source": "Dawn",
-        "timestamp": "2026-11-29T10:20:15+00:00"
-      },
-      {
-        "title": "Pakistan Shaheens win toss, elect to bat in Asia Cup Rising Stars final against Sri Lanka A",
-        "summary": "Defending champions Pakistan Shaheens won the toss and elected to bat first against Sri Lanka A in the final of the Asia Cup Rising Stars at the West End Park International Cricket Stadium in Doha on Sunday. Captain Abdul Samad’s decision came on a surface expected to offer a…",
-        "link": "https://www.dawn.com/news/2047897/pakistan-shaheens-win-toss-elect-to-bat-in-asia-cup-rising-stars-final-against-sri-lanka-a",
-        "source": "Dawn",
-        "timestamp": "2026-11-29T10:08:19+00:00"
-      },
-      {
-        "title": "PM Shehbaz calls for political unity, ‘bitter decisions’ to rid Pakistan of loans",
-        "summary": "Prime Minister Shehbaz Sharif on Sunday called for political unity and “bitter decisions” to rid Pakistan of external loans. Addressing the National Security Workshop in Islamabad, the prime minister, noting the rising loans, said, “There are solutions to this, but we will have…",
-        "link": "https://www.dawn.com/news/2047890/pm-shehbaz-calls-for-political-unity-bitter-decisions-to-rid-pakistan-of-loans",
-        "source": "Dawn",
-        "timestamp": "2026-11-29T10:02:09+00:00"
+        "timestamp": "2026-11-29T19:04:56+00:00"
       },
       {
         "title": "Pakistani troops given send-off as they head to Saudi Arabia to bolster its defence: ISPR",
         "summary": "A send-off ceremony was held for Pakistan Army troops heading to Saudi Arabia to bolster the kingdom’s defence capabilities, Inter-Services Public Relations (ISPR) said on Sunday. ISPR said the ceremony took place on Saturday, a day after the Makkah Defence Alliance’s top…",
         "link": "https://www.dawn.com/news/2047878/pakistani-troops-given-send-off-as-they-head-to-saudi-arabia-to-bolster-its-defence-ispr",
         "source": "Dawn",
-        "timestamp": "2026-11-29T09:06:19+00:00"
+        "timestamp": "2026-11-29T18:52:40+00:00"
       },
       {
-        "title": "1 killed in Bangladesh clashes ahead of ex-PM Hasina's avowed return",
-        "summary": "Supporters of ousted Bangladeshi premier Sheikh Hasina wielded machetes and engaged in arson attacks with rival groups in her hometown on Sunday, while a man was killed in violent clashes elsewhere in the country. Hasina, 79, has vowed to return to Bangladesh in December from…",
-        "link": "https://www.dawn.com/news/2047883/1-killed-in-bangladesh-clashes-ahead-of-ex-pm-hasinas-avowed-return",
+        "title": "Two killed in Bangladesh clashes ahead of ex-PM Hasina's avowed return",
+        "summary": "Machete-wielding supporters of ousted Bangladeshi leader Sheikh Hasina rallied in her hometown on Sunday ahead of her planned return from exile, while two people were killed in clashes between rival political groups elsewhere in the country. Hasina, 79, has vowed to return from…",
+        "link": "https://www.dawn.com/news/2047883/two-killed-in-bangladesh-clashes-ahead-of-ex-pm-hasinas-avowed-return",
         "source": "Dawn",
-        "timestamp": "2026-11-29T08:09:25+00:00"
+        "timestamp": "2026-11-29T18:39:38+00:00"
       },
       {
-        "title": "Chips, China, espionage: Nvidia boss to face scrutiny from US Congress",
-        "summary": "Nvidia boss Jensen Huang faces a grilling in Congress on Tuesday following his shock reinstatement as the US chip giant’s chief executive, despite an explosive sex-and-espionage scandal involving China that has raised national security concerns. The return of Huang, just 11 days…",
-        "link": "https://www.dawn.com/news/2047880/chips-china-espionage-nvidia-boss-to-face-scrutiny-from-us-congress",
+        "title": "11 coal miners killed by armed men in Balochistan's Kohlu: police",
+        "summary": "QUETTA: Eleven coal miners were kidnapped and later killed by armed men in Balochistan’s Kohlu on Sunday, according to police. Kohlu Senior Superintendent of Police (SSP) Tayyab Iqbal said the deceased used to work at Chamalang coal mines in the province. “They were abducted by…",
+        "link": "https://www.dawn.com/news/2047910/11-coal-miners-killed-by-armed-men-in-balochistans-kohlu-police",
         "source": "Dawn",
-        "timestamp": "2026-11-29T07:27:26+00:00"
+        "timestamp": "2026-11-29T18:11:53+00:00"
       },
       {
-        "title": "SMOKERS’ CORNER: WHEN THE POLITICAL IS PERSONAL",
-        "summary": "Last week, I came across a social media video showing a truck smashing into a traffic police car in Karachi. The officer in the car had been trying to pull the truck over for a traffic violation. What stood out most, however, were the comments underneath the video. The majority…",
-        "link": "https://www.dawn.com/news/2047428/smokers-corner-when-the-political-is-personal",
+        "title": "Sri Lanka A clinch Asia Cup Rising Stars title with thrilling one-wicket win over Pakistan Shaheens",
+        "summary": "Sri Lanka A produced a dramatic last-wicket finish to defeat defending champions Pakistan Shaheens by one wicket in the final of the Asia Cup Rising Stars at the West End Park International Cricket Stadium in Doha on Sunday. Chasing a target of 217, Sri Lanka A reached 220 for…",
+        "link": "https://www.dawn.com/news/2047897/sri-lanka-a-clinch-asia-cup-rising-stars-title-with-thrilling-one-wicket-win-over-pakistan-shaheens",
         "source": "Dawn",
-        "timestamp": "2026-11-29T06:23:39+00:00"
+        "timestamp": "2026-11-29T18:09:28+00:00"
       },
       {
-        "title": "Earthquake, multiple aftershocks rattle Los Angeles; plane forced to abort landing",
-        "summary": "A magnitude 5.0 earthquake struck off the southern California coast on Saturday, rattling windows in the Los Angeles area and forcing an airliner to abort landing at the city’s airport. The quake was centred off the coast of Manhattan Beach, a city near Los Angeles, the US…",
-        "link": "https://www.dawn.com/news/2047874/earthquake-multiple-aftershocks-rattle-los-angeles-plane-forced-to-abort-landing",
+        "title": "Fazl discharged from hospital, taken to his Multan residence: officials",
+        "summary": "LAHORE: Jamiat Ulema-i-Islam-Fazl (JUI-F) chief Maulana Fazlur Rehman was discharged from the Chaudhry Pervaiz Elahi Institute of Cardiology in Multan after he underwent multiple tests on Sunday, hospital and police officials told Dawn. The JUI-F chief was moved to the hospital…",
+        "link": "https://www.dawn.com/news/2047885/fazl-discharged-from-hospital-taken-to-his-multan-residence-officials",
         "source": "Dawn",
-        "timestamp": "2026-11-29T06:07:11+00:00"
+        "timestamp": "2026-11-29T17:58:43+00:00"
+      },
+      {
+        "title": "Israeli military says it will seek first death penalty against Palestinian",
+        "summary": "The Israeli military prosecution has informed the family of an Israeli killed — allegedly by a Palestinian — in September that it was seeking a death penalty for the alleged shooter. This will be the first ever use of the death sentence against a Palestinian. “The military…",
+        "link": "https://www.dawn.com/news/2047919/israeli-military-says-it-will-seek-first-death-penalty-against-palestinian",
+        "source": "Dawn",
+        "timestamp": "2026-11-29T17:42:27+00:00"
+      },
+      {
+        "title": "Israel’s Eisenkot downplays unity government option after meeting Netanyahu",
+        "summary": "Gadi Eisenkot, leader of Israel’s centre-right Yashar party, appeared to play down the prospects of forming a unity government with Israeli Prime Minister Benjamin Netanyahu after the two men held two-hour talks on Sunday in Tel Aviv. Rather than an alliance with Netanyahu,…",
+        "link": "https://www.dawn.com/news/2047915/israels-eisenkot-downplays-unity-government-option-after-meeting-netanyahu",
+        "source": "Dawn",
+        "timestamp": "2026-11-29T16:16:07+00:00"
+      },
+      {
+        "title": "Rana Sana urges consensus on new provinces referendum, says 'disputed' exercise will not benefit country",
+        "summary": "Adviser to the Prime Minister on Political Affairs Rana Sanaullah on Sunday said that the decision to hold a referendum on new provinces should be based on consensus, warning that a “disputed” exercise would not be beneficial. The remarks come amid a debate over the proposed…",
+        "link": "https://www.dawn.com/news/2047903/rana-sana-urges-consensus-on-new-provinces-referendum-says-disputed-exercise-will-not-benefit-country",
+        "source": "Dawn",
+        "timestamp": "2026-11-29T15:53:45+00:00"
       }
     ],
-    "Afghanistan": [],
+    "Afghanistan": [
+      {
+        "title": "Netanyahu Offers Rival Eisenkot First Turn as Israel PM to Avoid Losing Power",
+        "summary": "Israeli Prime Minister Benjamin Netanyahu has offered opposition leader Gadi Eisenkot the opportunity to serve as prime minister first under a rotating leadership arrangement, as political negotiations intensify following an inconclusive election that has left Netanyahu facing…",
+        "link": "https://www.khaama.com/netanyahu-offers-eisenkot-first-term-israel-prime-minister/",
+        "source": "Khaama Press",
+        "timestamp": "2026-11-29T10:08:00+00:00"
+      },
+      {
+        "title": "Bondi Beach Shooting Hero Receives Australia’s Highest Bravery Honour",
+        "summary": "A Sydney shop owner who disarmed one of the gunmen during the deadly Bondi Beach shooting has received Australia’s highest civilian bravery award for risking his life to protect others. Ahmed al Ahmed was awarded the Cross of Valour, with Governor-General Sam Mostyn praising his…",
+        "link": "https://www.khaama.com/ahmed-al-ahmed-cross-of-valour-bondi-beach/",
+        "source": "Khaama Press",
+        "timestamp": "2026-11-29T09:28:00+00:00"
+      },
+      {
+        "title": "Pakistan Sends Troops to Saudi Arabia Amid Rising Regional Security Tensions",
+        "summary": "Pakistan has sent a new contingent of army personnel to Saudi Arabia under a defence cooperation agreement, as the two countries deepen military ties amid growing regional security concerns. The Pakistan Army held a farewell ceremony in Rawalpindi on Saturday, November 28,…",
+        "link": "https://www.khaama.com/pakistan-sends-troops-saudi-arabia/",
+        "source": "Khaama Press",
+        "timestamp": "2026-11-29T09:09:00+00:00"
+      },
+      {
+        "title": "UNAMA: Following Up on Deadly Explosion Near School in Afghanistan’s Kunar",
+        "summary": "The United Nations Assistance Mission in Afghanistan (UNAMA) says it is following up on a deadly explosion near a school in eastern Kunar province that killed at least 10 people and injured 110 others, most of them children. In a statement on Sunday, November 29, UNAMA expressed…",
+        "link": "https://www.khaama.com/unama-kunar-school-explosion/",
+        "source": "Khaama Press",
+        "timestamp": "2026-11-29T08:48:18+00:00"
+      },
+      {
+        "title": "Honduras Bus Crash Kills 9, Injures 28 After Collision With Pickup Truck",
+        "summary": "At least nine people were killed and 28 injured after a passenger bus plunged into a ravine following a collision with a pickup truck in Honduras. Reuters reported on Sunday, November 29, that the accident occurred on Saturday along a steep, winding highway in the Comayagua…",
+        "link": "https://www.khaama.com/honduras-bus-crash-nine-killed-28-injured/",
+        "source": "Khaama Press",
+        "timestamp": "2026-11-29T08:01:57+00:00"
+      },
+      {
+        "title": "UN: Five Women Killed Every Hour by Partners or Family Members",
+        "summary": "The United Nations says five women and girls are killed every hour by intimate partners or family members, while only seven per cent of survivors of physical or sexual violence report abuse to police. The findings, highlighted in the UN’s latest reports on violence against…",
+        "link": "https://www.khaama.com/un-five-women-killed-every-hour/",
+        "source": "Khaama Press",
+        "timestamp": "2026-11-29T07:37:19+00:00"
+      },
+      {
+        "title": "Thousands Rally in Georgia for EU Membership and New Elections",
+        "summary": "Tens of thousands rallied in Tbilisi on Saturday, demanding renewed European Union accession efforts and fresh elections amid mounting political tensions. Demonstrators filled the Georgian capital’s main square, waving Georgian and EU flags on the second anniversary of the…",
+        "link": "https://www.khaama.com/georgia-pro-eu-protests-elections/",
+        "source": "Khaama Press",
+        "timestamp": "2026-11-29T07:05:12+00:00"
+      },
+      {
+        "title": "UN Chief: No Middle East Peace Without Palestinian Self-Determination",
+        "summary": "UN Secretary-General António Guterres has called on the international community to take concrete action to end Palestinian suffering, halt Israel’s occupation and support the establishment of an independent Palestinian state. In a message marking the International Day of…",
+        "link": "https://www.khaama.com/guterres-independent-palestinian-state/",
+        "source": "Khaama Press",
+        "timestamp": "2026-11-29T06:42:23+00:00"
+      },
+      {
+        "title": "Pakistan Seals Opposition Leader Fazlur Rehman’s Islamabad Residence",
+        "summary": "Pakistani authorities have sealed the Islamabad residence of opposition leader Maulana Fazlur Rehman, citing irregularities in property ownership documents, amid escalating tensions between his Jamiat Ulema-i-Islam-Fazl (JUI-F) party and the federal government. The Capital…",
+        "link": "https://www.khaama.com/pakistan-seals-fazlur-rehman-house/",
+        "source": "Khaama Press",
+        "timestamp": "2026-11-29T06:01:06+00:00"
+      },
+      {
+        "title": "Houthis Claim Attacks on Riyadh, Saudi Energy Sites",
+        "summary": "Yemen’s Houthi group has claimed responsibility for a series of attacks on Saudi Arabia, including Riyadh and key energy facilities, as Saudi air defences reported intercepting missiles targeting several parts of the kingdom. Yahya Saree, the Houthi military spokesperson, said…",
+        "link": "https://www.khaama.com/houthis-claim-attacks-on-riyadh-saudi-energy-sites/",
+        "source": "Khaama Press",
+        "timestamp": "2026-11-29T05:42:56+00:00"
+      }
+    ],
     "Taiwan": [
       {
-        "title": "DPP gains ground  as KMT holds Taipei",
+        "title": "MAC urges China to respect elections",
         "summary": "",
-        "link": "https://www.taipeitimes.com/News/front/archives/2026/11/29/2003868572",
+        "link": "https://www.taipeitimes.com/News/front/archives/2026/11/30/2003868612",
         "source": "Taipei Times",
-        "timestamp": "2026-11-29T00:00:00+00:00"
+        "timestamp": "2026-11-30T00:00:00+00:00"
       },
       {
-        "title": "Nuclear energy referendum passes with 7 million ‘yes’ votes",
+        "title": "Three candidates with narrow losses seek vote recounts",
         "summary": "",
-        "link": "https://www.taipeitimes.com/News/front/archives/2026/11/29/2003868573",
+        "link": "https://www.taipeitimes.com/News/front/archives/2026/11/30/2003868613",
         "source": "Taipei Times",
-        "timestamp": "2026-11-29T00:00:00+00:00"
+        "timestamp": "2026-11-30T00:00:00+00:00"
       },
       {
-        "title": "Recounts loom as Hualien, Yunlin races go down to the wire",
+        "title": "Taipei exodus continues, with Shilin leading decline",
         "summary": "",
-        "link": "https://www.taipeitimes.com/News/front/archives/2026/11/29/2003868596",
+        "link": "https://www.taipeitimes.com/News/front/archives/2026/11/30/2003868614",
         "source": "Taipei Times",
-        "timestamp": "2026-11-29T00:00:00+00:00"
+        "timestamp": "2026-11-30T00:00:00+00:00"
       },
       {
-        "title": "Conservatives set to win government in Australia’s second-most populous state",
+        "title": "Switzerland poised to vote to ease weapons exports",
         "summary": "",
-        "link": "https://www.taipeitimes.com/News/front/archives/2026/11/29/2003868574",
+        "link": "https://www.taipeitimes.com/News/front/archives/2026/11/30/2003868615",
         "source": "Taipei Times",
-        "timestamp": "2026-11-29T00:00:00+00:00"
+        "timestamp": "2026-11-30T00:00:00+00:00"
       },
       {
-        "title": "Cybersystems secure, US says after reports of air force hack",
+        "title": "Spanish PM urges people to vote as right eyes power",
         "summary": "",
-        "link": "https://www.taipeitimes.com/News/front/archives/2026/11/29/2003868575",
+        "link": "https://www.taipeitimes.com/News/front/archives/2026/11/30/2003868616",
         "source": "Taipei Times",
-        "timestamp": "2026-11-29T00:00:00+00:00"
+        "timestamp": "2026-11-30T00:00:00+00:00"
       },
       {
-        "title": "2026 Elections: DPP wins Taichung after eight years",
+        "title": "2026 Elections: ‘Ocean Wave’ lifted boats nationwide",
         "summary": "",
-        "link": "https://www.taipeitimes.com/News/taiwan/archives/2026/11/29/2003868582",
+        "link": "https://www.taipeitimes.com/News/taiwan/archives/2026/11/30/2003868623",
         "source": "Taipei Times",
-        "timestamp": "2026-11-29T00:00:00+00:00"
+        "timestamp": "2026-11-30T00:00:00+00:00"
       },
       {
-        "title": "2026 Elections: Chiang Wan-an wins re-election bid in Taipei",
+        "title": "2026 Elections: Puma Shen said he would continue to work for Taiwan",
         "summary": "",
-        "link": "https://www.taipeitimes.com/News/taiwan/archives/2026/11/29/2003868583",
+        "link": "https://www.taipeitimes.com/News/taiwan/archives/2026/11/30/2003868624",
         "source": "Taipei Times",
-        "timestamp": "2026-11-29T00:00:00+00:00"
+        "timestamp": "2026-11-30T00:00:00+00:00"
       },
       {
-        "title": "2026 Elections: Lee claims victory in New Taipei City",
+        "title": "2026 Elections: KMT leadership rocked by Taichung mayoral loss",
         "summary": "",
-        "link": "https://www.taipeitimes.com/News/taiwan/archives/2026/11/29/2003868584",
+        "link": "https://www.taipeitimes.com/News/taiwan/archives/2026/11/30/2003868625",
         "source": "Taipei Times",
-        "timestamp": "2026-11-29T00:00:00+00:00"
+        "timestamp": "2026-11-30T00:00:00+00:00"
       },
       {
-        "title": "2026 Elections: DPP takes control of  Yilan County and Chiayi City",
+        "title": "2026 Elections: Chiang Wan-an vows to serve full four-year term",
         "summary": "",
-        "link": "https://www.taipeitimes.com/News/taiwan/archives/2026/11/29/2003868585",
+        "link": "https://www.taipeitimes.com/News/taiwan/archives/2026/11/30/2003868626",
         "source": "Taipei Times",
-        "timestamp": "2026-11-29T00:00:00+00:00"
+        "timestamp": "2026-11-30T00:00:00+00:00"
       },
       {
-        "title": "2026 Elections: DPP takes Hsinchu County from KMT",
+        "title": "2026 Elections: DPP takes more city council seats",
         "summary": "",
-        "link": "https://www.taipeitimes.com/News/taiwan/archives/2026/11/29/2003868586",
+        "link": "https://www.taipeitimes.com/News/taiwan/archives/2026/11/30/2003868627",
         "source": "Taipei Times",
-        "timestamp": "2026-11-29T00:00:00+00:00"
+        "timestamp": "2026-11-30T00:00:00+00:00"
       }
     ],
     "China": [
       {
-        "title": "Foreigners in Shenzhen: the outsiders inside China’s hyper-modern city",
-        "summary": "After 15 years in China, entrepreneur Yoann Boudou is still very French. He drinks a double espresso in the mornings, without any fancy toppings. At his regular Tim Hortons in Shenzhen, the barista has created this option in the computer just for him. But he is also very…",
-        "link": "https://www.scmp.com/news/china/politics/article/3376174/foreigners-shenzhen-outsiders-inside-chinas-hyper-modern-city",
+        "title": "Israel’s Eisenkot plays down unity government option after meeting Netanyahu",
+        "summary": "Gadi Eisenkot, leader of Israel’s centre-right Yashar party, appeared to play down the prospects of forming a unity government with Israeli Prime Minister Benjamin Netanyahu after the two men held two-hour talks on Sunday in Tel Aviv. Rather than an alliance with Netanyahu,…",
+        "link": "https://www.scmp.com/news/world/middle-east/article/3376212/israels-eisenkot-plays-down-unity-government-option-after-meeting-netanyahu",
         "source": "SCMP",
-        "timestamp": "2026-11-29T11:00:16+00:00"
+        "timestamp": "2026-11-29T19:20:02+00:00"
       },
       {
-        "title": "Large fire breaks out at warehouse in Hong Kong’s Tsing Yi",
-        "summary": "A large fire has broken out at a tin-sheet warehouse in Hong Kong’s Tsing Yi neighbourhood, sending plumes of thick black smoke into the sky. Police received numerous reports at 5.36pm on Sunday that a blaze had broken out at a warehouse belonging to a logistics firm on Tsing Yi…",
-        "link": "https://www.scmp.com/news/hong-kong/society/article/3376187/large-fire-breaks-out-warehouse-hong-kongs-tsing-yi",
+        "title": "France exhumes former labour minister’s body, reopens 47-year-old cold case",
+        "summary": "The body of a French minister was exhumed this week for autopsy, reopening a nearly 50-year-old political cold case and raising hopes for his family who contest he committed suicide in 1979 by drowning. Robert Boulin’s body was exhumed on Thursday and the autopsy was carried out…",
+        "link": "https://www.scmp.com/news/world/europe/article/3376211/france-exhumes-former-labour-ministers-body-reopens-47-year-old-cold-case",
         "source": "SCMP",
-        "timestamp": "2026-11-29T10:49:56+00:00"
+        "timestamp": "2026-11-29T18:55:09+00:00"
       },
       {
-        "title": "How the UAE is both challenging and partnering China in Africa’s high-stakes port race",
-        "summary": "When the container ship Celsius Edinburgh sails from Shanghai to Africa this week, it will launch Dubai-based DP World’s new weekly “China-Africa Link” service, connecting Shanghai, Ningbo and Nansha with Dar es Salaam and Maputo. Although this might seem like a routine…",
-        "link": "https://www.scmp.com/news/china/diplomacy/article/3376175/how-uae-both-challenging-and-partnering-china-africas-high-stakes-port-race",
+        "title": "Teenager dies in water slide accident at swimming pool in Germany",
+        "summary": "A 14-year-old boy has died following an accident at a swimming pool in the town of Albstadt in the southwestern German state of Baden-Wurttemberg, police reported on Sunday. Two visitors found the boy lifeless inside a white-water slide on Saturday, the report said. He had been…",
+        "link": "https://www.scmp.com/news/world/europe/article/3376210/teenager-dies-water-slide-accident-swimming-pool-germany",
         "source": "SCMP",
-        "timestamp": "2026-11-29T10:00:11+00:00"
+        "timestamp": "2026-11-29T18:38:18+00:00"
       },
       {
-        "title": "China ‘aftermath cleaners’ see rise in lonely deaths of seniors; grim trend spreads to youth",
-        "summary": "In China, a specialised cleaning profession has been attracting increasing attention in recent years amid the rise in people living alone. Known as “trauma cleaning” or “aftermath cleaning”, the profession has emerged in China in recent years. These cleaners are usually called…",
-        "link": "https://www.scmp.com/news/people-culture/trending-china/article/3376164/china-aftermath-cleaners-see-rise-lonely-deaths-seniors-grim-trend-spreads-youth",
+        "title": "SpaceX rejects Washington Post report Iran used Elon Musk’s Starlink to attack US",
+        "summary": "SpaceX on Sunday rejected ⁠reporting that Iran used Starlink ⁠satellite internet services in attacks on US forces after the United States and Israel launched strikes against Iran, claiming the story from the Washington Post was “patently false.” “To be clear, we have no evidence…",
+        "link": "https://www.scmp.com/news/world/united-states-canada/article/3376209/spacex-rejects-washington-post-report-iran-used-elon-musks-starlink-attack-us",
         "source": "SCMP",
-        "timestamp": "2026-11-29T10:00:09+00:00"
+        "timestamp": "2026-11-29T18:18:19+00:00"
       },
       {
-        "title": "Chinese and Japanese think tanks resume talks after row over Takaichi remarks",
-        "summary": "Researchers from Japanese and Chinese think tanks have resumed face-to-face dialogue in Shanghai for the first time since tensions escalated over Japanese Prime Minister Sanae Takaichi’s remarks on Taiwan. The Japanese non-profit organisation The Genron NPO and the Shanghai…",
-        "link": "https://www.scmp.com/news/china/diplomacy/article/3376184/chinese-and-japanese-think-tanks-resume-talks-after-row-over-takaichi-remarks",
+        "title": "Neutral Switzerland narrowly backs easing arms export rules",
+        "summary": "Swiss voters on Sunday narrowly agreed to ease curbs on weapons exports in a referendum pitting the country’s neutral and humanitarian traditions against security concerns and the interests of a billion-dollar arms industry. “Today, the people approved the amendment to the War…",
+        "link": "https://www.scmp.com/news/world/europe/article/3376208/neutral-switzerland-narrowly-backs-easing-arms-export-rules",
         "source": "SCMP",
-        "timestamp": "2026-11-29T09:44:19+00:00"
+        "timestamp": "2026-11-29T17:44:31+00:00"
       },
       {
-        "title": "Philippines urge caution as Russia sways foreigners into army",
-        "summary": "The Philippine government said on Sunday it is searching for about 30 of its citizens that one senator alleged were “tricked” into joining the Russian military. Senator Raffy Tulfo said he brought to the government’s attention a viral video showing Filipinos who said they were…",
-        "link": "https://www.scmp.com/news/asia/southeast-asia/article/3376183/philippines-urge-caution-russia-sways-foreigners-army",
+        "title": "Israel says it will seek first death penalty against a Palestinian since amended law",
+        "summary": "The Israeli military prosecution informed the family of an Israeli killed by a Palestinian in September that it was seeking the death penalty for the alleged shooter, the military said on Sunday, which would be the first ever use of the sentence against a Palestinian. “The…",
+        "link": "https://www.scmp.com/news/world/middle-east/article/3376207/israel-says-it-will-seek-first-death-penalty-against-palestinian-amended-law",
         "source": "SCMP",
-        "timestamp": "2026-11-29T09:24:52+00:00"
+        "timestamp": "2026-11-29T17:06:39+00:00"
       },
       {
-        "title": "Paul Chan backs closer ties with UK, Netherlands on innovation and technology",
-        "summary": "Hong Kong, the United Kingdom and the Netherlands share similar approaches to building their innovation and technology (I&amp;T) sectors and have ample room to work together, Financial Secretary Paul Chan Mo-po has said after wrapping up a week-long visit to the two European…",
-        "link": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3376182/paul-chan-backs-closer-ties-uk-netherlands-innovation-and-technology",
+        "title": "2 dead in Bangladesh unrest after Hasina announces she will end exile",
+        "summary": "Bangladeshi ruling party supporters have clashed with the supporters of a deposed former prime minister, leaving two people dead and scores injured, as the country’s political tensions continue, police and media reports said on Sunday. The violence took place at Zajira point in…",
+        "link": "https://www.scmp.com/news/asia/south-asia/article/3376204/2-dead-bangladesh-unrest-after-hasina-announces-she-will-end-exile",
         "source": "SCMP",
-        "timestamp": "2026-11-29T09:20:12+00:00"
+        "timestamp": "2026-11-29T15:06:03+00:00"
       },
       {
-        "title": "Why tech giants should respond to Cop31 call for greener AI",
-        "summary": "At the recent Cop31 UN climate change conference in the Turkish city of Antalya, AI’s growing demand for electricity finally made it onto the climate agenda. The Antalya Artificial Intelligence Pledge, launched on November 16, calls for cleaner electricity, more efficient…",
-        "link": "https://www.scmp.com/opinion/world-opinion/article/3376090/why-tech-giants-should-respond-cop31-call-greener-ai",
+        "title": "From stealth jets to warship tours: what to watch at the Zhuhai air show",
+        "summary": "China’s military is expanding the Zhuhai air show into a full-spectrum defence exhibition, with the People’s Liberation Army Ground Force announcing plans to display its latest combat hardware alongside major air force and navy line-ups. Running from December 7 to 13, the 16th…",
+        "link": "https://www.scmp.com/news/china/military/article/3376197/stealth-jets-warship-tours-what-watch-zhuhai-air-show",
         "source": "SCMP",
-        "timestamp": "2026-11-29T08:30:09+00:00"
+        "timestamp": "2026-11-29T15:00:12+00:00"
       },
       {
-        "title": "Pakistan will send troops, support Saudi Arabia after Houthi attacks",
-        "summary": "Pakistan’s military announced on Sunday that it will send troops to help strengthen Saudi Arabia’s defences following attacks by Yemen’s Iran-backed Houthi rebels. In a statement, it said the troops would carry out their duties within Saudi territory under existing defence…",
-        "link": "https://www.scmp.com/news/asia/south-asia/article/3376179/pakistan-will-send-troops-support-saudi-arabia-after-houthi-attacks",
+        "title": "Hong Kong father arrested after 11-year-old boy found alone in Tuen Mun park",
+        "summary": "A 51-year-old man has been arrested on suspicion of ill-treating or neglecting his 11-year-old son after the boy was found wandering alone in a Tuen Mun park. Police said on Sunday that a passer-by reported seeing the boy by himself in a park on Hing Kwai Street on Friday…",
+        "link": "https://www.scmp.com/news/hong-kong/society/article/3376203/hong-kong-father-arrested-after-11-year-old-boy-found-alone-tuen-mun-park",
         "source": "SCMP",
-        "timestamp": "2026-11-29T08:29:19+00:00"
+        "timestamp": "2026-11-29T14:31:55+00:00"
       },
       {
-        "title": "In Malaysia, strangers sleep side by side – for art",
-        "summary": "At a former sawmill in the Malaysian city of Ipoh, mats and mattresses were laid out for an art installation that invited visitors to lie down together and, if they could, fall asleep. The Tidur Lambak installation, which means “communal sleeping” in Malay, aimed to recreate a…",
-        "link": "https://www.scmp.com/week-asia/lifestyle-culture/article/3376078/malaysia-strangers-sleep-side-side-art",
+        "title": "Interpol assembly to examine fugitive framework, ‘silver notice’ and AI crime",
+        "summary": "Interpol’s general assembly in Hong Kong will examine a global fugitive apprehension framework, a new “silver notice” to freeze criminal financial assets and AI-assisted crimes, drawing more than 740 representatives from 160 member states when it opens on Monday. Wu Ying,…",
+        "link": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3376202/interpol-assembly-examine-fugitive-framework-silver-notice-and-ai-crime",
         "source": "SCMP",
-        "timestamp": "2026-11-29T08:00:12+00:00"
+        "timestamp": "2026-11-29T14:18:56+00:00"
       }
     ],
     "Japan": [
       {
-        "title": "Philippines searching for workers ‘tricked’ into joining Russian army",
+        "title": "Neutral Swiss vote on easing arms export rules",
+        "summary": "The Swiss government argued that Russia's 2022 invasion of Ukraine has changed Europe's security calculations.",
+        "link": "https://www.japantimes.co.jp/news/2026/11/29/world/swiss-vote-on-easing-arms/",
+        "source": "Japan Times",
+        "timestamp": "2026-11-29T12:07:00+00:00"
+      },
+      {
+        "title": "One killed in Bangladesh clashes ahead of ex-PM Hasina’s avowed return",
+        "summary": "Awami League supporters clashed with activists from the ruling BNP Party on Sunday in Gopalganj, Hasina's hometown and political stronghold.",
+        "link": "https://www.japantimes.co.jp/news/2026/11/29/asia-pacific/politics/bangladesh-clashes-hasina-return/",
+        "source": "Japan Times",
+        "timestamp": "2026-11-29T09:06:00+00:00"
+      },
+      {
+        "title": "Spain kicks off a year of EU elections with far right advancing",
+        "summary": "In Madrid, polls show the conservative People's Party is on track to oust the Socialist government of Pedro Sanchez.",
+        "link": "https://www.japantimes.co.jp/news/2026/11/29/world/politics/spain-eu-elections-far-right/",
+        "source": "Japan Times",
+        "timestamp": "2026-11-29T09:00:00+00:00"
+      },
+      {
+        "title": "Philippines searches for workers ‘tricked’ into joining Russian Army",
         "summary": "Both Russia and Ukraine have recruited thousands of foreigners for their armies since Moscow launched its offensive on Kyiv nearly five years ago.",
         "link": "https://www.japantimes.co.jp/news/2026/11/29/asia-pacific/philippines-workers-russian-army/",
         "source": "Japan Times",
@@ -685,30 +635,51 @@
         "link": "https://www.japantimes.co.jp/sports/2026/11/29/tennis/elena-rybakina-french-open-goals/",
         "source": "Japan Times",
         "timestamp": "2026-11-29T06:02:00+00:00"
-      },
-      {
-        "title": "For Takaichi, controversy lingers despite defeat of minister’s censure motion",
-        "summary": "Clashes in parliament are expected with just two weeks left to handle key bills, including a consumption tax cut for food and nonalcoholic beverages.",
-        "link": "https://www.japantimes.co.jp/news/2026/11/29/japan/politics/japan-controversy-censure-motion-defeat/",
-        "source": "Japan Times",
-        "timestamp": "2026-11-29T05:48:00+00:00"
-      },
-      {
-        "title": "Samsung Electronics gears up for debut of its first humanoid robot",
-        "summary": "The South Korean firm plans to showcase the robot at the Consumer Electronics Show in Las Vegas.",
-        "link": "https://www.japantimes.co.jp/business/2026/11/29/samsung-humanoid-robot-debut/",
-        "source": "Japan Times",
-        "timestamp": "2026-11-29T05:31:00+00:00"
-      },
-      {
-        "title": "Unity to be tested at ICC assembly after U.S. sanctions",
-        "summary": "On the first day of the meeting in The Hague ICC President Tomoko Akane plans to call on member states and regions to support the organization.",
-        "link": "https://www.japantimes.co.jp/news/2026/11/29/japan/politics/unity-tested-icc-assembly/",
-        "source": "Japan Times",
-        "timestamp": "2026-11-29T03:07:00+00:00"
       }
     ],
     "USA": [
+      {
+        "title": "Storms expected to affect travel for some as millions head home after Thanksgiving",
+        "summary": "Stormy weather is forecast for one of the busiest periods of the year for travel, with the TSA saying it will screen three million people at U.S. airports on Sunday alone.",
+        "link": "https://www.npr.org/2026/11/29/nx-s1-6057169/storms-post-thanksgiving-holiday-travel-weather",
+        "source": "NPR",
+        "timestamp": "2026-11-29T18:18:29+00:00"
+      },
+      {
+        "title": "College Board says hackers likely used AI to access student accounts",
+        "summary": "The SAT administrator said hackers likely used AI tools to get into systems students use to open accounts and apply for financial aid, accessing names and emails of some users.",
+        "link": "https://www.npr.org/2026/11/29/nx-s1-6057155/college-board-hackers-ai-access-student-accounts",
+        "source": "NPR",
+        "timestamp": "2026-11-29T16:32:50+00:00"
+      },
+      {
+        "title": "Thriftmas: Holiday shoppers are choosing second-hand stores to save money this year",
+        "summary": "Many shoppers are bucking high prices this holiday season by shopping at thrift stores. NPR's Emily Feng visits Fia Thomas's thrift store in Washington, D.C. with Post reporter Maggie Penman.",
+        "link": "https://www.npr.org/2026/11/29/nx-s1-6054130/thriftmas-holiday-shoppers-are-choosing-second-hand-stores-to-save-money-this-year",
+        "source": "NPR",
+        "timestamp": "2026-11-29T13:31:15+00:00"
+      },
+      {
+        "title": "Gov. Gavin Newsom took on homelessness. As he exits, California's crisis remains",
+        "summary": "The Democratic governor of California — and likely White House hopeful — tried to tackle homelessness. His ambitious agenda moved thousands of people indoors, yet the crisis has gotten worse.",
+        "link": "https://www.npr.org/2026/11/29/nx-s1-6053126/gov-gavin-newsom-homelessness-californias-crisis",
+        "source": "NPR",
+        "timestamp": "2026-11-29T12:00:00+00:00"
+      },
+      {
+        "title": "Israel's Netanyahu and Eisenkot met to discuss forming 'national unity government'",
+        "summary": "A joint statement by their parties Sunday said they had discussed \"the formation of a national unity government,\" with \"both sides seeking to bridge the substantial differences between them.\"",
+        "link": "https://www.npr.org/2026/11/29/nx-s1-6057115/israels-netanyahu-and-eisenkot-meet-to-discuss-forming-unity-government",
+        "source": "NPR",
+        "timestamp": "2026-11-29T11:46:08+00:00"
+      },
+      {
+        "title": "Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks",
+        "summary": "Pakistan's military announced Sunday that it will send troops to help strengthen Saudi Arabia's defenses amid relentless attacks by Yemen's Iran-backed Houthi rebels.",
+        "link": "https://www.npr.org/2026/11/29/nx-s1-6057111/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks",
+        "source": "NPR",
+        "timestamp": "2026-11-29T11:29:44+00:00"
+      },
       {
         "title": "5 ways states could expand voting access after Democrats' election gains",
         "summary": "Democratic wins in states like Arizona, Pennsylvania and Wisconsin could usher in efforts to expand voting rights and ballot access across the country.",
@@ -736,267 +707,232 @@
         "link": "https://www.npr.org/2026/11/28/nx-s1-6056410/united-fidelity-bank-failure-first-citizens",
         "source": "NPR",
         "timestamp": "2026-11-29T02:03:19+00:00"
-      },
-      {
-        "title": "After historic Macy's Parade postponement, marching bands fundraise to stay in New York",
-        "summary": "After a stormy weather forecast forced city officials to delay the Thanksgiving Day parade, donors big and small stepped in to help student musicians afford to stay on and perform.",
-        "link": "https://www.npr.org/2026/11/28/nx-s1-6056401/macys-parade-marching-bands-fundraise-new-york",
-        "source": "NPR",
-        "timestamp": "2026-11-28T22:30:32+00:00"
-      },
-      {
-        "title": "EPA says initial tests show no toxic lead contamination in Iowa following detonation",
-        "summary": "U.S. Army officials called the controlled detonation of roughly five tons of explosive lead azide on Wednesday a success. But some have criticized the Army for a lack of transparency.",
-        "link": "https://www.npr.org/2026/11/28/nx-s1-6056359/epa-results-iowa-lead-testing",
-        "source": "NPR",
-        "timestamp": "2026-11-28T17:32:26+00:00"
-      },
-      {
-        "title": "COP31 climate talks fail to reach an agreement on fossil fuel language",
-        "summary": "U.N. climate talks collapsed over whether to mention fossil fuels that cause global warning. Several countries and the E.U. would not accept a final proposal without this.",
-        "link": "https://www.npr.org/2026/11/28/nx-s1-6050187/cop31-talks-fall-apart",
-        "source": "NPR",
-        "timestamp": "2026-11-28T14:28:45+00:00"
-      },
-      {
-        "title": "Perspective: A hero's name lives on",
-        "summary": "During Pearl Harbor, sailor Doris Miller carried the wounded to safety and fired a machine gun at Japanese planes. Next week, construction of a new aircraft carrier, the USS Doris Miller, begins.",
-        "link": "https://www.npr.org/2026/11/28/nx-s1-6045586/perspective-a-heros-name-lives-on",
-        "source": "NPR",
-        "timestamp": "2026-11-28T13:00:00+00:00"
-      },
-      {
-        "title": "An explosion at a school in eastern Afghanistan kills 10, wounds 110",
-        "summary": "Local officials said the blast appeared to have originated in a neighboring depot for mining explosives.",
-        "link": "https://www.npr.org/2026/11/28/nx-s1-6056284/explosion-school-eastern-afghanistan",
-        "source": "NPR",
-        "timestamp": "2026-11-28T11:32:37+00:00"
-      },
-      {
-        "title": "New wave of Democratic attorneys general may reshape the justice system",
-        "summary": "The Democratic victories could have major effects for what alleged crimes are investigated, lawsuits filed and court cases heard across the U.S.",
-        "link": "https://www.npr.org/2026/11/28/g-s1-155837/democratic-attorneys-general-justice-system-texas",
-        "source": "NPR",
-        "timestamp": "2026-11-28T10:00:00+00:00"
       }
     ],
     "International": [
       {
-        "title": "Russian strikes on Ukraine kill three as Moscow claims to capture village",
-        "summary": "A woman was killed when Russian aerial bombs hit Zaporizhzhia&#039;s city centre, says local governor.",
-        "link": "https://www.aljazeera.com/news/2026/11/29/russian-strikes-on-ukraine-kill-three-as-moscow-claims-to-capture-village?traffic_source=rss",
+        "title": "Saudi-led coalition urges Houthis to return to negotiations",
+        "summary": "Saudi-led coalition spokesperson Turki al-Maliki says Yemen’s war could end “tomorrow” if the Houthis return to talks.",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/saudi-led-coalition-urges-houthis-to-return-to-negotiations?traffic_source=rss",
         "source": "Al Jazeera",
-        "timestamp": "2026-11-29T10:50:38+00:00"
+        "timestamp": "2026-11-29T19:14:13+00:00"
       },
       {
-        "title": "Bondi Beach attack hero receives Australia’s highest bravery award",
-        "summary": "Governor-General Sam Mostyn says Ahmed al-Ahmed awarded Cross of Valour for displaying &#039;the most conspicuous courage&#039;.",
-        "link": "https://www.aljazeera.com/news/2026/11/29/bondi-beach-attack-hero-receives-australias-highest-bravery-award?traffic_source=rss",
+        "title": "Arsenal survive VAR controversy to rescue stormy 2-2 draw with Man City",
+        "summary": "Timber levels with just seven minutes left as Arsenal defender&#039;s goal survives VAR check for handball and possible foul.",
+        "link": "https://www.aljazeera.com/sports/2026/11/29/arsenal-survive-var-controversy-to-rescue-stormy-2-2-draw-with-man-city?traffic_source=rss",
         "source": "Al Jazeera",
-        "timestamp": "2026-11-29T10:38:29+00:00"
+        "timestamp": "2026-11-29T18:57:53+00:00"
       },
       {
-        "title": "Myanmar nationalists protest ICJ ruling on Rohingya genocide",
-        "summary": "Myanmar nationalists protest ICJ ruling on Rohingya genocide",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/myanmar-nationalists-protest-icj-ruling-on-rohingya-genocide?traffic_source=rss",
+        "title": "Spain election results live: Exit polls soon as Sanchez, Feijoo in PM race",
+        "summary": "Millions of people have cast ballots in snap general election called by Prime Minister Pedro Sanchez.",
+        "link": "https://www.aljazeera.com/news/liveblog/2026/11/29/spain-election-results-live-exit-polls-soon-as-sanchez-feijoo-in-pm-race?traffic_source=rss",
         "source": "Al Jazeera",
-        "timestamp": "2026-11-29T10:35:29+00:00"
+        "timestamp": "2026-11-29T18:27:24+00:00"
       },
       {
-        "title": "Israeli West Bank settler industries are strangling the Palestinian economy",
-        "summary": "Settler industrial zones in the occupied West Bank are crippling Palestinian business and farming.",
-        "link": "https://www.aljazeera.com/features/2026/11/29/israeli-west-bank-settler-industries-are-strangling-the-palestinian-economy?traffic_source=rss",
+        "title": "F1 champ Antonelli wins dramatic Qatar GP as debris dashes Russell’s hopes",
+        "summary": "World champ finishes ahead of Mercedes teammate George Russell, who led for most of the race but was unlucky in the end.",
+        "link": "https://www.aljazeera.com/sports/2026/11/29/f1-champ-antonelli-wins-dramatic-qatar-gp-as-debris-dashes-russells-hopes?traffic_source=rss",
         "source": "Al Jazeera",
-        "timestamp": "2026-11-29T10:29:24+00:00"
+        "timestamp": "2026-11-29T18:08:22+00:00"
       },
       {
-        "title": "Pakistan sends troops to Saudi Arabia to boost defences against Houthis",
-        "summary": "A send-off ceremony was held for the departing troops, with Pakistan defence minister and Saudi ambassador attending.",
-        "link": "https://www.aljazeera.com/news/2026/11/29/pakistan-sends-troops-to-saudi-arabia-to-boost-defences-against-houthis?traffic_source=rss",
+        "title": "Sri Lanka A beat Pakistan A by one wicket to clinch Rising Stars Asia Cup",
+        "summary": "Sri Lanka A claim last-wicket win in a low-scoring final against Pakistan A to secure their third Asian title.",
+        "link": "https://www.aljazeera.com/sports/2026/11/29/pakistan-a-vs-sri-lanka-a-rising-stars-asia-cup-final-match-result?traffic_source=rss",
         "source": "Al Jazeera",
-        "timestamp": "2026-11-29T10:19:27+00:00"
+        "timestamp": "2026-11-29T17:49:25+00:00"
       },
       {
-        "title": "Philippine families seek justice as Duterte’s ICC trial set to open",
-        "summary": "Ex-president due in court for first day of trial for crimes against humanity in relation to deadly crackdown on drugs.",
-        "link": "https://www.aljazeera.com/news/2026/11/29/philippine-families-seek-justice-as-dutertes-icc-trial-set-to-open?traffic_source=rss",
-        "source": "Al Jazeera",
-        "timestamp": "2026-11-29T10:15:23+00:00"
-      },
-      {
-        "title": "Spain elections live: Polls open as Sanchez, Feijoo seek to become PM",
-        "summary": "Voters across Spain are heading to the polls to decide future of PM Sanchez&#039;s government.",
-        "link": "https://www.aljazeera.com/news/liveblog/2026/11/29/spain-elections-live-polls-open-in-countrys-snap-general-election?traffic_source=rss",
-        "source": "Al Jazeera",
-        "timestamp": "2026-11-29T09:40:55+00:00"
-      },
-      {
-        "title": "Pakistan’s donkey trade to China puts rural livelihoods at risk",
-        "summary": "As demand for donkey hides and meat grows, Balochistan&#039;s poor families struggle to replace the animals they depend on.",
-        "link": "https://www.aljazeera.com/news/2026/11/29/pakistans-donkey-trade-to-china-puts-rural-livelihoods-at-risk?traffic_source=rss",
-        "source": "Al Jazeera",
-        "timestamp": "2026-11-29T09:40:14+00:00"
-      },
-      {
-        "title": "Spanish journalist assaulted by Israeli settlers",
-        "summary": "Israeli settlers assaulted Spanish journalist Laura de Chiclana while reporting on settler violence in the West Bank.",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/spanish-journalist-assaulted-by-israeli-settlers?traffic_source=rss",
-        "source": "Al Jazeera",
-        "timestamp": "2026-11-29T09:39:27+00:00"
-      },
-      {
-        "title": "Israeli leadership rivals hold talks to break election deadlock",
-        "summary": "Caretaker Prime Minister Benjamin Netanyahu and Gadi Eisenkot have met after the former proposed a unity government.",
-        "link": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
+        "title": "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
+        "summary": "The large influx of migrants over the weekend has been the most difficult of the year, Greece's migration minister says.",
+        "link": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss",
         "source": "BBC World",
-        "timestamp": "2026-11-29T09:15:55+00:00"
+        "timestamp": "2026-11-29T17:36:28+00:00"
+      },
+      {
+        "title": "Rescuers save over 1,000 refugees and migrants off Greece’s Crete",
+        "summary": "Two die in a shipwreck as hundreds shelter outdoors ahead of heavy rain and gale-force winds.",
+        "link": "https://www.aljazeera.com/news/2026/11/29/rescuers-save-over-1000-refugees-and-migrants-off-greeces-crete?traffic_source=rss",
+        "source": "Al Jazeera",
+        "timestamp": "2026-11-29T17:35:01+00:00"
+      },
+      {
+        "title": "Myanmar air raids kill at least 70 civilians, including children",
+        "summary": "The military reportedly struck a wedding venue, residential areas and a school during days of attacks across the country.",
+        "link": "https://www.aljazeera.com/news/2026/11/29/myanmar-air-raids-kill-at-least-70-civilians-including-children?traffic_source=rss",
+        "source": "Al Jazeera",
+        "timestamp": "2026-11-29T17:32:53+00:00"
+      },
+      {
+        "title": "Israeli politician vows to build Jewish temple at Al-Aqsa",
+        "summary": "Israeli politician Moshe Feiglin vowed to build a Jewish temple at Al-Aqsa Mosque in occupied East Jerusalem.",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/israeli-politician-vows-to-build-jewish-temple-at-al-aqsa?traffic_source=rss",
+        "source": "Al Jazeera",
+        "timestamp": "2026-11-29T17:20:51+00:00"
+      },
+      {
+        "title": "Jerusalem Daily: Netanyahu offers to rotate Israeli premiership",
+        "summary": "Israeli caretaker Prime Minister Benjamin Netanyahu has proposed a rotating premiership with his rival Gadi Eisenkot.",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/jerusalem-daily-netanyahu-offers-to-rotate-israeli-premiership?traffic_source=rss",
+        "source": "Al Jazeera",
+        "timestamp": "2026-11-29T17:10:25+00:00"
       }
     ],
     "Sports": [
       {
-        "title": "Ombudsman bows out on top in the Japan Cup",
-        "summary": "Ombudsman bowed out at the top of his game with a superb victory for John and Thady Gosden in the Japan Cup at Tokyo.",
-        "link": "https://www.skysports.com/racing/news/12040/13617896/ombudsman-sweeps-to-success-in-japan-cup-to-end-illustrious-career-on-a-high",
-        "source": "Sky Sports",
-        "timestamp": "2026-11-29T10:08:00+00:00"
-      },
-      {
-        "title": "Transfer rumors, news: Man United eye January move for defender Calvin Bassey",
-        "summary": "Manchester United's path to signing Fulham Calvin Bassey looks clear as they try to strengthen their defense in January. Transfer Talk has the latest.",
-        "link": "https://www.espn.com/soccer/story/_/id/50630837/transfer-rumors-news-manchester-united-bassey",
-        "source": "ESPN",
-        "timestamp": "2026-11-29T10:04:16+00:00"
-      },
-      {
-        "title": "Grealish returns for Everton as Frimpong preferred to Araujo LIVE!",
-        "summary": "",
-        "link": "https://www.skysports.com/football/everton-vs-liverpool/live/559557",
-        "source": "Sky Sports",
-        "timestamp": "2026-11-29T10:00:00+00:00"
-      },
-      {
-        "title": "GB's Smith ends 'dream' captaincy as likely successor emerges",
-        "summary": "Leon Smith looks back at his time as Britain's Davis Cup captain, including their stunning 2015 triumph.",
-        "link": "https://www.bbc.co.uk/sport/tennis/articles/cqlym4j2g7evo?at_medium=RSS&at_campaign=rss",
+        "title": "Police charge Hearts fan over alleged hate crime at Celtic match",
+        "summary": "Police Scotland said a 36-year-old man has been arrested and charged with a hate crime.",
+        "link": "https://www.bbc.co.uk/news/articles/cmkg51j3rp32o?at_medium=RSS&at_campaign=rss",
         "source": "BBC Sport",
-        "timestamp": "2026-11-29T09:01:32+00:00"
+        "timestamp": "2026-11-29T19:02:26+00:00"
       },
       {
-        "title": "Von Dellingshausen wins DP World Tour opener",
-        "summary": "Nicolai von Dellingshausen holds off a rally by Nicolai Hojgaard to win the Australian PGA Championship in Sydney.",
-        "link": "https://www.bbc.co.uk/sport/golf/articles/cwlyl97y6yvyo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Sport",
-        "timestamp": "2026-11-29T08:49:36+00:00"
-      },
-      {
-        "title": "Humbling defeat will help England's continued progress",
-        "summary": "In his latest BBC Sport column, World Cup winner Matt Dawson reflects on England's Nations Championship campaign, after they finished with a defeat by New Zealand.",
-        "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cqx2wjpxj3gpo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Sport",
-        "timestamp": "2026-11-29T08:46:35+00:00"
-      },
-      {
-        "title": "Scorecard: Australia vs England, fourth T20 international, Sydney",
-        "summary": "Latest score from the fourth T20 international between England and Australia at the Sydney Cricket Ground. England lead the five-match series 2-1.",
-        "link": "https://www.skysports.com/cricket/australia-v-england/scorecard/9a641d18-14bf-5a5d-8f0a-a5859bf905a3",
+        "title": "France beat Springboks in epic Nations Championship final",
+        "summary": "A&#160;Theo Attissogbe try in the final play of an epic contest saw France beat South Africa 40-34 and clinch the inaugural Nations Championship title at Allianz Stadium Twickenham.",
+        "link": "https://www.skysports.com/rugby-union/france-vs-south-africa/report/111705",
         "source": "Sky Sports",
-        "timestamp": "2026-11-29T08:10:00+00:00"
+        "timestamp": "2026-11-29T19:00:00+00:00"
       },
       {
-        "title": "Von Dellingshausen wins Australian PGA title after tense finish",
-        "summary": "Lightning delays and a large chasing pack were not enough to derail Nicolai von Dellingshausen's final round as the 33-year-old German claimed the Australian PGA title by two strokes for his second DP World Tour victory.",
-        "link": "https://www.skysports.com/golf/news/12040/13617877/nicolai-von-dellingshausen-wins-australian-pga-championship-after-coming-through-tense-finish-in-sydney",
+        "title": "Arsenal rescue draw vs Man City in controversy-packed game",
+        "summary": "FREE TO WATCH: Highlights from the Premier League match between Arsenal and Manchester City.",
+        "link": "https://www.skysports.com/watch/video/13618142/arsenal-2-2-man-city-premier-league-highlights",
         "source": "Sky Sports",
-        "timestamp": "2026-11-29T07:56:00+00:00"
+        "timestamp": "2026-11-29T18:53:00+00:00"
       },
       {
-        "title": "England take third wicket but Marsh 50 leading Australia chase of 182 LIVE!",
-        "summary": "",
-        "link": "https://www.skysports.com/cricket/live-blog/12040/13617441/australia-vs-england-fourth-t20-live-latest-cricket-score-and-updates-from-the-sydney-cricket-ground-as-harry-brooks-side-target-series-win",
-        "source": "Sky Sports",
-        "timestamp": "2026-11-29T07:55:00+00:00"
-      },
-      {
-        "title": "Who am I? Plus today's other quizzes",
-        "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
-        "link": "https://www.bbc.co.uk/sport/football/articles/c9e85715my6zo?at_medium=RSS&at_campaign=rss",
+        "title": "Antonelli wins in Qatar despite offering victory to Russell",
+        "summary": "Kimi Antonelli beats George Russell in a private Mercedes battle for victory in the Qatar after the Briton was delayed by car damage.",
+        "link": "https://www.bbc.co.uk/sport/formula1/articles/c3pw4v8z9p2yo?at_medium=RSS&at_campaign=rss",
         "source": "BBC Sport",
-        "timestamp": "2026-11-29T07:39:57+00:00"
+        "timestamp": "2026-11-29T18:40:36+00:00"
+      },
+      {
+        "title": "Should Man City have been awarded a penalty?",
+        "summary": "Man City were denied a penalty as VAR deemed that Viktor Gyokeres had his arms in a natural position after Josko Gvardiol's stoppage time shot was blocked by the Arsenal striker.",
+        "link": "https://www.skysports.com/watch/video/13618123/pen-appeal-j-gvardiol-arsenal-2-2-manchester-city",
+        "source": "Sky Sports",
+        "timestamp": "2026-11-29T18:35:00+00:00"
+      },
+      {
+        "title": "Brilliant Bouaddi and Anderson impress - Arsenal v Man City player ratings",
+        "summary": "How Arsenal and Man City players rated in Sunday's Premier League match.",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cqn7060pjkreo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Sport",
+        "timestamp": "2026-11-29T18:34:56+00:00"
+      },
+      {
+        "title": "Man City denied by 'shocking' VAR decision in Arsenal draw",
+        "summary": "Manchester City were denied by a \"shocking\" stoppage-time VAR decision over handball in their 2-2 draw with Arsenal.",
+        "link": "https://www.skysports.com/football/news/12040/13618120/man-city-denied-by-shocking-var-decision-over-handball-in-thrilling-draw-at-arsenal",
+        "source": "Sky Sports",
+        "timestamp": "2026-11-29T18:29:00+00:00"
+      },
+      {
+        "title": "Final-frame brilliance sees O'Sullivan beats Lisowski in opener",
+        "summary": "Ronnie O'Sullivan progresses to the next round of the UK Championship after a stylish victory over fellow countryman Jack Lisowski, with a vintage 133 clearance in the final frame.",
+        "link": "https://www.bbc.co.uk/sport/articles/c6742jl79gxjo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Sport",
+        "timestamp": "2026-11-29T18:16:57+00:00"
+      },
+      {
+        "title": "Man City denied late penalty by VAR in stormy draw with Arsenal",
+        "summary": "Manchester City were controversially denied a stoppage-time penalty in an incident-packed 2-2 draw with Premier League leaders Arsenal at the Emirates Stadium.",
+        "link": "https://www.skysports.com/football/arsenal-vs-manchester-city/report/559554",
+        "source": "Sky Sports",
+        "timestamp": "2026-11-29T18:15:00+00:00"
+      },
+      {
+        "title": "Dunloy through to All-Ireland camogie final",
+        "summary": "Dunloy are through to the All-Ireland Club Camogie final with a 1-9 to 0-11 victory over Dicksboro in Carlow.",
+        "link": "https://www.bbc.co.uk/sport/articles/cq99e30k9zzvo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Sport",
+        "timestamp": "2026-11-29T18:11:19+00:00"
       }
     ],
     "World Politics": [
       {
-        "title": "Labour consider charging licence fee to Netflix viewers, reports say – UK politics live",
-        "summary": "Subscribers to streaming services may have to pay £180 annual fee in Labour bid to boost BBC financesPowell acknowledged that while the marked academic testing scores of British schools over the past decade had gone up, “the disadvantage gaps has not narrowed at all”.She…",
-        "link": "https://www.theguardian.com/politics/live/2026/nov/29/labour-bbc-iplayer-licence-fee-netflix-disney-amazon-prime-education-misinformation-curriculum-latest-news-updates",
+        "title": "Voting closes in Spain as poll puts rightwing parties on course for potential majority – Europe live",
+        "summary": "The snap general election could put a far-right party in government for the first time since the country’s return to democracyin MadridMeanwhile, our Spain correspondent Sam Jones and I spent our day talking to voters ahead of today’s vote. Continue reading...",
+        "link": "https://www.theguardian.com/world/live/2026/nov/29/spain-snap-elections-pedro-sanchez-alberto-nunez-feijoo-santiago-abascal-vox-far-right-franco-latest-news-updates",
         "source": "The Guardian World",
-        "timestamp": "2026-11-29T11:02:34+00:00"
+        "timestamp": "2026-11-29T19:34:37+00:00"
       },
       {
-        "title": "Who will reap the riches of the AI Gilded Age?",
-        "summary": "It could portend a future in which owners of capital take all, or enable small businesses to reap huge productivity gainsArtificial intelligence hasn’t quite recreated the Gilded Age, yet. Dario Amodei and his six co-founders have been made immensely rich. But their windfall…",
-        "link": "https://www.theguardian.com/technology/2026/nov/29/anthropic-ipo-business-productivity-inequality",
+        "title": "No 10 says it still intends to bring in law to strip Peter Mandelson of peerage",
+        "summary": "Downing Street says it is committed to bill that enables removal of disgraced peers’ titles but declines to say whenDowning Street has said it will bring forward legislation to strip Peter Mandelson of his peerage, after reports the government had shelved plans to remove his…",
+        "link": "https://www.theguardian.com/politics/2026/nov/29/no-10-change-law-peter-mandelson-peerage",
         "source": "The Guardian World",
-        "timestamp": "2026-11-29T11:00:07+00:00"
+        "timestamp": "2026-11-29T19:25:47+00:00"
       },
       {
-        "title": "Trump’s Nvidia intervention shows disdain for voters’ corruption concerns",
-        "summary": "The president’s pressure to reinstate Jensen Huang as CEO is calculated to have increased his personal wealth by $15mIf the Republicans’ thumping rejection in the midterms was meant as a rebuke over voters’ fears about rising corruption, Donald Trump’s brazen actions over Nvidia…",
-        "link": "https://www.theguardian.com/us-news/2026/nov/29/trump-nvidia-corruption-concerns-jensen-huang",
-        "source": "The Guardian World",
-        "timestamp": "2026-11-29T11:00:06+00:00"
+        "title": "Informer TV owner Vucicevic arrested: Has the reckoning with Serbia's pro-Vucic media machine begun?",
+        "summary": "The arrest of media owner Dragan J. Vucicevic raises questions about whether Serbia is holding the people behind the country's pro-Vucic media accountable — or whether this is another political power struggle.",
+        "link": "https://www.dw.com/en/informer-tv-owner-vucicevic-arrested-has-the-reckoning-with-serbia-s-pro-vucic-media-machine-begun/a-80074650?maca=en-rss-en-world-4025-rdf",
+        "source": "DW World",
+        "timestamp": "2026-11-29T19:14:00+00:00"
       },
       {
-        "title": "Channel 4’s decision to platform Huw Edwards ‘disappointing’, Lucy Powell says",
-        "summary": "Education secretary speaks as child sexual abuse survivors call for channel to pull documentaryChannel 4’s decision to give Huw Edwards a platform is “deeply disappointing”, the education secretary has said, as survivors of sexual abuse called on the broadcaster to cancel plans…",
-        "link": "https://www.theguardian.com/media/2026/nov/29/channel-4-huw-edwards-documentary-lucy-powell",
+        "title": "Fresh plagiarism claims made against Jilly Cooper over her bestseller Riders",
+        "summary": "Author’s 1985 book directly borrowed from the memoirs of two champion showjumpers, according to the ObserverJilly Cooper has been accused of further plagiarism, this time in her novel Riders, the book that made her a publishing sensation.The 1985 novel allegedly borrows from…",
+        "link": "https://www.theguardian.com/books/2026/nov/29/fresh-plagiarism-claims-made-against-jilly-cooper-over-her-bestseller-riders",
         "source": "The Guardian World",
-        "timestamp": "2026-11-29T10:59:44+00:00"
+        "timestamp": "2026-11-29T18:47:11+00:00"
       },
       {
-        "title": "Spain voting in election that could put far right in power for first time since Franco",
-        "summary": "Socialist PM Pedro Sánchez’s high-stakes gamble could end in defeat to a coalition including the far-right VoxSpaniards are voting in a high-stakes snap general election that could put a far-right party in government for the first time since the country’s return to democracy…",
-        "link": "https://www.theguardian.com/world/2026/nov/28/spain-vote-election-could-far-right-power-first-time-franco",
+        "title": "Chris Van Hollen says he has ‘north of 15’ votes days before Senate leader election",
+        "summary": "Maryland Democrat needs 28 supporters to defeat Chuck Schumer for Senate majority leader on TuesdaySenator Chris Van Hollen said on Sunday he has “north of 15” votes in his bid to become the next Senate majority leader, short of the 28 he needs to defeat Chuck Schumer in a vote…",
+        "link": "https://www.theguardian.com/us-news/2026/nov/29/chris-van-hollen-votes-senate-election",
         "source": "The Guardian World",
-        "timestamp": "2026-11-29T10:34:59+00:00"
+        "timestamp": "2026-11-29T18:33:17+00:00"
       },
       {
-        "title": "Kremlin using sport to legitimise aggression, says Estonia PM as he pushes for EU ban on Russian athletes",
-        "summary": "Russia has made a creeping return to international sport while continuing to bombard Ukraine and launching hybrid attacks across Europe The European Union has been urged by Estonia’s leader to ban Russians from taking part in sports events that he says are used by the Kremlin to…",
-        "link": "https://www.theguardian.com/world/2026/nov/29/kremlin-using-sport-legitimise-aggression-estonia-pm-pushes-for-eu-ban-russian-athletes",
+        "title": "Spanish general election 2026: live results",
+        "summary": "Voters in Spain went to the polls on Sunday for a snap general election called by the Socialist prime minister, Pedro Sánchez.Most polls close at 20.00 Madrid time, 19.00 GMT. First results expected an hour laterElections were held on Sunday for both houses of parliament: the…",
+        "link": "https://www.theguardian.com/world/ng-interactive/2026/nov/29/spanish-general-election-2026-live-results",
         "source": "The Guardian World",
-        "timestamp": "2026-11-29T10:00:06+00:00"
+        "timestamp": "2026-11-29T18:30:47+00:00"
       },
       {
-        "title": "‘Historic moment’ as Europe to decide on continent’s first human space programme",
-        "summary": "Ministers will vote on €10bn space project in hopes of ending reliance on US to get astronauts into spaceEuropean leaders are to make a historic decision on whether to launch the continent’s first human space-flight programme.Ministers will meet in Rome on 15 December to decide…",
-        "link": "https://www.theguardian.com/science/2026/nov/29/europe-continents-first-human-space-programme-esa-nasa",
+        "title": "Switzerland votes to ease strict restrictions on arms exports",
+        "summary": "Proposal would allow Berne to override strict neutrality laws and sell weapons to 36 western ​countries even if involved in conflictsSwiss voters have decided to ease strict restrictions on arms exports, in a vote that shows tensions over the Alpine nation’s traditional…",
+        "link": "https://www.theguardian.com/world/2026/nov/29/switzerland-votes-to-ease-strict-restrictions-on-arms-exports",
         "source": "The Guardian World",
-        "timestamp": "2026-11-29T07:00:03+00:00"
+        "timestamp": "2026-11-29T18:02:14+00:00"
       },
       {
-        "title": "Teachers’ pensions stopped as transfer to new administrator unleashes chaos",
-        "summary": "£233m contract awarded to Tata IT firm was supposed to fix years of failures under previous administrator CapitaLast month, without warning, Maria Spyrou stopped receiving her pension. The retired teacher was informed by Teachers’ Pensions that her payments were halted because…",
-        "link": "https://www.theguardian.com/money/2026/nov/29/teachers-pensions-stopped-new-administrator-england-wales-scheme-chaos-tata",
+        "title": "Democrats to question Jensen Huang on what information he gave Alice Huang",
+        "summary": "Nvidia CEO to appear before House intelligence committee amid concerns China gained access to best US chipsUS lawmakers will demand that Nvidia CEO Jensen Huang tell them what he told Alice Huang during their alleged affair amid concerns China gained access to the best US…",
+        "link": "https://www.theguardian.com/us-news/2026/nov/29/democrats-jensen-huang-alice-huang",
         "source": "The Guardian World",
-        "timestamp": "2026-11-29T07:00:02+00:00"
+        "timestamp": "2026-11-29T17:48:30+00:00"
       },
       {
-        "title": "Daniel Andrews, Jacinta Allan acknowledge ‘tough time for Labor’ – as it happened",
-        "summary": "Full report: Victorian Coalition wins majority government as Labor suffers historic defeatVictoria election live results: votes tracker, map and seat counts‘Worse than anyone feared’: how Victorian Labor unravelled after 12 years in governmentJess Wilson’s rapid rise is hard to…",
-        "link": "https://www.theguardian.com/australia-news/live/2026/nov/29/victorian-election-live-results-updates-premier-jess-wilson-ben-carroll-liberals-one-nation-2026-votes-latest-news-ntwnfb",
+        "title": "Thames Water creditors to offer UK government ‘golden share’ in rescue proposal",
+        "summary": "Exclusive: Enhanced offer from consortium led by group of US hedge funds comes as Burnham mulls options for debt-ridden water firmCreditors to troubled Thames Water are expected to offer the UK government a “golden share” in the utility, giving ministers influence over its…",
+        "link": "https://www.theguardian.com/business/2026/nov/29/thames-water-creditors-offer-uk-government-golden-share-in-rescue-proposal",
         "source": "The Guardian World",
-        "timestamp": "2026-11-29T06:39:26+00:00"
+        "timestamp": "2026-11-29T17:18:09+00:00"
       },
       {
-        "title": "‘Spent nothing and got nothing’: One Nation candidates question Victorian election campaign strategy",
-        "summary": "Candidates and campaigners ask whether party did all it could to secure expected number of lower house seats given surge in statewide primary voteLive votes tracker, map and seat countsGet our daily political email, free app or daily news podcastVictorian One Nation candidates…",
-        "link": "https://www.theguardian.com/australia-news/2026/nov/29/one-nation-candidates-question-victorian-election-campaign-strategy-pauline-hanson-barnaby-joyce-ntwnfb",
+        "title": "Beaver releases in England in doubt after two found dead with disease lethal to cattle",
+        "summary": "Farmers call for review of reintroduction programme after bovine TB detected in two wild beaversThe release of wild beavers in England may be under threat after two were found dead with bovine tuberculosis.This disease can be devastating to cattle herds, and is the justification…",
+        "link": "https://www.theguardian.com/world/2026/nov/29/beaver-releases-in-england-in-doubt-after-two-found-dead-with-disease-lethal-to-cattle",
         "source": "The Guardian World",
-        "timestamp": "2026-11-29T06:15:54+00:00"
+        "timestamp": "2026-11-29T17:04:41+00:00"
       }
     ],
     "AI-Buzz": [
+      {
+        "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+        "summary": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
+        "link": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+        "source": "TechCrunch AI",
+        "timestamp": "2026-11-29T15:36:00+00:00"
+      },
       {
         "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
         "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
@@ -1059,85 +995,78 @@
         "link": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
         "source": "TechCrunch AI",
         "timestamp": "2026-11-26T20:03:54+00:00"
-      },
-      {
-        "title": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
-        "summary": "On the same day that Anthropic entered the public market, a painstakingly human video game became one of most successful entertainment launches of all time.",
-        "link": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
-        "source": "TechCrunch AI",
-        "timestamp": "2026-11-26T16:00:00+00:00"
       }
     ],
     "World Conflicts": [
       {
-        "title": "Russian strikes on Ukraine kill three as Moscow claims to capture village",
-        "summary": "A woman was killed when Russian aerial bombs hit Zaporizhzhia&#039;s city centre, says local governor.",
-        "link": "https://www.aljazeera.com/news/2026/11/29/russian-strikes-on-ukraine-kill-three-as-moscow-claims-to-capture-village?traffic_source=rss",
+        "title": "Saudi-led coalition urges Houthis to return to negotiations",
+        "summary": "Saudi-led coalition spokesperson Turki al-Maliki says Yemen’s war could end “tomorrow” if the Houthis return to talks.",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/saudi-led-coalition-urges-houthis-to-return-to-negotiations?traffic_source=rss",
         "source": "Al Jazeera",
-        "timestamp": "2026-11-29T10:50:38+00:00"
+        "timestamp": "2026-11-29T19:14:13+00:00"
       },
       {
-        "title": "Bondi Beach attack hero receives Australia’s highest bravery award",
-        "summary": "Governor-General Sam Mostyn says Ahmed al-Ahmed awarded Cross of Valour for displaying &#039;the most conspicuous courage&#039;.",
-        "link": "https://www.aljazeera.com/news/2026/11/29/bondi-beach-attack-hero-receives-australias-highest-bravery-award?traffic_source=rss",
+        "title": "Arsenal survive VAR controversy to rescue stormy 2-2 draw with Man City",
+        "summary": "Timber levels with just seven minutes left as Arsenal defender&#039;s goal survives VAR check for handball and possible foul.",
+        "link": "https://www.aljazeera.com/sports/2026/11/29/arsenal-survive-var-controversy-to-rescue-stormy-2-2-draw-with-man-city?traffic_source=rss",
         "source": "Al Jazeera",
-        "timestamp": "2026-11-29T10:38:29+00:00"
+        "timestamp": "2026-11-29T18:57:53+00:00"
       },
       {
-        "title": "Myanmar nationalists protest ICJ ruling on Rohingya genocide",
-        "summary": "Myanmar nationalists protest ICJ ruling on Rohingya genocide",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/myanmar-nationalists-protest-icj-ruling-on-rohingya-genocide?traffic_source=rss",
+        "title": "Spain election results live: Exit polls soon as Sanchez, Feijoo in PM race",
+        "summary": "Millions of people have cast ballots in snap general election called by Prime Minister Pedro Sanchez.",
+        "link": "https://www.aljazeera.com/news/liveblog/2026/11/29/spain-election-results-live-exit-polls-soon-as-sanchez-feijoo-in-pm-race?traffic_source=rss",
         "source": "Al Jazeera",
-        "timestamp": "2026-11-29T10:35:29+00:00"
+        "timestamp": "2026-11-29T18:27:24+00:00"
       },
       {
-        "title": "Israeli West Bank settler industries are strangling the Palestinian economy",
-        "summary": "Settler industrial zones in the occupied West Bank are crippling Palestinian business and farming.",
-        "link": "https://www.aljazeera.com/features/2026/11/29/israeli-west-bank-settler-industries-are-strangling-the-palestinian-economy?traffic_source=rss",
+        "title": "F1 champ Antonelli wins dramatic Qatar GP as debris dashes Russell’s hopes",
+        "summary": "World champ finishes ahead of Mercedes teammate George Russell, who led for most of the race but was unlucky in the end.",
+        "link": "https://www.aljazeera.com/sports/2026/11/29/f1-champ-antonelli-wins-dramatic-qatar-gp-as-debris-dashes-russells-hopes?traffic_source=rss",
         "source": "Al Jazeera",
-        "timestamp": "2026-11-29T10:29:24+00:00"
+        "timestamp": "2026-11-29T18:08:22+00:00"
       },
       {
-        "title": "Pakistan sends troops to Saudi Arabia to boost defences against Houthis",
-        "summary": "A send-off ceremony was held for the departing troops, with Pakistan defence minister and Saudi ambassador attending.",
-        "link": "https://www.aljazeera.com/news/2026/11/29/pakistan-sends-troops-to-saudi-arabia-to-boost-defences-against-houthis?traffic_source=rss",
+        "title": "Sri Lanka A beat Pakistan A by one wicket to clinch Rising Stars Asia Cup",
+        "summary": "Sri Lanka A claim last-wicket win in a low-scoring final against Pakistan A to secure their third Asian title.",
+        "link": "https://www.aljazeera.com/sports/2026/11/29/pakistan-a-vs-sri-lanka-a-rising-stars-asia-cup-final-match-result?traffic_source=rss",
         "source": "Al Jazeera",
-        "timestamp": "2026-11-29T10:19:27+00:00"
+        "timestamp": "2026-11-29T17:49:25+00:00"
       },
       {
-        "title": "Philippine families seek justice as Duterte’s ICC trial set to open",
-        "summary": "Ex-president due in court for first day of trial for crimes against humanity in relation to deadly crackdown on drugs.",
-        "link": "https://www.aljazeera.com/news/2026/11/29/philippine-families-seek-justice-as-dutertes-icc-trial-set-to-open?traffic_source=rss",
-        "source": "Al Jazeera",
-        "timestamp": "2026-11-29T10:15:23+00:00"
+        "title": "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
+        "summary": "The large influx of migrants over the weekend has been the most difficult of the year, Greece's migration minister says.",
+        "link": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Europe",
+        "timestamp": "2026-11-29T17:36:28+00:00"
       },
       {
-        "title": "Spain elections live: Polls open as Sanchez, Feijoo seek to become PM",
-        "summary": "Voters across Spain are heading to the polls to decide future of PM Sanchez&#039;s government.",
-        "link": "https://www.aljazeera.com/news/liveblog/2026/11/29/spain-elections-live-polls-open-in-countrys-snap-general-election?traffic_source=rss",
+        "title": "Rescuers save over 1,000 refugees and migrants off Greece’s Crete",
+        "summary": "Two die in a shipwreck as hundreds shelter outdoors ahead of heavy rain and gale-force winds.",
+        "link": "https://www.aljazeera.com/news/2026/11/29/rescuers-save-over-1000-refugees-and-migrants-off-greeces-crete?traffic_source=rss",
         "source": "Al Jazeera",
-        "timestamp": "2026-11-29T09:40:55+00:00"
+        "timestamp": "2026-11-29T17:35:01+00:00"
       },
       {
-        "title": "Pakistan’s donkey trade to China puts rural livelihoods at risk",
-        "summary": "As demand for donkey hides and meat grows, Balochistan&#039;s poor families struggle to replace the animals they depend on.",
-        "link": "https://www.aljazeera.com/news/2026/11/29/pakistans-donkey-trade-to-china-puts-rural-livelihoods-at-risk?traffic_source=rss",
+        "title": "Myanmar air raids kill at least 70 civilians, including children",
+        "summary": "The military reportedly struck a wedding venue, residential areas and a school during days of attacks across the country.",
+        "link": "https://www.aljazeera.com/news/2026/11/29/myanmar-air-raids-kill-at-least-70-civilians-including-children?traffic_source=rss",
         "source": "Al Jazeera",
-        "timestamp": "2026-11-29T09:40:14+00:00"
+        "timestamp": "2026-11-29T17:32:53+00:00"
       },
       {
-        "title": "Spanish journalist assaulted by Israeli settlers",
-        "summary": "Israeli settlers assaulted Spanish journalist Laura de Chiclana while reporting on settler violence in the West Bank.",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/spanish-journalist-assaulted-by-israeli-settlers?traffic_source=rss",
+        "title": "Israeli politician vows to build Jewish temple at Al-Aqsa",
+        "summary": "Israeli politician Moshe Feiglin vowed to build a Jewish temple at Al-Aqsa Mosque in occupied East Jerusalem.",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/israeli-politician-vows-to-build-jewish-temple-at-al-aqsa?traffic_source=rss",
         "source": "Al Jazeera",
-        "timestamp": "2026-11-29T09:39:27+00:00"
+        "timestamp": "2026-11-29T17:20:51+00:00"
       },
       {
-        "title": "Saudi-led coalition strikes Houthi targets in Yemen",
-        "summary": "Saudi-led coalition released video showing strikes in Yemen targeting ‘vital resources’ of Houthi missile production.",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/saudi-led-coalition-strikes-houthi-targets-in-yemen?traffic_source=rss",
+        "title": "Jerusalem Daily: Netanyahu offers to rotate Israeli premiership",
+        "summary": "Israeli caretaker Prime Minister Benjamin Netanyahu has proposed a rotating premiership with his rival Gadi Eisenkot.",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/jerusalem-daily-netanyahu-offers-to-rotate-israeli-premiership?traffic_source=rss",
         "source": "Al Jazeera",
-        "timestamp": "2026-11-29T09:05:49+00:00"
+        "timestamp": "2026-11-29T17:10:25+00:00"
       }
     ]
   }
