@@ -10,7 +10,7 @@ import re
 import sys
 import urllib.request
 
-LINE = re.compile(r"--- ([\w.-]+):([\w.-]+)(?::([^\s:]+))?(?: -> ([^\s:]+))?")
+LINE = re.compile(r"--- ([\w.-]+):([\w.-]+)(?::(\{[^}]*\}|[^\s:]+))?(?: -> ([^\s:]+))?")
 # An old release with published advisories, to prove that the lookup works.
 CONTROL = ("org.json:json", "20180813")
 
@@ -18,7 +18,7 @@ CONTROL = ("org.json:json", "20180813")
 def shipped_libraries(text):
     found = set()
     for group, name, declared, resolved in LINE.findall(text):
-        found.add((f"{group}:{name}", resolved or declared.strip("{}")))
+        found.add((f"{group}:{name}", resolved or declared.strip("{}").split()[-1]))
     return sorted(found)
 
 
