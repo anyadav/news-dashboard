@@ -1,0 +1,84 @@
+name: Build Android App
+
+on:
+  push:
+    paths:
+      - "android/**"
+      - ".github/workflows/android.yml"
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+
+      - name: Set up Java
+        uses: actions/setup-java@b6effb05e454b25005698d916606bdc6ffcbf961 # v5
+        with:
+          distribution: temurin
+          java-version: "17"
+          cache: gradle
+
+      # The wrapper is a binary in the repository, so prove it is Gradle's own.
+      - name: Verify Gradle wrapper
+        run: |
+          expected=$(curl -fsSL https://services.gradle.org/distributions/gradle-8.14.3-wrapper.jar.sha256)
+          echo "$expected  android/gradle/wrapper/gradle-wrapper.jar" | sha256sum --check
+
+      - name: Run tests and build APK
+        working-directory: android
+        run: ./gradlew --no-daemon testReleaseUnitTest lintRelease assembleRelease
+
+      - name: Check libraries for known vulnerabilities
+        working-directory: android
+        shell: bash
+        run: |
+          ./gradlew --no-daemon --quiet :app:dependencies --configuration releaseRuntimeClasspath \
+            | python3 check-dependencies.py
+
+      - name: Name the APK
+        run: cp android/app/build/outputs/apk/release/app-release.apk news-dashboard.apk
+
+      - name: Security checks
+        run: bash android/security-check.sh news-dashboard.apk
+
+      - name: Upload APK
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: news-dashboard-apk
+          path: news-dashboard.apk
+          if-no-files-found: error
+
+  # Installs the APK on an Android emulator and checks that live news appears.
+  smoke-test:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+
+      - name: Download APK
+        uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4
+        with:
+          name: news-dashboard-apk
+
+      - name: Install and open the app on an emulator
+        run: bash android/smoke-test.sh news-dashboard.apk
+
+      - name: Upload screenshot
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: app-screenshot
+          path: screenshot.png

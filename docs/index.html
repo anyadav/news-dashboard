@@ -426,6 +426,11 @@ div.textContent = str || "";
 return div.innerHTML;
 }
 
+// Links come from third-party feeds, so only allow ordinary web addresses.
+function isWebLink(link) {
+return /^https?:\/\//i.test(link);
+}
+
 function renderCategory() {
 gridEl.innerHTML = "";
 const items = (newsData && newsData.categories && newsData.categories[activeCategory]) || [];
@@ -444,8 +449,11 @@ card.innerHTML =
 '<p>' + escapeHtml(item.summary) + '</p>' +
 '<div class="meta">' +
 '<span>' + timeAgo(item.timestamp) + '</span>' +
-'<a class="read-more" href="' + item.link + '" target="_blank" rel="noopener noreferrer">Read full article</a>' +
+'<a class="read-more" target="_blank" rel="noopener noreferrer">Read full article</a>' +
 '</div>';
+const linkEl = card.querySelector(".read-more");
+if (isWebLink(item.link)) linkEl.href = item.link;
+else linkEl.remove();
 gridEl.appendChild(card);
 });
 }
