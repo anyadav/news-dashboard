@@ -20,7 +20,8 @@ again for a new one.
 
 Every build must pass `security-check.sh` before the APK is offered: a ClamAV
 virus scan, a valid signature, not debuggable, no permission other than internet
-access, and no plain-HTTP traffic. The run's summary page shows the SHA-256 of
+access, and no plain-HTTP traffic. The libraries inside the app are looked up in the
+OSV database of known vulnerabilities. The run's summary page shows the SHA-256 of
 the APK, to compare with the file you downloaded.
 
 The app has no accounts, keys, ads, analytics or trackers. It contacts only the

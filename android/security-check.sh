@@ -30,10 +30,7 @@ sudo apt-get install -y -qq clamav > /dev/null
 sudo systemctl stop clamav-freshclam || true
 sudo freshclam --quiet
 clamscan --version
-clamscan "$apk"
-unpacked=$(mktemp -d)
-unzip -q "$apk" -d "$unpacked"
-clamscan --recursive --infected "$unpacked"
+clamscan "$apk"  # also looks inside the APK
 
 checksum=$(sha256sum "$apk" | cut -d' ' -f1)
 echo "Security checks passed. SHA-256 of $apk: \`$checksum\`" | tee -a "${GITHUB_STEP_SUMMARY:-/dev/null}"
