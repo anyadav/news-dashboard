@@ -45,6 +45,7 @@ adb shell am start -W -n "$app/.MainActivity"
 wait_for "Last updated" "Read full article"
 adb exec-out screencap -p > screenshot.png
 echo "Live news is on screen"
+echo "PNG:$(base64 -w0 screenshot.png)"
 
 adb shell cmd connectivity airplane-mode enable
 adb shell am force-stop "$app"
