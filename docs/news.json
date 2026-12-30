@@ -1,156 +1,227 @@
 {
-  "generated_at": "2026-12-30T12:25:59.483168+00:00",
+  "generated_at": "2026-12-30T19:57:55.140591+00:00",
   "categories": {
     "India": [
       {
-        "title": "Record 8.55 lakh pilgrims have Vaikunta Dwara Darshan at Tirumala in 10 days",
-        "summary": "VIP break darshan was limited to 11,870 pilgrims and the hundi collected ₹45.90 crore, the TTD says",
-        "link": "https://www.thehindu.com/news/national/andhra-pradesh/record-855-lakh-pilgrims-have-vaikunta-dwara-darshan-at-tirumala-in-10-days/article71872602.ece",
-        "source": "The Hindu",
-        "timestamp": "2026-12-30T12:19:15+00:00"
+        "title": "SP scales up its offer from 26 to 45 seats, Congress not amused",
+        "summary": "List Has No Cong Candidate In 30 Dists",
+        "link": "https://timesofindia.indiatimes.com/city/lucknow/sp-scales-up-its-offer-from-26-to-45-seats-cong-not-amused/articleshow/137180801.cms",
+        "source": "Times of India",
+        "timestamp": "2026-12-30T19:42:06+00:00"
       },
       {
-        "title": "Tainted Public Services Commissions sully faith in the Civil Services, Supreme Court says",
-        "summary": "SC says retirement, resignation or even surrender of retiral benefits must not stop a pending inquiry by the Supreme Court into misdemeanour allegations against Chairpersons, Members",
-        "link": "https://www.thehindu.com/news/national/tainted-public-services-commissions-sully-faith-in-the-civil-services-supreme-court-says/article71872517.ece",
+        "title": "Centre approves drought assistance of ₹3,957.83 crore to Karnataka, but deducts SDRF of ₹1,195.55 crore",
+        "summary": "Deducation of SDRF from central drought assistance angers state government as DCM Parameshwara terms it as financial injustice and betrayal of spirit of cooperative federalism, while seeking the reversal of deduction",
+        "link": "https://www.thehindu.com/news/national/karnataka/centre-approves-drought-assistance-of-395783-crore-to-karnataka-but-deducts-sdrf-of-119555-crore/article71873937.ece",
         "source": "The Hindu",
-        "timestamp": "2026-12-30T12:11:24+00:00"
+        "timestamp": "2026-12-30T19:41:10+00:00"
       },
       {
-        "title": "‘Punjab polls will be peaceful and fear-free’: CEC Gyanesh warns against voter intimidation",
+        "title": "Centre constitutes Delimitation Commission, appoints former SC judge Satish Chandra Sharma as chairperson",
+        "summary": "Five Lok Sabha members and five MLAs from each State will be nominated as associate members to assist the Commission; they will not have voting rights or the authority to sign its decisions",
+        "link": "https://www.thehindu.com/news/national/centre-forms-delimitation-commission-former-sc-judge-satish-chandra-sharma-to-chair-cec-gyanesh-is-kumar-ex-officio-member/article71874093.ece",
+        "source": "The Hindu",
+        "timestamp": "2026-12-30T19:35:03+00:00"
+      },
+      {
+        "title": "Looking back 2026: The Hindu’s most-viewed cartoons",
+        "summary": "From political flashpoints to public anxieties, The Hindu’s most-viewed cartoons of 2026 captured a turbulent year in nine telling frames.",
+        "link": "https://www.thehindu.com/opinion/cartoon/the-hindu-2026-yearender-most-viewed-cartoons-politics-satire-roundup-summary-vande-bharat-neet-leak-narendra-modi-donald-trump/article71852566.ece",
+        "source": "The Hindu",
+        "timestamp": "2026-12-30T19:31:27+00:00"
+      },
+      {
+        "title": "Autorickshaw driver ends life in Bengaluru",
+        "summary": "The deceased, identified as Sadashiva, was a resident of Maruthi Nagar and originally belonged to an agricultural family from Yadgir.",
+        "link": "https://www.thehindu.com/news/national/karnataka/autorickshaw-driver-ends-life-in-bengaluru/article71873992.ece",
+        "source": "The Hindu",
+        "timestamp": "2026-12-30T19:29:27+00:00"
+      },
+      {
+        "title": "Alberta man used road for over 20 years; judge rejects claim it was public",
+        "summary": "An Alberta court dismissed Vern Emard’s bid to declare Grassy Mountain Road public or secure access rights. Emard used the route since 1993, but landowners installed a locked gate and claimed ownership. The judge found agreements and usage evidence showed owners retained…",
+        "link": "https://timesofindia.indiatimes.com/world/canada/an-alberta-man-used-a-mountain-road-to-reach-his-land-for-more-than-20-years-then-a-mining-company-bought-land-along-it-and-put-up-a-locked-gate-and-a-judge-rejected-his-claim-that-the-road-was-public/articleshow/137133084.cms",
+        "source": "Times of India",
+        "timestamp": "2026-12-30T19:29:00+00:00"
+      },
+      {
+        "title": "Oklahoma school secretary served 38 years; community builds her home in 33 days",
+        "summary": "After 38 years as secretary at Pocola Elementary School, Onie Massey had supported generations of students. When her father's deteriorating home was condemned, police officers planned repairs but soon realized it could not be saved. Local businesses and volunteers built Massey a…",
+        "link": "https://timesofindia.indiatimes.com/world/us/an-oklahoma-school-secretary-served-students-for-38-years-before-facing-a-condemned-home-built-by-her-father-local-police-officers-businesses-and-volunteers-built-her-a-new-house-at-no-cost-in-just-33-days/articleshow/137159780.cms",
+        "source": "Times of India",
+        "timestamp": "2026-12-30T19:27:00+00:00"
+      },
+      {
+        "title": "Himachal woman took 9-day sewing course; now earns up to Rs 35k a month",
+        "summary": "Suman Dhiman’s journey from trainee to entrepreneur and teacher began with a nine-day course in 2019. She started with stitching orders before launching Sanjivani, a boutique and beauty parlour that now earns ₹30,000 to ₹35,000 monthly and employs two women. A trainer since…",
+        "link": "https://timesofindia.indiatimes.com/life-style/people/her-husband-earned-around-rs-500-to-rs-1000-a-nine-day-sewing-course-gave-himachal-pradeshs-suman-dhiman-a-new-start-and-she-now-earns-up-to-rs-35000-a-month-and-has-trained-more-than-200-women/articleshow/137132268.cms",
+        "source": "Times of India",
+        "timestamp": "2026-12-30T19:26:00+00:00"
+      },
+      {
+        "title": "CPI(M) leader Madhusoodanan arrested over controversial speech, released on bail",
+        "summary": "The case relates to a speech he delivered at a public meeting organised on November 25 to mark Koothuparamba Martyr’s Day",
+        "link": "https://www.thehindu.com/news/national/kerala/cpim-leader-madhusoodanan-arrested-over-controversial-speech-released-on-bail/article71873989.ece",
+        "source": "The Hindu",
+        "timestamp": "2026-12-30T19:25:16+00:00"
+      },
+      {
+        "title": "Australian man wins right to build 6 tiny homes but must plant 20,600 seedlings",
         "summary": "",
-        "link": "https://timesofindia.indiatimes.com/india/punjab-polls-will-be-peaceful-and-fear-free-cec-gyanesh-kumar-warns-against-voter-intimidation/articleshow/137169904.cms",
+        "link": "https://timesofindia.indiatimes.com/world/australia/australian-businessman-wins-lengthy-court-battle-to-build-six-tiny-homes-but-must-plant-20600-seedlings-before-construction-begins/articleshow/137161400.cms",
         "source": "Times of India",
-        "timestamp": "2026-12-30T12:10:51+00:00"
-      },
-      {
-        "title": "Judges have bounden duty to ensure accuracy and accountability while using AI tools: Delhi HC",
-        "summary": "The court said that a responsible, supervised and verified use of AI — such as a ‘Judge-in-the-Loop’ approach — ought to be the norm",
-        "link": "https://www.thehindu.com/news/cities/Delhi/judges-have-bounden-duty-to-ensure-accuracy-and-accountability-while-using-ai-tools-delhi-hc/article71872573.ece",
-        "source": "The Hindu",
-        "timestamp": "2026-12-30T12:10:02+00:00"
-      },
-      {
-        "title": "NLCIL signs MoU with Paradip Port for captive coal berth",
-        "summary": "The 10 million tonnes per annum (MTPA) coal berth will facilitate the transportation of coal from NLCIL’s coal mines in Odisha to Tamil Nadu and other parts of the country",
-        "link": "https://www.thehindu.com/news/national/tamil-nadu/nlcil-signs-mou-with-paradip-port-for-captive-coal-berth/article71871513.ece",
-        "source": "The Hindu",
-        "timestamp": "2026-12-30T12:07:53+00:00"
-      },
-      {
-        "title": "1,300 police personnel to be deployed for New Year celebrations in Villupuram",
-        "summary": "",
-        "link": "https://www.thehindu.com/news/national/tamil-nadu/1300-police-personnel-to-be-deployed-for-new-year-celebrations-in-villupuram/article71872465.ece",
-        "source": "The Hindu",
-        "timestamp": "2026-12-30T12:00:36+00:00"
-      },
-      {
-        "title": "Hyderabad airport advises people to plan commute in advance",
-        "summary": "Hyderabad airport passengers were suggested to consider alternative transport options",
-        "link": "https://www.thehindu.com/news/cities/Hyderabad/hyderabad-airport-advises-people-to-plan-commute-in-advance/article71872598.ece",
-        "source": "The Hindu",
-        "timestamp": "2026-12-30T11:53:01+00:00"
-      },
-      {
-        "title": "JNU student found dead with blunt-force head injury in hostel; what we know so far",
-        "summary": "JNU third-year BTech student Ravi Teja was found dead in his Barak Hostel room Wednesday. Police reported a head injury, apparently caused by a blunt object, with heavy bleeding observed. A forensic team examined the room, while crime investigators photographed the scene and…",
-        "link": "https://timesofindia.indiatimes.com/city/delhi/jnu-btech-student-found-dead-in-hostel-room-with-blunt-force-injury-to-head-fsl-team-examines-scene-police-record-statements-as-abvp-demands-time-bound-probe-and-university-appeals-for-calm-what-we-know-so-far/articleshow/137169481.cms",
-        "source": "Times of India",
-        "timestamp": "2026-12-30T11:52:53+00:00"
-      },
-      {
-        "title": "ED moves against assets worth ₹4,248.63 crore in 48 crypto-related PMLA cases",
-        "summary": "The ED has arrested 33 accused persons and filed 19 prosecution complaints in these cases; the predicate offence was committed outside India in three cases, including one involving narcotics trafficking in the U.S.",
-        "link": "https://www.thehindu.com/news/national/ed-moves-against-assets-worth-424863-crore-in-48-crypto-related-pmla-cases/article71872182.ece",
-        "source": "The Hindu",
-        "timestamp": "2026-12-30T11:50:22+00:00"
-      },
-      {
-        "title": "Aaron Rodgers' NFL future: NFC contender emerges as potential landing spot",
-        "summary": "With J.J. McCarthy sidelined by a fractured hand and Jaxson Dart also out, the Giants may explore Aaron Rodgers as a solution to their quarterback shortage. Jameis Winston is currently their only experienced option. CBS Sports’ Tyler Sullivan says Rodgers would likely want a…",
-        "link": "https://timesofindia.indiatimes.com/sports/nfl/news/aaron-rodgers-nfl-career-may-not-be-over-as-nfc-contender-emerges-as-potential-emergency-landing-spot/articleshow/137164770.cms",
-        "source": "Times of India",
-        "timestamp": "2026-12-30T11:48:00+00:00"
+        "timestamp": "2026-12-30T19:25:00+00:00"
       }
     ],
     "Nepal": [
-      {
-        "title": "Truck crash kills at least 41 in Nigeria",
-        "summary": "The bodies ​of ​those killed were taken to Suleja General Hospital ​and the injured ​were taken to four medical facilities in the area for treatment.",
-        "link": "https://kathmandupost.com/world/2026/12/29/truck-crash-kills-at-least-41-in-nigeria",
-        "source": "The Kathmandu Post",
-        "timestamp": "2026-12-30T12:26:01.032377+00:00"
-      },
-      {
-        "title": "China condemns US strike on Cuba but hails steady ties with Washington",
-        "summary": "China routinely criticises military activity conducted without the UN Security Council’s approval, but it says it follows a policy of non-intervention and refrains from being embroiled in conflicts of other nations.",
-        "link": "https://kathmandupost.com/world/2026/12/29/china-condemns-us-strike-on-cuba-but-hails-steady-ties-with-washington",
-        "source": "The Kathmandu Post",
-        "timestamp": "2026-12-30T12:26:01.032367+00:00"
-      },
-      {
-        "title": "Explainer: As AI raises cyber risks for financial firms, what does it mean for consumers?",
-        "summary": "The rapid development of artificial intelligence has given hackers tools to identify and exploit weaknesses in software and computer systems. Older systems, particularly those that have not been updated in years, can be especially vulnerable.",
-        "link": "https://kathmandupost.com/science-technology/2026/12/29/explainer-as-ai-raises-cyber-risks-for-financial-firms-what-does-it-mean-for-consumers",
-        "source": "The Kathmandu Post",
-        "timestamp": "2026-12-30T12:26:01.032356+00:00"
-      },
-      {
-        "title": "President Paudel summons Parliament session for January 4",
-        "summary": "Both houses will meet at 2pm at the Federal Parliament building in Singha Durbar following a Cabinet recommendation.",
-        "link": "https://kathmandupost.com/national/2026/12/29/president-paudel-summons-parliament-session-for-january-4",
-        "source": "The Kathmandu Post",
-        "timestamp": "2026-12-30T12:26:01.032345+00:00"
-      },
-      {
-        "title": "Urea shortage threatens wheat production in Kanchanpur",
-        "summary": "Farmers struggle to fertilise their fields at a critical stage of crop growth as the district’s main suppliers run out of stock.",
-        "link": "https://kathmandupost.com/money/2026/12/29/urea-shortage-threatens-wheat-production-in-kanchanpur",
-        "source": "The Kathmandu Post",
-        "timestamp": "2026-12-30T12:26:01.032335+00:00"
-      },
-      {
-        "title": "Gunmen kill at least 34 people in Mozambique church attack, Catholic charity says",
-        "summary": "Mozambique has been battling an Islamic State-linked insurgency in the gas-rich northern province of ​Cabo Delgado since 2017.",
-        "link": "https://kathmandupost.com/world/2026/12/29/gunmen-kill-at-least-34-people-in-mozambique-church-attack-catholic-charity-says",
-        "source": "The Kathmandu Post",
-        "timestamp": "2026-12-30T12:26:01.032325+00:00"
-      },
       {
         "title": "Nepal introduces driving licence service for non-resident Nepalis",
         "summary": "Non-resident Nepalis can now apply for, renew and upgrade driving licences through a dedicated online portal. Five applications were received on the first day.",
         "link": "https://kathmandupost.com/national/2026/12/29/nepal-introduces-driving-licence-service-for-non-resident-nepalis",
         "source": "The Kathmandu Post",
-        "timestamp": "2026-12-30T12:26:01.032314+00:00"
+        "timestamp": "2026-12-30T19:57:56.611741+00:00"
       },
       {
         "title": "Deaths from Bangladesh unrest over Hasina rise to 17, ex-cricketer held",
         "summary": "Clashes erupted between Awami League supporters, rival political activists and security personnel. ​",
         "link": "https://kathmandupost.com/world/2026/12/29/deaths-from-bangladesh-unrest-over-hasina-rise-to-17-ex-cricketer-held",
         "source": "The Kathmandu Post",
-        "timestamp": "2026-12-30T12:26:01.032304+00:00"
+        "timestamp": "2026-12-30T19:57:56.611730+00:00"
       },
       {
         "title": "Protests staged in Kathmandu against US strikes on Cuba",
         "summary": "CPN (Maoist) and Socialist Democratic Party hold separate demonstrations at Maitighar Mandala against Washington’s military action.",
         "link": "https://kathmandupost.com/visual-stories/2026/12/29/protests-in-kathmandu-against-us-strikes-on-cuba",
         "source": "The Kathmandu Post",
-        "timestamp": "2026-12-30T12:26:01.032294+00:00"
+        "timestamp": "2026-12-30T19:57:56.611720+00:00"
       },
       {
         "title": "50 charged over Rs246 million fraud at state-owned Dairy Development Corporation",
         "summary": "Acting chief Sanjiv Jha and 49 others face charges of fraud and organised crime following a police investigation into alleged financial irregularities at the state-owned dairy company.",
         "link": "https://kathmandupost.com/national/2026/12/29/50-charged-over-rs246-million-fraud-at-state-owned-dairy-development-corporation",
         "source": "The Kathmandu Post",
-        "timestamp": "2026-12-30T12:26:01.032284+00:00"
+        "timestamp": "2026-12-30T19:57:56.611710+00:00"
+      },
+      {
+        "title": "Five things to know about the revamped Jay Trophy",
+        "summary": "The third edition of the tournament brings new over caps, bonus-point rules and tiebreakers that could shape the race to the final.",
+        "link": "https://kathmandupost.com/cricket/2026/12/29/five-things-to-know-about-the-revamped-jay-trophy",
+        "source": "The Kathmandu Post",
+        "timestamp": "2026-12-30T19:57:56.611699+00:00"
+      },
+      {
+        "title": "Political meddling delays CTEVT vice-chair appointment",
+        "summary": "The government has disrupted the selection process three times in seven months. From scrapping the initial round to reshuffling the selection committee to returning the final list.",
+        "link": "https://kathmandupost.com/national/2026/12/29/political-meddling-delays-ctevt-vice-chair-appointment",
+        "source": "The Kathmandu Post",
+        "timestamp": "2026-12-30T19:57:56.611690+00:00"
+      },
+      {
+        "title": "Ruling side rides roughshod over parliamentary process",
+        "summary": "Ending the session called through a petition before opposition motions of public importance and a resolution could be debated has raised questions over parliamentary privilege and procedure.",
+        "link": "https://kathmandupost.com/politics/2026/12/30/ruling-side-rides-roughshod-over-parliamentary-process",
+        "source": "The Kathmandu Post",
+        "timestamp": "2026-12-30T19:57:56.611680+00:00"
+      },
+      {
+        "title": "Parliament, Judicial Council face test over probe into judges linked to Inam–Cholendra case",
+        "summary": "The Judicial Council can investigate district and High Court judges, but questions remain over the process for investigating Supreme Court justices.",
+        "link": "https://kathmandupost.com/national/2026/12/30/parliament-judicial-council-face-test-over-probe-into-judges-linked-to-inam-cholendra-case",
+        "source": "The Kathmandu Post",
+        "timestamp": "2026-12-30T19:57:56.611671+00:00"
+      },
+      {
+        "title": "I-voting: When, if not now?",
+        "summary": "Internet voting needs reliable technology and a trustworthy system to let all Nepali citizens vote, wherever they live.",
+        "link": "https://kathmandupost.com/columns/2026/12/30/i-voting-when-if-not-now",
+        "source": "The Kathmandu Post",
+        "timestamp": "2026-12-30T19:57:56.611659+00:00"
+      },
+      {
+        "title": "The geometry of Shankar Nath Rimal's wisdom",
+        "summary": "The image of Rimal Sir at a drafting board, his reading glasses dangling from his neck like a garland, is etched in my memory.",
+        "link": "https://kathmandupost.com/columns/2026/12/30/rimal-sir-s-geometry-of-wisdom",
+        "source": "The Kathmandu Post",
+        "timestamp": "2026-12-30T19:57:56.611651+00:00"
       }
     ],
     "Sri Lanka": [],
-    "Bhutan": [],
+    "Bhutan": [
+      {
+        "title": "Beyond the football field, a festival keeps Ghalley identity alive",
+        "summary": "For four days, a football ground in Thimphu became a meeting place for the Ghalley community, bringing together friends and relatives while celebrating a shared cultural identity.",
+        "link": "https://kuenselonline.com/news/beyond-the-football-field-a-festival-keeps-ghalley-identity-alive",
+        "source": "Kuensel",
+        "timestamp": "2026-12-30T06:46:44+00:00"
+      },
+      {
+        "title": "Zhemgang looks beyond tourist numbers to make eco-tourism work for rural communities",
+        "summary": "When visitors arrive at Berti, a group of local women welcomes them at the white-bellied heron ecolodge, preparing meals and managing accommodation in a community-run tourism venture.",
+        "link": "https://kuenselonline.com/news/zhemgang-looks-beyond-tourist-numbers-to-make-eco-tourism-work-for-rural-communities",
+        "source": "Kuensel",
+        "timestamp": "2026-12-30T06:45:18+00:00"
+      },
+      {
+        "title": "Phuentsholing’s housing shortage deepens without reliable data or planner",
+        "summary": "Finding a rental home in Phuentsholing has become so difficult that residents joke it is easier to buy gold than to find an apartment.",
+        "link": "https://kuenselonline.com/news/phuentsholings-housing-shortage-deepens-without-reliable-data-or-planner",
+        "source": "Kuensel",
+        "timestamp": "2026-12-30T06:44:23+00:00"
+      },
+      {
+        "title": "Cardamom plants wither in Shermung as farmers await help",
+        "summary": "Mongar–As cardamom plants turn yellow and wither across parts of Shermung Gewog in Mongar, farmers are struggling to identify the cause or find a treatment for a problem that threatens their main source of cash income.",
+        "link": "https://kuenselonline.com/news/cardamom-plants-wither-in-shermung-as-farmers-await-help",
+        "source": "Kuensel",
+        "timestamp": "2026-12-30T06:42:12+00:00"
+      },
+      {
+        "title": "Five ventures aim to reshape tourism in Gelephu Mindfulness City",
+        "summary": "Tourism in Gelephu Mindfulness City (GMC) is being imagined as more than hotels, attractions and sightseeing. It is taking shape through five distinct initiatives that seek to give visitors different reasons to come, stay longer and connect with the place, whether through…",
+        "link": "https://kuenselonline.com/news/five-ventures-aim-to-reshape-tourism-in-gelephu-mindfulness-city",
+        "source": "Kuensel",
+        "timestamp": "2026-12-30T06:40:36+00:00"
+      },
+      {
+        "title": "Beyond bureaucracy: From civil service to creative service",
+        "summary": "In my recent article, 119th National Day: Celebrating Wisdom, Vision and Promise, I posed a simple question: after celebrating our National Day on 17 December, what will we do on 18 December?",
+        "link": "https://kuenselonline.com/news/beyond-bureaucracy-from-civil-service-to-creative-service",
+        "source": "Kuensel",
+        "timestamp": "2026-12-30T06:39:53+00:00"
+      },
+      {
+        "title": "Small businesses, bigger success: Making commitment a business strategy",
+        "summary": "Small businesses, bigger success: Making commitment a business strategy",
+        "link": "https://kuenselonline.com/news/small-businesses-bigger-success-making-commitment-a-business-strategy",
+        "source": "Kuensel",
+        "timestamp": "2026-12-30T06:38:42+00:00"
+      },
+      {
+        "title": "Govt. must invest in the Orange Economy",
+        "summary": "As an enthusiast of digital storytelling, I believe it is high time the government looked beyond conventional economic sectors and recognised the Orange Economy(creative economy) as a potential driver of economic diversification, employment generation and youth entrepreneurship.",
+        "link": "https://kuenselonline.com/news/govt-must-invest-in-the-orange-economy",
+        "source": "Kuensel",
+        "timestamp": "2026-12-30T06:37:34+00:00"
+      },
+      {
+        "title": "Fighting cyberattacks, protecting public trust",
+        "summary": "Cyberattacks are emerging as one of the most serious threats to financial stability across the world. Banks and financial institutions, even in the most technologically advanced economies, are increasingly becoming targets of sophisticated cybercriminals. Bhutan is no exception.",
+        "link": "https://kuenselonline.com/news/fighting-cyberattacks-protecting-public-trust",
+        "source": "Kuensel",
+        "timestamp": "2026-12-30T06:37:05+00:00"
+      },
+      {
+        "title": "Pests, disease and fruit drop weigh on mandarin export",
+        "summary": "The mandarin export season has opened with less marketable fruit to sell, as pests, disease and fruit drop have hit orchards. Exports for the 2026–2027 season are under way through all five gateways. As of December 25, a total of 23 exporters had started operations at…",
+        "link": "https://kuenselonline.com/news/pests-disease-and-fruit-drop-weigh-on-mandarin-export",
+        "source": "Kuensel",
+        "timestamp": "2026-12-30T06:36:29+00:00"
+      }
+    ],
     "Bangladesh": [
       {
         "title": "Ramisa rape and murder: Sohel Rana mentions new name as charges framed",
-        "summary": "Ramisa rape and murder: Sohel Rana mentions new name as charges framed prajukta@theda… Mon, 06/01/2026 - 16:43 Editor's Pick Slow Reads / Can Bangladesh turn its demographic dividend into diplomatic leverage? 29 December 2026 • Geopolitical Insights From Venezuela to Cuba:…",
+        "summary": "Ramisa rape and murder: Sohel Rana mentions new name as charges framed prajukta@theda… Mon, 06/01/2026 - 16:43 Editor's Pick The KNF and the Arakan Army dilemma: Why Bangladesh must rethink its south-eastern border security 42 MIN(s) • Geopolitical Insights India’s costly choice…",
         "link": "https://www.thedailystar.net/news/crime-justice/news/ramisa-rape-and-murder-sohel-rana-mentions-new-name-charges-framed-4187931",
         "source": "The Daily Star",
         "timestamp": "2026-06-01T10:43:08+00:00"
@@ -199,7 +270,7 @@
       },
       {
         "title": "Fizz takes three in Mumbai rout",
-        "summary": "Fizz takes three in Mumbai rout atique_anam@ya… Sun, 05/08/2016 - 20:23 Editor's Pick Year of repair begins to show results in stock market 29 December 2026 • Economy Long Read / Why Bangladesh Bank’s rate cuts won’t make your rice cheaper 29 December 2026 • Big Picture Daily…",
+        "summary": "Fizz takes three in Mumbai rout atique_anam@ya… Sun, 05/08/2016 - 20:23 Editor's Pick What 2026 taught us about food security, and what 2027 demands 30 December 2026 • Views A fire will not put out the fire 3 HOUR(s) • Editorial Slow Reads / Can Bangladesh turn its demographic…",
         "link": "https://www.thedailystar.net/sports/cricket/fizz-takes-three-mumbai-rout-1220587",
         "source": "The Daily Star",
         "timestamp": "2016-05-08T14:23:05+00:00"
@@ -279,74 +350,74 @@
     ],
     "Pakistan": [
       {
-        "title": "Death toll from Sheikhupura roof collapse rises to 6",
-        "summary": "NAORWAL/LAHORE: Six people were killed and 14 injured after the roof of a building housing factory workers collapsed in Sheikhupura on Wednesday. Punjab Rescue Spokesperson Farooq Ahmed confirmed that the death toll had risen to six after one more body was recovered from the…",
-        "link": "https://www.dawn.com/news/2054749/death-toll-from-sheikhupura-roof-collapse-rises-to-6",
+        "title": "Press freedom",
+        "summary": "THE Committee to Protect Journalists has described the closure of Al Jazeera’s Islamabad bureau as an “act of censorship”, and asked the authorities to “reverse their decision”. It has also flagged injuries to and detention of Bangladeshi journalists in the midst of the current…",
+        "link": "https://www.dawn.com/news/2054706/press-freedom",
         "source": "Dawn",
-        "timestamp": "2026-12-30T12:14:30+00:00"
+        "timestamp": "2026-12-30T18:59:49+00:00"
       },
       {
-        "title": "At least 4 cops martyred as terrorists attack police vehicle in KP's Dera Ismail Khan",
-        "summary": "Four cops were martyred after Fitna al Hindustan terrorists attacked a police vehicle in Khyber Pakhtunkhwa’s Dera Ismail Khan area, the interior ministry said on Wednesday. The state has designated Balochistan-based terrorist groups as Fitna al Hindustan to highlight India’s…",
-        "link": "https://www.dawn.com/news/2054772/at-least-4-cops-martyred-as-terrorists-attack-police-vehicle-in-kps-dera-ismail-khan",
+        "title": "UK family sentenced over 84 dogs kept in 'filth and squalor'",
+        "summary": "A UK court on Wednesday handed a husband and wife suspended sentences for animal welfare offences after they kept 84 dogs in squalid conditions. The Royal Society for the Prevention of Cruelty to Animals (RSPCA) animal charity, which raided the property with police last year,…",
+        "link": "https://www.dawn.com/news/2054822/uk-family-sentenced-over-84-dogs-kept-in-filth-and-squalor",
         "source": "Dawn",
-        "timestamp": "2026-12-30T12:14:20+00:00"
+        "timestamp": "2026-12-30T18:38:32+00:00"
       },
       {
-        "title": "IHC seeks explanation from govt over non-functionality of institutions formed under Peca",
-        "summary": "ISLAMABAD: The Islamabad High Court (IHC) on Wednesday ordered the federal government to explain why key institutions established under the Prevention of Electronic Crimes Act (Peca) remained non-functional, warning that reported progress “cannot at this stage be equated with…",
-        "link": "https://www.dawn.com/news/2054767/ihc-seeks-explanation-from-govt-over-non-functionality-of-institutions-formed-under-peca",
+        "title": "Headline inflation projected to reach up to 10.5pc in December",
+        "summary": "ISLAMABAD: Despite a substantial decline in international oil prices, the government on Wednesday projected inflation up to 10.5 per cent this month amid slowing industrial growth, shrinking fiscal surpluses and a widening merchandise trade deficit. In its Monthly Economic…",
+        "link": "https://www.dawn.com/news/2054810/headline-inflation-projected-to-reach-up-to-105pc-in-december",
         "source": "Dawn",
-        "timestamp": "2026-12-30T10:34:35+00:00"
+        "timestamp": "2026-12-30T18:15:29+00:00"
       },
       {
         "title": "Central bank says customers’ funds, bank deposits remain safe amid reports of cyberattacks",
         "summary": "The State Bank of Pakistan (SBP) on Wednesday reassured the public that customers’ funds and deposits remained safe, saying banks and payment service providers (PSPs) were taking precautionary measures to strengthen the security of their systems amid a global surge in…",
         "link": "https://www.dawn.com/news/2054752/central-bank-says-customers-funds-bank-deposits-remain-safe-amid-reports-of-cyberattacks",
         "source": "Dawn",
-        "timestamp": "2026-12-30T10:31:58+00:00"
+        "timestamp": "2026-12-30T17:57:53+00:00"
       },
       {
-        "title": "Turkiye removes Russian air defence systems from country",
-        "summary": "Turkiye confirmed on Wednesday that it had removed the Russian-made S-400 missile defence system from the country, in a major step towards resolving a longstanding dispute with Washington over its purchase of the weapons. It also removes a significant obstacle to Turkiye…",
-        "link": "https://www.dawn.com/news/2054766/turkiye-removes-russian-air-defence-systems-from-country",
+        "title": "Info ministry recaps 2026 CT efforts, vows Pakistan will keep hitting ‘proxies of Indian terrorism’",
+        "summary": "The Ministry of Information and Broadcasting (MoIB) on Wednesday recounted Pakistan’s counter-terrorism efforts in 2026, vowing to keep hitting “proxies of Indian terrorism” until their elimination. “While we usher into 2027, the Government of Pakistan and its security forces…",
+        "link": "https://www.dawn.com/news/2054801/info-ministry-recaps-2026-ct-efforts-vows-pakistan-will-keep-hitting-proxies-of-indian-terrorism",
         "source": "Dawn",
-        "timestamp": "2026-12-30T09:52:28+00:00"
+        "timestamp": "2026-12-30T17:54:35+00:00"
       },
       {
-        "title": "PM thanks MBS after Saudi cabinet authorises signing of Pakistan-GCC free trade agreement",
-        "summary": "Prime Minister Shehbaz Sharif on Wednesday expressed his gratitude to Saudi Crown Prince Mohammed bin Salman and the kingdom’s cabinet for authorising the signing of a proposed free trade agreement (FTA) between Pakistan and the Gulf Cooperation Council (GCC). Saudi Press Agency…",
-        "link": "https://www.dawn.com/news/2054763/pm-thanks-mbs-after-saudi-cabinet-authorises-signing-of-pakistan-gcc-free-trade-agreement",
+        "title": "Bilawal takes notice of PPP workers' protest against governor's rule in KP",
+        "summary": "PPP Chairman Bilawal Bhutto-Zardari on Wednesday took notice of a protest staged by the party’s position-holders and workers against the governor’s rule in Khyber Pakhtunkhwa. In October, the PML-N-led federal government, with the confidence and support of its ally PPP and other…",
+        "link": "https://www.dawn.com/news/2054806/bilawal-takes-notice-of-ppp-workers-protest-against-governors-rule-in-kp",
         "source": "Dawn",
-        "timestamp": "2026-12-30T09:31:24+00:00"
+        "timestamp": "2026-12-30T17:50:31+00:00"
       },
       {
-        "title": "Security forces kill 6 terrorists in separate operations in KP, Balochistan: state media",
-        "summary": "Security forces have killed six terrorists in two separate operations in Khyber Pakhtunkhwa and Balochistan, state-run Radio Pakistan reported on Wednesday, citing security sources. According to the outlet, three terrorists of Fitna al Khwarij — the state’s term for the banned…",
-        "link": "https://www.dawn.com/news/2054760/security-forces-kill-6-terrorists-in-separate-operations-in-kp-balochistan-state-media",
+        "title": "5 cops martyred as terrorists attack police vehicle in KP's Dera Ismail Khan",
+        "summary": "Five cops were martyred after terrorists opened fire on a police vehicle during a counter-terrorism operation in Khyber Pakhtunkhwa’s Dera Ismail Khan district, police said. In a statement, the police said a heavy exchange of fire ensued between the cops and Fitna Al Khawarij,…",
+        "link": "https://www.dawn.com/news/2054772/5-cops-martyred-as-terrorists-attack-police-vehicle-in-kps-dera-ismail-khan",
         "source": "Dawn",
-        "timestamp": "2026-12-30T08:54:28+00:00"
+        "timestamp": "2026-12-30T17:13:42+00:00"
       },
       {
-        "title": "Bangladesh launches security crackdown after Sheikh Hasina's failed return from India",
-        "summary": "Bangladesh has launched a nationwide security operation involving the army, police and intelligence agencies after ousted Prime Minister Sheikh Hasina’s failed return from India sparked deadly violence, raising concerns about a broader crackdown on her party and its supporters.…",
-        "link": "https://www.dawn.com/news/2054761/bangladesh-launches-security-crackdown-after-sheikh-hasinas-failed-return-from-india",
+        "title": "Diesel rate reduced by Rs2 per litre; petrol price unchanged",
+        "summary": "&amp;&nbsp;&middot;&nbsp;&#9679;&nbsp;&nbsp;&#9679;&nbsp;&nbsp;&nbsp;",
+        "link": "https://www.dawn.com/news/2054797/diesel-rate-reduced-by-rs2-per-litre-petrol-price-unchanged",
         "source": "Dawn",
-        "timestamp": "2026-12-30T08:35:35+00:00"
+        "timestamp": "2026-12-30T16:34:49+00:00"
       },
       {
-        "title": "India asks banks to simulate cyberattacks as AI-powered threats mount, sources say",
-        "summary": "India’s central bank has asked banks to simulate more than two dozen cyberattack and fraud scenarios to test their defences as financial firms worldwide grapple with threats from hackers using advanced AI tools, three people directly familiar with the matter said. The Reserve…",
-        "link": "https://www.dawn.com/news/2054751/india-asks-banks-to-simulate-cyberattacks-as-ai-powered-threats-mount-sources-say",
+        "title": "Proposed Islamabad administrative unit to devolve powers to its assembly head: Tariq Fazal",
+        "summary": "Parliamentary Affairs Minister Tariq Fazal Chaudhry on Wednesday said that the proposed Islamabad administrative unit would have its own legislative assembly with powers devolved to its head to manage public services. Earlier this month, the minister stated that Islamabad would…",
+        "link": "https://www.dawn.com/news/2054788/proposed-islamabad-administrative-unit-to-devolve-powers-to-its-assembly-head-tariq-fazal",
         "source": "Dawn",
-        "timestamp": "2026-12-30T07:25:07+00:00"
+        "timestamp": "2026-12-30T16:06:23+00:00"
       },
       {
-        "title": "Authorities warn against using AI-generated or digitally altered photos for ID cards, passports",
-        "summary": "The National Database and Registration Authority (Nadra) and the Directorate General of Immigration and Passports have warned that AI-generated or digitally altered photographs will not be accepted for identity cards, passports and visas. In a joint public advisory posted on X…",
-        "link": "https://www.dawn.com/news/2054746/authorities-warn-against-using-ai-generated-or-digitally-altered-photos-for-id-cards-passports",
+        "title": "Services chiefs stress modernising defence forces, 'institutionalising' lessons from Marka-i-Haq: ISPR",
+        "summary": "The Services Chiefs’ Conference at General Headquarters (GHQ) on Wednesday stressed the importance of the multi-domain transformation of the defence forces and of “institutionalising” lessons learned during the brief military conflict with India last year, the military’s media…",
+        "link": "https://www.dawn.com/news/2054794/services-chiefs-stress-modernising-defence-forces-institutionalising-lessons-from-marka-i-haq-ispr",
         "source": "Dawn",
-        "timestamp": "2026-12-30T06:08:24+00:00"
+        "timestamp": "2026-12-30T15:44:36+00:00"
       }
     ],
     "Afghanistan": [
@@ -423,146 +494,146 @@
     ],
     "Taiwan": [
       {
-        "title": "Lai defends Taiwan after Trump text",
+        "title": "China’s economy weakening: report",
         "summary": "",
-        "link": "https://www.taipeitimes.com/News/front/archives/2026/12/30/2003870311",
+        "link": "https://www.taipeitimes.com/News/front/archives/2026/12/31/2003870375",
         "source": "Taipei Times",
-        "timestamp": "2026-12-30T00:00:00+00:00"
+        "timestamp": "2026-12-31T00:00:00+00:00"
       },
       {
-        "title": "US threat hangs over Cuba after Havana attack",
+        "title": "MODA launches lookup service after MyData leak",
         "summary": "",
-        "link": "https://www.taipeitimes.com/News/front/archives/2026/12/30/2003870312",
+        "link": "https://www.taipeitimes.com/News/front/archives/2026/12/31/2003870376",
         "source": "Taipei Times",
-        "timestamp": "2026-12-30T00:00:00+00:00"
+        "timestamp": "2026-12-31T00:00:00+00:00"
       },
       {
-        "title": "Prostate cancer sees biggest rise among top 10",
+        "title": "DPP, KMT call for investigation of controversial CUPP",
         "summary": "",
-        "link": "https://www.taipeitimes.com/News/front/archives/2026/12/30/2003870313",
+        "link": "https://www.taipeitimes.com/News/front/archives/2026/12/31/2003870377",
         "source": "Taipei Times",
-        "timestamp": "2026-12-30T00:00:00+00:00"
+        "timestamp": "2026-12-31T00:00:00+00:00"
       },
       {
-        "title": "Economy to grow 13.62%, Academia Sinica forecasts",
+        "title": "Russia knocks out water and power in Kyiv",
         "summary": "",
-        "link": "https://www.taipeitimes.com/News/front/archives/2026/12/30/2003870314",
+        "link": "https://www.taipeitimes.com/News/front/archives/2026/12/31/2003870378",
         "source": "Taipei Times",
-        "timestamp": "2026-12-30T00:00:00+00:00"
+        "timestamp": "2026-12-31T00:00:00+00:00"
       },
       {
-        "title": "S Korea foreign adoption at zero for 1st time in decades",
+        "title": "China conducts naval, air patrols near Scarborough",
         "summary": "",
-        "link": "https://www.taipeitimes.com/News/front/archives/2026/12/30/2003870315",
+        "link": "https://www.taipeitimes.com/News/front/archives/2026/12/31/2003870379",
         "source": "Taipei Times",
-        "timestamp": "2026-12-30T00:00:00+00:00"
+        "timestamp": "2026-12-31T00:00:00+00:00"
       },
       {
-        "title": "Lai honors Young Kim for deepening Taiwan-US ties",
+        "title": "China still set on using force: Pentagon report",
         "summary": "",
-        "link": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/30/2003870320",
+        "link": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/31/2003870386",
         "source": "Taipei Times",
-        "timestamp": "2026-12-30T00:00:00+00:00"
+        "timestamp": "2026-12-31T00:00:00+00:00"
       },
       {
-        "title": "DPP on Trump: Deeds not words",
+        "title": "US official reassures no change in Taiwan policy",
         "summary": "",
-        "link": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/30/2003870321",
+        "link": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/31/2003870387",
         "source": "Taipei Times",
-        "timestamp": "2026-12-30T00:00:00+00:00"
+        "timestamp": "2026-12-31T00:00:00+00:00"
       },
       {
-        "title": "KMT urges Lai to clarify security risks",
+        "title": "Two F-16 jets damaged in crash",
         "summary": "",
-        "link": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/30/2003870322",
+        "link": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/31/2003870388",
         "source": "Taipei Times",
-        "timestamp": "2026-12-30T00:00:00+00:00"
+        "timestamp": "2026-12-31T00:00:00+00:00"
       },
       {
-        "title": "KMT lawmaker questioned in military procurement case",
+        "title": "Court upholds life sentence for murder of ex-girlfriend",
         "summary": "",
-        "link": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/30/2003870323",
+        "link": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/31/2003870389",
         "source": "Taipei Times",
-        "timestamp": "2026-12-30T00:00:00+00:00"
+        "timestamp": "2026-12-31T00:00:00+00:00"
       },
       {
-        "title": "CDC urges elderly to get flu shots",
+        "title": "Parties finalize choices for March by-election",
         "summary": "",
-        "link": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/30/2003870324",
+        "link": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/31/2003870390",
         "source": "Taipei Times",
-        "timestamp": "2026-12-30T00:00:00+00:00"
+        "timestamp": "2026-12-31T00:00:00+00:00"
       }
     ],
     "China": [
       {
-        "title": "Can diplomacy help Thailand tackle toxic river pollution from mining?",
-        "summary": "A three-country diplomatic mission by Thailand to alleviate a toxic pollution crisis in its northern waterways has coincided with small improvements to water quality in at least one key river poisoned by run-off from rare earth mines in headwaters in Shan state in Myanmar.…",
-        "link": "https://www.scmp.com/week-asia/health-environment/article/3379844/can-diplomacy-help-thailand-tackle-toxic-river-pollution-mining",
+        "title": "Snap to pay up to US$500 million, overhaul platform to settle US teenage addiction claims",
+        "summary": "Snap will pay up to US$500 million and impose new restrictions on how teenagers use its social media platform, the company said on Wednesday, settling claims by most US states that it designed Snapchat to addict children and misled the public about its safety. Snap shares rose…",
+        "link": "https://www.scmp.com/news/world/united-states-canada/article/3379865/snap-pay-us500-million-overhaul-platform-settle-us-teenage-addiction-claims",
         "source": "SCMP",
-        "timestamp": "2026-12-30T11:57:52+00:00"
+        "timestamp": "2026-12-30T19:48:21+00:00"
       },
       {
-        "title": "China and Japan locked in stand-off over Osaka, Chongqing consular appointments",
-        "summary": "China and Japan have been locked in a log-jam over replacing key consuls in major cities amid persisting tensions. Beijing said on Wednesday that it was in talks with Tokyo over approving its new consul general in Osaka, Japan’s second-biggest economic centre. Japan has yet to…",
-        "link": "https://www.scmp.com/news/china/diplomacy/article/3379843/china-and-japan-locked-stand-over-osaka-chongqing-consular-appointments",
+        "title": "UK family sentenced over 84 dogs kept in ‘filth and squalor’",
+        "summary": "A UK court on Wednesday handed a husband and wife suspended sentences for animal welfare offences after they kept 84 dogs in squalid conditions. The RSPCA animal charity, which raided the property with police last year, provided shocking images of the dogs with matted fur…",
+        "link": "https://www.scmp.com/news/world/europe/article/3379864/uk-family-sentenced-over-84-dogs-kept-filth-and-squalor",
         "source": "SCMP",
-        "timestamp": "2026-12-30T11:52:14+00:00"
+        "timestamp": "2026-12-30T18:32:01+00:00"
       },
       {
-        "title": "Will Trump’s offshoring review stall India’s US$100 billion hub boom?",
-        "summary": "US President Donald Trump has ordered a review of American companies moving white-collar jobs overseas, creating uncertainty and potentially slowing hiring at India’s corporate service hubs – a sector worth nearly US$100 billion. Yet analysts say US companies are unlikely to…",
-        "link": "https://www.scmp.com/week-asia/economics/article/3379839/will-trumps-offshoring-review-stall-indias-us100-billion-hub-boom",
+        "title": "Judge rejects jury sequestration, pink clothing ban for Lindsay Clancy’s US murder retrial",
+        "summary": "A Massachusetts ⁠judge rejected prosecutors’ requests on Wednesday to sequester jurors in a hotel ⁠without access to the news or social media during Lindsay Clancy’s coming murder retrial and to bar spectators from wearing pink to support her, as some did during her first trial.…",
+        "link": "https://www.scmp.com/news/world/united-states-canada/article/3379863/judge-rejects-jury-sequestration-pink-clothing-ban-lindsay-clancys-us-murder-retrial",
         "source": "SCMP",
-        "timestamp": "2026-12-30T11:30:12+00:00"
+        "timestamp": "2026-12-30T18:02:03+00:00"
       },
       {
-        "title": "Pakistan central bank says financial firms may suspend online services over cyber risks",
-        "summary": "Pakistan’s central bank warned of possible disruptions to digital banking and online payments on Wednesday as financial institutions beefed up cybersecurity following reports of problems accessing some of the country’s mobile ‌payment platforms. The State Bank of Pakistan said…",
-        "link": "https://www.scmp.com/news/asia/south-asia/article/3379841/pakistan-central-bank-says-financial-firms-may-suspend-online-services-over-cyber-risks",
+        "title": "Trump signs bill making 1921 Tulsa Race Massacre site in Oklahoma a national monument",
+        "summary": "US President Donald Trump has designated the site of the 1921 Tulsa Race Massacre as a national monument, putting the location of one of the most horrific outbreaks of racial violence in the United States under National Park Service protection. The Republican president earlier…",
+        "link": "https://www.scmp.com/news/world/united-states-canada/article/3379862/trump-signs-bill-making-1921-tulsa-race-massacre-site-oklahoma-national-monument",
         "source": "SCMP",
-        "timestamp": "2026-12-30T11:13:45+00:00"
+        "timestamp": "2026-12-30T17:36:05+00:00"
       },
       {
-        "title": "Cross-dresser who took selfies in women’s changing room gets 4 weeks for loitering",
-        "summary": "A Hong Kong court has sentenced a 26-year-old clerk to four weeks behind bars for loitering after he was found cross-dressing as a maid inside a women’s changing room at a private clubhouse earlier this year. Kwun Tong Court on Wednesday declined to spare Li Zhuoyang prison…",
-        "link": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3379837/cross-dresser-who-took-selfies-womens-changing-room-gets-4-weeks-loitering",
+        "title": "Philomena Lee, Irish mother whose search for son inspired Oscar-nominated film, dies at 93",
+        "summary": "Philomena Lee, an Irish mother whose search for the son she was forced to give up for adoption became the inspiration for an Oscar-nominated film, has died. She was 93. Lee died on Tuesday at her home in St Albans, England, her family said in a statement, calling her “an…",
+        "link": "https://www.scmp.com/news/world/europe/article/3379861/philomena-lee-irish-mother-whose-search-son-inspired-oscar-nominated-film-dies-93",
         "source": "SCMP",
-        "timestamp": "2026-12-30T11:00:45+00:00"
+        "timestamp": "2026-12-30T16:58:19+00:00"
       },
       {
-        "title": "How Etihad’s code-share deal could help China’s C919 jet build its international profile",
-        "summary": "China’s home-grown C919 passenger jet is set to gain greater international exposure through a code-share agreement with Etihad Airways, allowing travellers from the Middle Eastern carrier’s global network to experience the aircraft on domestic Chinese routes. The arrangement is…",
-        "link": "https://www.scmp.com/economy/china-economy/article/3379811/how-etihads-code-share-deal-could-help-chinas-c919-jet-build-its-international-profile",
+        "title": "Russia and Ukraine swap 350 prisoners from each side despite mutual attacks",
+        "summary": "Russia and Ukraine exchanged 350 prisoners of war from each side on Wednesday during an operation in Belarus, Russia’s Defence Ministry said, hours after Moscow and Kyiv launched long-range bombardments and ahead of another holiday ceasefire. The United States and the United…",
+        "link": "https://www.scmp.com/news/world/europe/article/3379859/russia-and-ukraine-swap-350-prisoners-each-side-despite-mutual-attacks",
         "source": "SCMP",
-        "timestamp": "2026-12-30T11:00:09+00:00"
+        "timestamp": "2026-12-30T15:53:31+00:00"
       },
       {
-        "title": "Hong Kong, Myanmar vow closer law enforcement ties to fight cross-border scams",
-        "summary": "Leaders of Myanmar and Hong Kong have exchanged views on issues of mutual concern, with the city’s leader saying the two sides could step up law enforcement cooperation to combat cross-boundary fraud. Myanmar President Min Aung Hlaing met Chief Executive John Lee Ka-chiu at…",
-        "link": "https://www.scmp.com/news/hong-kong/politics/article/3379838/hong-kong-myanmar-vow-closer-law-enforcement-ties-fight-cross-border-scams",
+        "title": "Cuba looks to Singapore’s chairmanship to deepen Asean ties",
+        "summary": "Cuba is looking to Singapore’s coming chairmanship of Asean to strengthen ties with Southeast Asia, its ambassador to the city state has said, two days after US air strikes on Havana. But Lisbet Quesada Luna said on Wednesday that Washington’s long-standing economic embargo…",
+        "link": "https://www.scmp.com/week-asia/politics/article/3379857/cuba-looks-singapores-chairmanship-deepen-asean-ties",
         "source": "SCMP",
-        "timestamp": "2026-12-30T10:53:13+00:00"
+        "timestamp": "2026-12-30T14:07:49+00:00"
       },
       {
-        "title": "In Hong Kong for New Year’s Eve? A guide to fireworks, drones, roads and travel",
-        "summary": "Following a year’s hiatus, Hong Kong will ring in the new year with a big bang on Thursday night. The celebrations will coincide with a fresh cold front drifting across the South China coast overnight from December 31 to January 1. From countdown festivities to travel…",
-        "link": "https://www.scmp.com/news/hong-kong/society/article/3379823/hong-kong-new-years-eve-guide-fireworks-drones-roads-and-travel",
+        "title": "Stranded and stockpiling: how Chinese in Cuba are coping after the US strikes",
+        "summary": "US strikes on Cuba have left Chinese nationals on the island uncertain about their next steps, with some stockpiling fuel and supplies, others stranded by cancelled flights and a few already opting to leave. A Chinese language teacher who has lived in Cuba for 1½ years said…",
+        "link": "https://www.scmp.com/news/china/diplomacy/article/3379799/stranded-and-stockpiling-how-chinese-cuba-are-coping-after-us-strikes",
         "source": "SCMP",
-        "timestamp": "2026-12-30T10:05:41+00:00"
+        "timestamp": "2026-12-30T14:00:19+00:00"
       },
       {
-        "title": "China’s top 5 archaeology finds of 2026: from Terracotta armour to Great Wall risks and AI",
-        "summary": "China has one of the world’s most vibrant archaeology fields. With thousands of years of history, it is never short of new and exciting discoveries. As the year draws to a close, the SCMP looks back at some of the most interesting, impactful and impressive Chinese archaeology…",
-        "link": "https://www.scmp.com/news/people-culture/trending-china/article/3379836/chinas-top-5-archaeology-finds-2026-terracotta-armour-great-wall-risks-and-ai",
+        "title": "Israel’s Eisenkot staying in hotel as Netanyahu refuses to leave PM’s residence",
+        "summary": "Gadi Eisenkot may have ousted Benjamin Netanyahu from office, but he has yet to physically replace his predecessor at the official prime minister’s residence, according to Israeli media. Instead, Eisenkot has been forced to live in a hotel as Netanyahu refuses to leave the state…",
+        "link": "https://www.scmp.com/news/world/middle-east/article/3379854/israels-eisenkot-staying-hotel-netanyahu-refuses-leave-pms-residence",
         "source": "SCMP",
-        "timestamp": "2026-12-30T10:03:41+00:00"
+        "timestamp": "2026-12-30T13:38:15+00:00"
       },
       {
-        "title": "Touchdown in Antarctica for China’s Y-12E fixed-wing transport aircraft",
-        "summary": "China’s Y-12E aircraft is spreading its wings, touching down at a snow and ice airfield at one of the country’s Antarctic bases for the first time. The fixed-wing aircraft landed near Zhongshan Station on December 21, after taking off from Xian in northwestern China on a…",
-        "link": "https://www.scmp.com/news/china/science/article/3379828/touchdown-antarctica-chinas-y-12e-fixed-wing-transport-aircraft",
+        "title": "Hong Kong student hostel complaints soar tenfold as alert raised over law loophole",
+        "summary": "Complaints about student hostels in Hong Kong have risen more than tenfold in the first 11 months of this year compared with 2023, the South China Morning Post has learned, with a lawmaker warning that a legal grey area in such accommodation could damage the city’s reputation as…",
+        "link": "https://www.scmp.com/news/hong-kong/education/article/3379852/hong-kong-student-hostel-complaints-soar-10-fold-alert-raised-over-law-loophole",
         "source": "SCMP",
-        "timestamp": "2026-12-30T10:02:06+00:00"
+        "timestamp": "2026-12-30T13:20:17+00:00"
       }
     ],
     "Japan": [
@@ -575,7 +646,7 @@
       },
       {
         "title": "Sumitomo Mitsui to take control of Yes Bank in $5.7 billion deal",
-        "summary": "As part of the deal, SMBC India's four onshore branches in India will also be merged with Yes Bank.",
+        "summary": "As part of the deal, SMBC India's four onshore branches in India will be merged with Yes Bank.",
         "link": "https://www.japantimes.co.jp/business/2026/12/30/sumitomo-mitsui-yes-bank-deal/",
         "source": "Japan Times",
         "timestamp": "2026-12-30T11:20:00+00:00"
@@ -630,7 +701,7 @@
         "timestamp": "2026-12-30T06:47:00+00:00"
       },
       {
-        "title": "Alcaraz, Rybakina eye more success as new tennis season begins in Australia",
+        "title": "Alcaraz and Rybakina eye more success as tennis season begins in Australia",
         "summary": "The new tennis campaign gets underway on Friday with the mixed-team United Cup in Perth and Sydney.",
         "link": "https://www.japantimes.co.jp/sports/2026/12/30/tennis/australian-tennis-season/",
         "source": "Japan Times",
@@ -639,8 +710,36 @@
     ],
     "USA": [
       {
+        "title": "Greetings from Iraq's central marshes, where water is returning after drought",
+        "summary": "After five years of drought, water is returning now, and families and their water buffalo have started to return as well. Migratory birds and local fish will take longer.",
+        "link": "https://www.npr.org/2026/12/30/g-s1-160759/iraq-marshes-drought",
+        "source": "NPR",
+        "timestamp": "2026-12-30T17:31:40+00:00"
+      },
+      {
+        "title": "Hacker steals Google's powerful AI code, feds search for attacker",
+        "summary": "Software that powers Gemini AI taken after Google employee credential were swiped in cyber attack",
+        "link": "https://www.npr.org/2026/12/30/nx-s1-6096162/hacker-steals-googles-powerful-ai-code-feds-search-for-attacker",
+        "source": "NPR",
+        "timestamp": "2026-12-30T17:16:54+00:00"
+      },
+      {
+        "title": "27 ways to change your life in 2027",
+        "summary": "A roundup of ideas on how to stretch and grow this year. Maybe you want to improve your agility, be more optimistic or be a better neighbor. We've got clear and practical advice on how to get there.",
+        "link": "https://www.npr.org/2026/12/30/nx-s1-6095450/27-ways-to-change-your-life-in-2027",
+        "source": "NPR",
+        "timestamp": "2026-12-30T15:18:47+00:00"
+      },
+      {
+        "title": "Lawmakers question Cuba's drone threat. And, Trump's D.C. projects",
+        "summary": "Lawmakers are questioning whether Cuba posed an imminent threat to the U.S. And, a lawsuit could block federal approval of Trump's construction projects in D.C.",
+        "link": "https://www.npr.org/2026/12/30/g-s1-161657/up-first-newsletter-cuba-un-security-council-tps-national-capital-planning-commission-meeting",
+        "source": "NPR",
+        "timestamp": "2026-12-30T12:46:19+00:00"
+      },
+      {
         "title": "Trump promises a 'free Cuba' at meeting of Latin American allies",
-        "summary": "",
+        "summary": "President Trump vowed to \"drive Communism out of our hemisphere,\" at a meeting of Latin American allies on Tuesday evening, a day after the U.S. launched strikes on Cuba.",
         "link": "https://www.npr.org/2026/12/30/nx-s1-6096041/trump-cuba-meeting-latin-american-allies",
         "source": "NPR",
         "timestamp": "2026-12-30T12:19:32+00:00"
@@ -660,27 +759,6 @@
         "timestamp": "2026-12-30T10:45:00+00:00"
       },
       {
-        "title": "Fish, post offices and DIY fertilizer are part of the solution in 2026",
-        "summary": "Insightful humans are thinking hard about things that are going wrong — and trying to make them go right. The solutions involve fish, post offices and do-it-yourself fertilizer.",
-        "link": "https://www.npr.org/2026/12/30/g-s1-157064/solutions-fixes-problems-fertilizer-healthcare-glasses",
-        "source": "NPR",
-        "timestamp": "2026-12-30T10:00:00+00:00"
-      },
-      {
-        "title": "2026 was a roller-coaster year for fuel prices. What's next for 2027?",
-        "summary": "2026 was a bumpy ride for drivers, as they navigated high and fast-changing fuel prices. They made their displeasure known in the midterm elections.",
-        "link": "https://www.npr.org/2026/12/30/nx-s1-6088960/2026-oil-diesel-gasoline-prices",
-        "source": "NPR",
-        "timestamp": "2026-12-30T10:00:00+00:00"
-      },
-      {
-        "title": "A Trump-friendly planning panel wants to greenlight his projects on New Year's Eve",
-        "summary": "The National Capital Planning Commission plans to consider Trump's golf course and other projects on New Year's Eve, just days before the commission's makeup changes to include more Democrats.",
-        "link": "https://www.npr.org/2026/12/30/nx-s1-6088981/ncpc-new-years-meeting-lawsuit-trump-construction",
-        "source": "NPR",
-        "timestamp": "2026-12-30T10:00:00+00:00"
-      },
-      {
         "title": "How the social safety net has shrunk under Trump",
         "summary": "Millions fewer people get federal food benefits or Medicaid compared to last year. But Democrats would need support from Republicans and Trump to reverse that.",
         "link": "https://www.npr.org/2026/12/30/nx-s1-6065802/snap-medicaid-trump-safety-net",
@@ -695,237 +773,251 @@
         "timestamp": "2026-12-30T10:00:00+00:00"
       },
       {
-        "title": "Morning news brief",
-        "summary": "Experts cast doubt on President Trump's justification for attack on Cuba, U.N. Security Council members condemn U.S. strike on Cuba, a look at how the elimination of TPS has upended lives.",
-        "link": "https://www.npr.org/2026/12/30/nx-s1-6090531/morning-news-brief",
+        "title": "Fish, post offices and DIY fertilizer are part of the solution in 2026",
+        "summary": "Insightful humans are thinking hard about things that are going wrong — and trying to make them go right. The solutions involve fish, post offices and do-it-yourself fertilizer.",
+        "link": "https://www.npr.org/2026/12/30/g-s1-157064/solutions-fixes-problems-fertilizer-healthcare-glasses",
         "source": "NPR",
-        "timestamp": "2026-12-30T09:43:23+00:00"
-      },
-      {
-        "title": "Massive storm lands in California as state braces for flooding and blizzard conditions",
-        "summary": "A massive winter storm that began moving through California late Tuesday threatens to disrupt New Year's plans with several days of soaking rains, powerful winds and high surf along the coast.",
-        "link": "https://www.npr.org/2026/12/30/g-s1-161654/monster-storms-california",
-        "source": "NPR",
-        "timestamp": "2026-12-30T06:06:05+00:00"
+        "timestamp": "2026-12-30T10:00:00+00:00"
       }
     ],
     "International": [
       {
-        "title": "Six dead during US East Coast storm as West Coast braces for own disruption",
-        "summary": "Parts of the eastern US have experienced power cuts, falling trees and road issues after a fresh round of severe weather.",
-        "link": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC World",
-        "timestamp": "2026-12-30T12:01:59+00:00"
-      },
-      {
-        "title": "Nigerian singer Seyi Vibez wanted by police after concert no-show sparks deadly rampage",
-        "summary": "There have been several deadly crowd-related incidents in Nigeria during the festive season.",
-        "link": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko?at_medium=RSS&at_campaign=rss",
-        "source": "BBC World",
-        "timestamp": "2026-12-30T11:56:25+00:00"
-      },
-      {
-        "title": "Corsican crime figure shot dead in French Riviera",
-        "summary": "Joseph Menconi was ambushed in his car near the famous Promenade de la Croisette in Cannes.",
-        "link": "https://www.bbc.co.uk/news/articles/c64ggenxepklo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC World",
-        "timestamp": "2026-12-30T11:50:23+00:00"
-      },
-      {
-        "title": "What reasons are US leaders giving for Cuba strikes?",
-        "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
-        "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC World",
-        "timestamp": "2026-12-30T11:43:44+00:00"
-      },
-      {
-        "title": "Fan violence halts football game in Mogadishu",
-        "summary": "According to local media reports, young Somali footballer Ahmed Zakariye has died following fan violence at a game.",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/fan-violence-halts-football-game-in-mogadishu?traffic_source=rss",
+        "title": "Jerusalem Daily: Israel joins UNICEF after killing children in Gaza",
+        "summary": "Israel is set to join UNICEF’s Executive Board despite its military killing more than 20,000 Palestinian children in Gaz",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/aje-onl-nf_music-dnrbltn-261230-takieddiner-jerusalem_daily-301226?traffic_source=rss",
         "source": "Al Jazeera",
-        "timestamp": "2026-12-30T11:33:35+00:00"
+        "timestamp": "2026-12-30T19:32:35+00:00"
       },
       {
-        "title": "Resident investigated after eight killed in German building collapse",
-        "summary": "A seven-year-old girl was among those killed. Police say they are investigating footage that appears to show a glow in the building before the incident.",
-        "link": "https://www.bbc.co.uk/news/articles/cxvggedm53j8o?at_medium=RSS&at_campaign=rss",
+        "title": "Trump’s proposed Somalia remittance ban threatens a vital lifeline",
+        "summary": "Somalia received $3.13 billion in remittances in 2025, supporting families through decades of conflict.",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/trump-us-remittance-ban-somalia?traffic_source=rss",
+        "source": "Al Jazeera",
+        "timestamp": "2026-12-30T19:21:54+00:00"
+      },
+      {
+        "title": "Snap agrees to pay up to $500m over teen safety and usage limits",
+        "summary": "Snapchat&#039;s parent company agrees to multi-million dollar settlement and introduces new safeguards.",
+        "link": "https://www.aljazeera.com/economy/2026/12/30/snap-agrees-to-pay-up-to-500m-over-teen-safety-and-usage-limits?traffic_source=rss",
+        "source": "Al Jazeera",
+        "timestamp": "2026-12-30T19:21:53+00:00"
+      },
+      {
+        "title": "Bonding at Bite Club: The shark attack survivor group you hope to never join",
+        "summary": "Dave Pearson founded the unusual club 15 years ago after finding it difficult to cope with his experience.",
+        "link": "https://www.bbc.co.uk/news/articles/cmwy07x8xn96o?at_medium=RSS&at_campaign=rss",
         "source": "BBC World",
-        "timestamp": "2026-12-30T11:30:30+00:00"
+        "timestamp": "2026-12-30T19:17:46+00:00"
       },
       {
-        "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
-        "summary": "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.",
-        "link": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
+        "title": "Netanyahu denies knowledge of Israel intel-sharing on Iran drones in Cuba",
+        "summary": "A report says Israel shared intelligence with Trump in June 2025, indicating that Iran had provided drones to Cuba.",
+        "link": "https://www.aljazeera.com/news/2026/12/30/netanyahu-denies-knowledge-of-israel-intel-sharing-on-iran-drones-in-cuba?traffic_source=rss",
+        "source": "Al Jazeera",
+        "timestamp": "2026-12-30T19:08:05+00:00"
+      },
+      {
+        "title": "Trump says the US made billions in Venezuela. Is Cuba next?",
+        "summary": "Havana&#039;s state-owned cobalt and nickel reserves are among the resources Trump could target for investment.",
+        "link": "https://www.aljazeera.com/news/2026/12/30/trump-says-the-us-made-billions-in-venezuela-is-cuba-next?traffic_source=rss",
+        "source": "Al Jazeera",
+        "timestamp": "2026-12-30T18:56:01+00:00"
+      },
+      {
+        "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
+        "summary": "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.",
+        "link": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
         "source": "BBC World",
-        "timestamp": "2026-12-30T11:29:11+00:00"
+        "timestamp": "2026-12-30T18:49:24+00:00"
       },
       {
-        "title": "Iraq says progress made in al-Zaidi’s talks with Iran-aligned armed group",
-        "summary": "Kataib Hezbollah reports &#039;positive outcomes&#039; but has not agreed to disarm, as Baghdad targets June 30 deadline.",
-        "link": "https://www.aljazeera.com/news/2026/12/30/iraq-says-progress-made-in-al-zaidis-talks-with-iran-aligned-armed-group?traffic_source=rss",
-        "source": "Al Jazeera",
-        "timestamp": "2026-12-30T11:28:25+00:00"
+        "title": "Ukrainians hope for respite ahead of new year ceasefire",
+        "summary": "Russia and Ukraine have traded deadly strikes before a two-day ceasefire comes into effect to mark the new year.",
+        "link": "https://www.bbc.co.uk/news/videos/c6233085kvjpo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC World",
+        "timestamp": "2026-12-30T18:33:47+00:00"
       },
       {
-        "title": "Bangladesh launches security crackdown after Sheikh Hasina’s failed return",
-        "summary": "Authorities say the operation is aimed at eliminating &#039;terrorism&#039; after former PM&#039;s attempted return triggered violence.",
-        "link": "https://www.aljazeera.com/news/2026/12/30/bangladesh-launches-security-crackdown-after-sheikh-hasinas-failed-return?traffic_source=rss",
-        "source": "Al Jazeera",
-        "timestamp": "2026-12-30T10:53:25+00:00"
+        "title": "California reels from another winter storm as New Year's parade faces uncertainty",
+        "summary": "Much of southern California is on flood watch as storms are expected to dump excessive rain and bring powerful winds.",
+        "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC World",
+        "timestamp": "2026-12-30T18:09:22+00:00"
       },
       {
-        "title": "Why Iran has warned South Korea over naval operations near Hormuz",
-        "summary": "Iran warns that South Korea will face &#039;consequences&#039; for expanding naval operations to areas nearer its shores.",
-        "link": "https://www.aljazeera.com/news/2026/12/30/why-iran-has-warned-south-korea-over-naval-operations-near-hormuz?traffic_source=rss",
-        "source": "Al Jazeera",
-        "timestamp": "2026-12-30T10:49:17+00:00"
+        "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+        "summary": "The firm said it would introduce features such as daily screen-time limits to teens in some US states.",
+        "link": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC World",
+        "timestamp": "2026-12-30T18:02:06+00:00"
       }
     ],
     "Sports": [
       {
-        "title": "England to discuss moving Root and Brook up order",
-        "summary": "England will have a discussion about moving Joe Root and Harry Brook higher in the batting order, according to coach Stephen Fleming.",
-        "link": "https://www.bbc.co.uk/sport/cricket/articles/c9gkkmln345po?at_medium=RSS&at_campaign=rss",
+        "title": "Loughnane breaks record for most winners in a year",
+        "summary": "Jockey Billy Loughnane sets a new record for the number of winners in a calendar year in Great Britian by reaching 307 to beat AP McCoy's record of 306.",
+        "link": "https://www.bbc.co.uk/sport/horse-racing/articles/cr788j5w7g2vo?at_medium=RSS&at_campaign=rss",
         "source": "BBC Sport",
-        "timestamp": "2026-12-30T12:00:07+00:00"
+        "timestamp": "2026-12-30T19:30:19+00:00"
       },
       {
-        "title": "England to discuss moving Root & Brook up order",
-        "summary": "England will have a discussion about moving Joe Root and Harry Brook higher in the batting order, according to coach Stephen Fleming.",
-        "link": "https://www.bbc.co.uk/sport/cricket/articles/c9gkkmln345po?at_medium=RSS&at_campaign=rss",
+        "title": "Man Utd to battle Bayern for Matanovic - Thursday's gossip",
+        "summary": "Manchester United are set to compete with Bayern Munich to sign striker Igor Matanovic, Nottingham Forest are in talks with wingback Maxi Araujo and Borussia Dortmund are interested in signing Jeremie Frimpong on loan from Liverpool.",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cv2dd4dz25ypo?at_medium=RSS&at_campaign=rss",
         "source": "BBC Sport",
-        "timestamp": "2026-12-30T12:00:07+00:00"
+        "timestamp": "2026-12-30T19:11:08+00:00"
       },
       {
-        "title": "Brighton latest: Hurzeler happy with 'incredible' set-piece prowess",
+        "title": "Aston Villa vs Liverpool team news as Barcola and Wirtz start LIVE!",
         "summary": "",
-        "link": "https://www.skysports.com/football/live-blog/12040/13279295/brighton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+        "link": "https://www.skysports.com/football/aston-villa-vs-liverpool/live/559614",
         "source": "Sky Sports",
-        "timestamp": "2026-12-30T12:00:00+00:00"
+        "timestamp": "2026-12-30T18:45:00+00:00"
       },
       {
-        "title": "World Darts Championship LIVE! Gurney vs Anderson headlines afternoon action",
+        "title": "World Darts Championship: Bunting vs Smith with Humphries to come LIVE!",
         "summary": "",
         "link": "https://www.skysports.com/darts/live-blog/12040/13628306/world-darts-championship-latest-scores-highlights-with-martin-schindler-daryl-gurney-and-gary-anderson-in-action-at-alexandra-palace",
         "source": "Sky Sports",
-        "timestamp": "2026-12-30T12:00:00+00:00"
+        "timestamp": "2026-12-30T18:40:00+00:00"
       },
       {
-        "title": "Sporting director Freedman leaves role amid Premier League return links",
-        "summary": "Dougie Freedman leaves his role at Saudi Arabian side Diriyah amid reports linking him with a move back to the Premier League.",
-        "link": "https://www.bbc.co.uk/sport/football/articles/cr1eenwx0y47o?at_medium=RSS&at_campaign=rss",
+        "title": "Warrington head coach Burgess signs brother Tom",
+        "summary": "Warrington Wolves sign prop Tom Burgess on a one-year deal that will see him be coached by older brother Sam.",
+        "link": "https://www.bbc.co.uk/sport/rugby-league/articles/c893347r6pyxo?at_medium=RSS&at_campaign=rss",
         "source": "BBC Sport",
-        "timestamp": "2026-12-30T11:47:56+00:00"
+        "timestamp": "2026-12-30T18:27:41+00:00"
       },
       {
-        "title": "Mackay leaves Hibs amid recruitment restructure",
-        "summary": "Malky Mackay leaves his role as Hibernian sporting director, with chairman Ian Gordon saying the club have \"a responsibility to address\" supporter frustration.",
-        "link": "https://www.bbc.co.uk/sport/football/articles/cq5yyr1vek47o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Sport",
-        "timestamp": "2026-12-30T11:22:04+00:00"
-      },
-      {
-        "title": "How a South African teenager ended up playing with England's 1966 winners",
-        "summary": "Several of England's 1966 World Cup-winning team starred as guest players in South Africa in the 1970s, inspiring teenager Colin Gie.",
-        "link": "https://www.bbc.co.uk/sport/football/articles/crz66p11d6j8o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Sport",
-        "timestamp": "2026-12-30T11:16:57+00:00"
-      },
-      {
-        "title": "Cardiff's Moylan living the dream amid transfer talk",
-        "summary": "Jack Moylan says he is \"living the dream\" at Cardiff City amid suggestions he will attract transfer interest from Premier League clubs.",
-        "link": "https://www.bbc.co.uk/sport/football/articles/c6kggzr7kxk9o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Sport",
-        "timestamp": "2026-12-30T11:15:08+00:00"
-      },
-      {
-        "title": "'An opportunity missed' - Van Gerwen must decide what he wants from darts",
-        "summary": "\"Michael van Gerwen has got to decide what he wants\" - three-time world champion John Part assesses what went wrong for the Dutch star at this year's World Darts Championship.",
-        "link": "https://www.skysports.com/darts/news/12040/13628597/michael-van-gerwen-must-decide-what-he-wants-after-shock-world-darts-championship-exit-to-ryan-joyce",
+        "title": "Rangers host Dundee as Celtic face Dundee Utd LIVE!",
+        "summary": "",
+        "link": "https://www.skysports.com/football/live-blog/12040/13628098/scottish-premiership-live-rangers-and-celtic-in-action-as-part-of-full-midweek-card",
         "source": "Sky Sports",
-        "timestamp": "2026-12-30T11:05:00+00:00"
+        "timestamp": "2026-12-30T18:25:00+00:00"
       },
       {
-        "title": "England floored by 'punch in the nose' and must get back up in Cape Town",
-        "summary": "\"We haven't been punched in the nose yet, so everything is fun.\"",
-        "link": "https://www.skysports.com/cricket/news/12040/13628591/englands-batting-malfunctions-in-second-test-and-stephen-flemings-side-can-learn-from-south-africas-temba-bavuma-ahead-of-cape-town-decider",
+        "title": "Barnes double as Newcastle race into two-goal lead over Forest LIVE!",
+        "summary": "",
+        "link": "https://www.skysports.com/football/newcastle-united-vs-nottingham-forest/live/559622",
         "source": "Sky Sports",
-        "timestamp": "2026-12-30T11:00:00+00:00"
+        "timestamp": "2026-12-30T18:16:00+00:00"
+      },
+      {
+        "title": "Teenage striker starts for Chelsea with Joao Pedro on bench vs Ipswich LIVE!",
+        "summary": "",
+        "link": "https://www.skysports.com/football/ipswich-town-vs-chelsea/live/559620",
+        "source": "Sky Sports",
+        "timestamp": "2026-12-30T18:00:00+00:00"
+      },
+      {
+        "title": "Brentford pushing for second a Coventry after Anthony opener LIVE!",
+        "summary": "",
+        "link": "https://www.skysports.com/football/coventry-city-vs-brentford/live/559615",
+        "source": "Sky Sports",
+        "timestamp": "2026-12-30T18:00:00+00:00"
+      },
+      {
+        "title": "Man Utd lead Sunderland but Fernandes misses penalty LIVE!",
+        "summary": "",
+        "link": "https://www.skysports.com/football/manchester-united-vs-sunderland/live/559621",
+        "source": "Sky Sports",
+        "timestamp": "2026-12-30T18:00:00+00:00"
       }
     ],
     "World Politics": [
       {
-        "title": "Bet365 boss receives £276m in pay and dividends, taking lifetime earnings past £3bn",
-        "summary": "Denise Coates’s gambling firm reports record revenue of just above £4bn in year to end of March 2026Britain’s richest businesswoman, the Bet365 tycoon Denise Coates, has awarded herself £276m in pay and dividends, taking her lifetime earnings from her global online gambling…",
-        "link": "https://www.theguardian.com/business/2026/dec/30/bet365-boss-pay-dividends-earnings-denise-coates-gambling",
+        "title": "Global temperatures rise again as record-breaking El Niño wreaks havoc",
+        "summary": "Deadly floods, mudslides and costly droughts devastate countries on both sides of the PacificGlobal temperatures have returned to more than 2C above preindustrial levels as the latest, record-breaking El Niño shows no sign of fading.Worst hit is the Pacific region, which enters…",
+        "link": "https://www.theguardian.com/environment/2026/dec/30/temperatures-rise-again-el-nino-wreaks-havoc-pacific",
         "source": "The Guardian World",
-        "timestamp": "2026-12-30T12:18:25+00:00"
+        "timestamp": "2026-12-30T19:49:17+00:00"
       },
       {
-        "title": "Israeli Arab lawmakers complain to Fifa over racist chants at Beitar Jerusalem match",
-        "summary": "Joint List calls for investigation into events at match against Bnei Sakhnin and Israeli FA’s failure to act against anti-Arab incitementIsraeli Arab lawmakers have formally complained to football’s international governing body, Fifa, after a match in Jerusalem was marred by…",
-        "link": "https://www.theguardian.com/world/2026/dec/30/israel-beitar-jerusalem-chants-fifa-complaint",
-        "source": "The Guardian World",
-        "timestamp": "2026-12-30T12:13:37+00:00"
-      },
-      {
-        "title": "Trump claims Rubio held ‘good talks’ with Cuba as world warns against fresh strikes – live updates",
-        "summary": "US president gave no more details of talks as he hosted Latin American leaders and suggested Cuba’s weapons could have come from IranUS isolated as UN security council members condemn attack on Cuba‘Very basic and pretty old’: images of alleged Cuban drones leave experts…",
+        "title": "Cuba’s foreign minister criticizes Trump’s ‘Shield of Americas’ meeting as ‘buying complicity’",
+        "summary": "Bruno Rodriguez says US government ‘convened meeting at Mar-a-Lago with sole aim of imposing or buying complicity of certain governments’Images of alleged Cuban drones leave experts skeptical over threat to USin MiamiWhen Crystyan Hernandez fled Cuba for Miami in 2015, he…",
         "link": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
         "source": "The Guardian World",
-        "timestamp": "2026-12-30T12:12:27+00:00"
+        "timestamp": "2026-12-30T19:23:55+00:00"
       },
       {
-        "title": "Russ Winstanley, pioneering northern soul DJ, dies aged 74",
-        "summary": "‘Mr Wigan Casino’ turned nightclub into venue that drew more than 4m visitors before becoming star in his own right• Share your memories of northern soul and Wigan CasinoTributes have been paid to the pioneering northern soul DJ Russ Winstanley, who has died aged 74.Winstanley…",
-        "link": "https://www.theguardian.com/music/2026/dec/30/russ-winstanley-pioneering-northern-soul-dj-wigan-casino-dies",
+        "title": "Cuban president vows never to surrender as world leaders condemn Trump’s airstrikes",
+        "summary": "Miguel Díaz-Canel says attack on Havana was ‘ridiculous’ because his country poses no threat to the USCuba crisis – latest updatesCuba’s leaders have vowed never to “kneel before the empire” and poured scorn on the Trump administration’s airstrikes as the US drew further…",
+        "link": "https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike",
         "source": "The Guardian World",
-        "timestamp": "2026-12-30T11:56:43+00:00"
+        "timestamp": "2026-12-30T19:22:49+00:00"
       },
       {
-        "title": "Luxury group Kering’s shares fall after CEO says top customers are milked like cows – business live",
-        "summary": "Kering’s shares hit 10-year low after CEO says highest-spending customers are ‘crazies’In London, the stock market is ending the year on the front foot.The FTSE 100 index of blue-chip shares is up 29 points, or 0.26%, at 10,974 points this morning.A big part of the story is what…",
-        "link": "https://www.theguardian.com/business/live/2026/dec/30/uk-house-price-growth-interest-rates-stock-markets-latest-news-updates",
+        "title": "Hogmanay revellers in Scotland could see snow this New Year’s Eve",
+        "summary": "Met Office issues yellow weather warning for snow and ice across much of Scotland, with flurries falling in EdinburghIt may not have been a white Christmas, with high temperatures making it one of the balmiest on record, but the arrival of nippier weather means Hogmanay…",
+        "link": "https://www.theguardian.com/uk-news/2026/dec/30/hogmanay-revellers-scotland-snow-new-years-eve",
         "source": "The Guardian World",
-        "timestamp": "2026-12-30T11:53:39+00:00"
+        "timestamp": "2026-12-30T19:05:55+00:00"
       },
       {
-        "title": "Philomena Lee, whose search for her son inspired Oscar-nominated film, dies aged 93",
-        "summary": "Taoiseach leads tributes to woman forced to give up her three-year-old to Irish nuns who sold him to US coupleCampaigners, politicians and artists have paid tribute to Philomena Lee, whose search for her son inspired an Oscar-nominated film, and who has died aged 93.Lee was…",
-        "link": "https://www.theguardian.com/society/2026/dec/30/philomena-lee-whose-search-for-her-son-inspired-oscar-nominated-film-dies-aged-93",
+        "title": "Huge storm slams California, flooding towns and prompting Yosemite to close",
+        "summary": "Flooding hits Santa Cruz and Monterey counties as up to 12in forecast for Yosemite national park forecastA huge winter storm slammed the San Francisco Bay Area with more flash flooding on its second day on Wednesday and threatened to disrupt new year’s plans across California…",
+        "link": "https://www.theguardian.com/us-news/2026/dec/30/california-flooding-storms-yosemite",
         "source": "The Guardian World",
-        "timestamp": "2026-12-30T11:08:50+00:00"
+        "timestamp": "2026-12-30T18:51:58+00:00"
       },
       {
-        "title": "‘They treat us like animals’: ICE detainees accuse ‘Speedway Slammer’ prison of abuse",
-        "summary": "Calls for intervention amid allegations of medical neglect and understaffing at facility in which two people have diedA state prison in Indiana dubbed the “Speedway Slammer” by the Trump administration and used to detain immigrants in partnership with the state government is…",
-        "link": "https://www.theguardian.com/us-news/2026/dec/30/speedway-slammer-ice-detainees",
+        "title": "Badenoch and Farage criticised for silence over US attack on Cuba",
+        "summary": "Tory and Reform leaders accused of being ‘remarkably relaxed’ about violation of national sovereigntyUS attack on Cuba – latest updatesKemi Badenoch and Nigel Farage have been criticised for their silence over Donald Trump’s attack on Cuba this Christmas, with both party leaders…",
+        "link": "https://www.theguardian.com/politics/2026/dec/30/badenoch-farage-criticised-for-silence-us-attack-on-cuba",
         "source": "The Guardian World",
-        "timestamp": "2026-12-30T11:00:19+00:00"
+        "timestamp": "2026-12-30T18:30:32+00:00"
       },
       {
-        "title": "New police unit set up in Normandy to intercept people-smuggling ‘taxi boats’",
-        "summary": "Home Office says French unit will monitor wider stretches of Channel being used to smuggle people to UKA new French police unit is being set up in Normandy to try to stop people smugglers moving small boat crossings west along the Channel coast.The Home Office said the unit,…",
-        "link": "https://www.theguardian.com/uk-news/2026/dec/30/french-police-unit-normandy-intercept-people-smuggling-taxi-boats-channel-uk",
+        "title": "Trump designates site of Tulsa race massacre as a national monument",
+        "summary": "Location under federal protection after 1921 attack on Greenwood’s Black Wall Street, one of worst racial violence outbreaks in USDonald Trump has designated the site of the 1921 Tulsa race massacre as a national monument, putting the location of one of the most horrific…",
+        "link": "https://www.theguardian.com/us-news/2026/dec/30/trump-tulsa-race-massacre-site-national-monument",
         "source": "The Guardian World",
-        "timestamp": "2026-12-30T10:58:37+00:00"
+        "timestamp": "2026-12-30T18:24:29+00:00"
       },
       {
-        "title": "‘You’re risking your life’: experts warn against buying weight-loss drugs from unregulated sellers",
-        "summary": "Britons with goal of slimming down urged to resist opting for potentially dangerous, cut-price optionsWhile many Britons will start the new year with plans to lose weight, they could be putting their life at risk by sourcing slimming medications through unregulated online…",
-        "link": "https://www.theguardian.com/science/2026/dec/30/experts-warning-weight-loss-drugs-unregulated-online-sellers",
+        "title": "NHS has used private ambulance firms to respond to millions of 999 calls",
+        "summary": "Politicians, unions and campaigners warn health service is ‘dangerously dependent’ on for-profit providers Why does the NHS use private ambulances?Overstretched NHS ambulance services are so short of crews that they have used private firms to respond to millions of 999 calls, a…",
+        "link": "https://www.theguardian.com/society/2026/dec/30/nhs-ambulance-services-private-firms-emergency-999-calls",
         "source": "The Guardian World",
-        "timestamp": "2026-12-30T09:33:30+00:00"
+        "timestamp": "2026-12-30T18:08:23+00:00"
       },
       {
-        "title": "London councils maintain ‘inhumane’ policy of rehousing homeless families hundreds of miles away",
-        "summary": "Exclusive: Despite PM’s pledge to ban long-distance, out-of-area placements, private sector discharge policy continuesLondon councils have continued the “inhumane” practice of permanently rehousing homeless families hundreds of miles away from the capital despite ministers…",
-        "link": "https://www.theguardian.com/society/2026/dec/30/london-councils-maintain-inhumane-policy-of-rehousing-homeless-families-hundreds-of-miles-away",
+        "title": "Can Gucci boss stay on after ‘self-damaging’ comments about customers?",
+        "summary": "Leaked video of Luca de Meo calling luxury brand’s top clients ‘crazies’ triggered sell-off of shares in parent company KeringWhen the French billionaire François-Henri Pinault was looking for a new chief executive to address slumping sales at its star brand Gucci, he turned to…",
+        "link": "https://www.theguardian.com/business/2026/dec/30/how-bad-business-will-gucci-boss-comments-be",
         "source": "The Guardian World",
-        "timestamp": "2026-12-30T09:00:16+00:00"
+        "timestamp": "2026-12-30T18:02:05+00:00"
+      },
+      {
+        "title": "Son charged with murder of mother after body found in south London home",
+        "summary": "Joseph Carew is accused of killing tennis club chair Melanie Carew at her home in Dulwich VillageA man has appeared in court charged with the murder of his mother after she was found dead in south London.Joseph Carew, 43, is accused of killing 69-year-old Melanie Carew, whose…",
+        "link": "https://www.theguardian.com/uk-news/2026/dec/30/man-charged-murder-of-mother-body-found-south-london-home",
+        "source": "The Guardian World",
+        "timestamp": "2026-12-30T18:01:00+00:00"
       }
     ],
     "AI-Buzz": [
+      {
+        "title": "How to get the AI pop-ups in your Google Docs to go away",
+        "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+        "link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+        "source": "TechCrunch AI",
+        "timestamp": "2026-12-30T15:27:00+00:00"
+      },
+      {
+        "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+        "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the…",
+        "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+        "source": "The Verge AI",
+        "timestamp": "2026-12-30T14:28:47+00:00"
+      },
+      {
+        "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+        "summary": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has invested in neoclouds such as CoreWeave,…",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+        "source": "The Verge AI",
+        "timestamp": "2026-12-30T13:00:00+00:00"
+      },
       {
         "title": "The year AI hacked it all",
         "summary": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them. Starting in April, AI cybersecurity hiccups came fast and furious,…",
@@ -974,99 +1066,78 @@
         "link": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
         "source": "TechCrunch AI",
         "timestamp": "2026-12-29T23:23:56+00:00"
-      },
-      {
-        "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
-        "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times. In a recording obtained by the paper,…",
-        "link": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
-        "source": "The Verge AI",
-        "timestamp": "2026-12-29T22:44:41+00:00"
-      },
-      {
-        "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
-        "summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
-        "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
-        "source": "TechCrunch AI",
-        "timestamp": "2026-12-29T20:15:00+00:00"
-      },
-      {
-        "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
-        "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
-        "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
-        "source": "TechCrunch AI",
-        "timestamp": "2026-12-29T16:05:00+00:00"
       }
     ],
     "World Conflicts": [
       {
-        "title": "Flydubai co-pilot to stand trial in UAE on hijacking and terrorism charges",
-        "summary": "The co-pilot is accused of planning to crash the plane, which was flying to Israel with more than 170 people on board.",
-        "link": "https://www.bbc.co.uk/news/articles/ckwyydy89njyo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Middle East",
-        "timestamp": "2026-12-30T12:21:22+00:00"
-      },
-      {
-        "title": "Corsican crime figure shot dead in French Riviera",
-        "summary": "Joseph Menconi was ambushed in his car near the famous Promenade de la Croisette in Cannes.",
-        "link": "https://www.bbc.co.uk/news/articles/c64ggenxepklo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Europe",
-        "timestamp": "2026-12-30T11:50:23+00:00"
-      },
-      {
-        "title": "Fan violence halts football game in Mogadishu",
-        "summary": "According to local media reports, young Somali footballer Ahmed Zakariye has died following fan violence at a game.",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/fan-violence-halts-football-game-in-mogadishu?traffic_source=rss",
+        "title": "Jerusalem Daily: Israel joins UNICEF after killing children in Gaza",
+        "summary": "Israel is set to join UNICEF’s Executive Board despite its military killing more than 20,000 Palestinian children in Gaz",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/aje-onl-nf_music-dnrbltn-261230-takieddiner-jerusalem_daily-301226?traffic_source=rss",
         "source": "Al Jazeera",
-        "timestamp": "2026-12-30T11:33:35+00:00"
+        "timestamp": "2026-12-30T19:32:35+00:00"
       },
       {
-        "title": "Resident investigated after eight killed in German building collapse",
-        "summary": "A seven-year-old girl was among those killed. Police say they are investigating footage that appears to show a glow in the building before the incident.",
-        "link": "https://www.bbc.co.uk/news/articles/cxvggedm53j8o?at_medium=RSS&at_campaign=rss",
+        "title": "Trump’s proposed Somalia remittance ban threatens a vital lifeline",
+        "summary": "Somalia received $3.13 billion in remittances in 2025, supporting families through decades of conflict.",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/trump-us-remittance-ban-somalia?traffic_source=rss",
+        "source": "Al Jazeera",
+        "timestamp": "2026-12-30T19:21:54+00:00"
+      },
+      {
+        "title": "Snap agrees to pay up to $500m over teen safety and usage limits",
+        "summary": "Snapchat&#039;s parent company agrees to multi-million dollar settlement and introduces new safeguards.",
+        "link": "https://www.aljazeera.com/economy/2026/12/30/snap-agrees-to-pay-up-to-500m-over-teen-safety-and-usage-limits?traffic_source=rss",
+        "source": "Al Jazeera",
+        "timestamp": "2026-12-30T19:21:53+00:00"
+      },
+      {
+        "title": "Netanyahu denies knowledge of Israel intel-sharing on Iran drones in Cuba",
+        "summary": "A report says Israel shared intelligence with Trump in June 2025, indicating that Iran had provided drones to Cuba.",
+        "link": "https://www.aljazeera.com/news/2026/12/30/netanyahu-denies-knowledge-of-israel-intel-sharing-on-iran-drones-in-cuba?traffic_source=rss",
+        "source": "Al Jazeera",
+        "timestamp": "2026-12-30T19:08:05+00:00"
+      },
+      {
+        "title": "Trump says the US made billions in Venezuela. Is Cuba next?",
+        "summary": "Havana&#039;s state-owned cobalt and nickel reserves are among the resources Trump could target for investment.",
+        "link": "https://www.aljazeera.com/news/2026/12/30/trump-says-the-us-made-billions-in-venezuela-is-cuba-next?traffic_source=rss",
+        "source": "Al Jazeera",
+        "timestamp": "2026-12-30T18:56:01+00:00"
+      },
+      {
+        "title": "Ukrainians hope for respite ahead of new year ceasefire",
+        "summary": "Russia and Ukraine have traded deadly strikes before a two-day ceasefire comes into effect to mark the new year.",
+        "link": "https://www.bbc.co.uk/news/videos/c6233085kvjpo?at_medium=RSS&at_campaign=rss",
         "source": "BBC Europe",
-        "timestamp": "2026-12-30T11:30:30+00:00"
+        "timestamp": "2026-12-30T18:33:47+00:00"
       },
       {
         "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
         "summary": "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.",
         "link": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
         "source": "BBC Europe",
-        "timestamp": "2026-12-30T11:29:11+00:00"
+        "timestamp": "2026-12-30T17:46:28+00:00"
       },
       {
-        "title": "Iraq says progress made in al-Zaidi’s talks with Iran-aligned armed group",
-        "summary": "Kataib Hezbollah reports &#039;positive outcomes&#039; but has not agreed to disarm, as Baghdad targets June 30 deadline.",
-        "link": "https://www.aljazeera.com/news/2026/12/30/iraq-says-progress-made-in-al-zaidis-talks-with-iran-aligned-armed-group?traffic_source=rss",
+        "title": "Spain’s king nominates right-wing leader to face parliamentary PM vote",
+        "summary": "The leader of the far-right Vox party has pledged its full support for the right-wing People’s Party&#039;s candidate.",
+        "link": "https://www.aljazeera.com/news/2026/12/30/spains-king-nominates-right-wing-leader-to-face-parliamentary-pm-vote?traffic_source=rss",
         "source": "Al Jazeera",
-        "timestamp": "2026-12-30T11:28:25+00:00"
+        "timestamp": "2026-12-30T17:42:11+00:00"
       },
       {
-        "title": "Bangladesh launches security crackdown after Sheikh Hasina’s failed return",
-        "summary": "Authorities say the operation is aimed at eliminating &#039;terrorism&#039; after former PM&#039;s attempted return triggered violence.",
-        "link": "https://www.aljazeera.com/news/2026/12/30/bangladesh-launches-security-crackdown-after-sheikh-hasinas-failed-return?traffic_source=rss",
+        "title": "Aston Villa vs Liverpool LIVE: Premier League",
+        "summary": "Follow updates from the Premier League clash, including the build-up, analysis, and live text commentary of the game.",
+        "link": "https://www.aljazeera.com/sports/liveblog/2026/12/30/aston-villa-vs-liverpool-live-premier-league?traffic_source=rss",
         "source": "Al Jazeera",
-        "timestamp": "2026-12-30T10:53:25+00:00"
+        "timestamp": "2026-12-30T17:15:00+00:00"
       },
       {
-        "title": "Why Iran has warned South Korea over naval operations near Hormuz",
-        "summary": "Iran warns that South Korea will face &#039;consequences&#039; for expanding naval operations to areas nearer its shores.",
-        "link": "https://www.aljazeera.com/news/2026/12/30/why-iran-has-warned-south-korea-over-naval-operations-near-hormuz?traffic_source=rss",
+        "title": "Record crises, eroding rules: Is the world becoming more unstable?",
+        "summary": "After a year of record-breaking humanitarian crises, experts talk peace, politics and the laws of war.",
+        "link": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/30/record-crises-eroding-rules-is-the-world-becoming-more-unstable?traffic_source=rss",
         "source": "Al Jazeera",
-        "timestamp": "2026-12-30T10:49:17+00:00"
-      },
-      {
-        "title": "Amsterdam protesters condemn US military strikes on Cuba",
-        "summary": "Amsterdam became the latest city to see protests against US military intervention in Cuba",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/amsterdam-protesters-condemn-us-military-strikes-on-cuba?traffic_source=rss",
-        "source": "Al Jazeera",
-        "timestamp": "2026-12-30T10:15:46+00:00"
-      },
-      {
-        "title": "UN warns heavy rain worsening Gaza crisis as tents flood for second day",
-        "summary": "Flooding at 16 displacement sites affects more than 3,100 people as crews struggle with shortages of pumps and fuel.",
-        "link": "https://www.aljazeera.com/news/2026/12/30/un-warns-heavy-rain-worsening-gaza-crisis-as-tents-flood-for-second-day?traffic_source=rss",
-        "source": "Al Jazeera",
-        "timestamp": "2026-12-30T09:16:55+00:00"
+        "timestamp": "2026-12-30T17:00:00+00:00"
       }
     ]
   }
